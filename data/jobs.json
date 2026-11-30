@@ -1,15 +1,689 @@
 {
-  "exported_at": "2026-11-30T11:20:55+00:00",
+  "exported_at": "2026-11-30T20:54:05+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1408,
+    "discovered": 1418,
     "pending_approval": 299,
     "submitted": 10,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "df95ab503a5727f435a761794e150f47",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Agency Partnerships Lead",
+      "url": "https://www.workatastartup.com/jobs/123238",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou bring SEO agencies onto Maintouch. Agencies already run SEO and AEO for thousands of companies, and our agents let them deliver more for every client without adding headcount. Your job is to make Maintouch the platform every great SEO agency runs on.\n\n* Find and sign SEO and AEO agencies, from boutique shops to large firms\n* Get them live and running their clients on Maintouch\n* Build the agency program: pricing, referrals, resale, onboarding and enablement\n* Own agency-sourced revenue and grow every account\n* Bring what agencies need back to product and engineering\n\n## What we're looking for\n\n* 2+ years in partnerships, sales or account management, ideally selling to or working at an SEO or marketing agency. Former founders are a plus.\n* You understand how agencies make money and what keeps their clients\n* A network in the SEO and agency world is a big plus\n* Great writer and communicator, willing to eat the shit\n* In person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Build the agency channel from scratch and own it end to end\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 2",
+      "match_score": 3.52,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.64,
+            "overlap": 5.3,
+            "combined": 3.44
+          },
+          "backend": {
+            "cosine": 1.63,
+            "overlap": 4.51,
+            "combined": 2.49
+          },
+          "frontend": {
+            "cosine": 2.74,
+            "overlap": 5.34,
+            "combined": 3.52
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 2.74,
+        "keyword_overlap_score": 5.34,
+        "final_score": 3.52,
+        "top_keywords": [
+          {
+            "term": "end",
+            "weight": 0.0698
+          },
+          {
+            "term": "platform",
+            "weight": 0.057
+          },
+          {
+            "term": "backed",
+            "weight": 0.0431
+          },
+          {
+            "term": "client",
+            "weight": 0.0285
+          },
+          {
+            "term": "management",
+            "weight": 0.0285
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "64cb9c762130d371d2b6de87fecfbb52",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Digital Marketer, Paid Media (Remote)",
+      "url": "https://www.workatastartup.com/jobs/123236",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou own paid media for Maintouch. You find the campaigns that turn spend into pipeline, scale them and cut the rest. We build Google Ads agents for our customers, so you run ours on our own platform and help shape the product.\n\n* Run Google, LinkedIn and Meta campaigns end to end: targeting, copy, creative, bids, budget\n* Build and test landing pages that convert\n* Keep tracking and attribution clean, from click to CRM to closed deal\n* Optimize for qualified pipeline, not clicks or cheap leads\n* Turn what works into playbooks for our product and customers\n\n## What we're looking for\n\n* 2+ years running paid media for B2B, in-house or at an agency\n* You've managed real budgets and can show what they produced\n* Data-driven and comfortable with analytics, tracking and CRMs, and you already build with AI\n* Great writer and communicator, willing to eat the shit\n* Fully remote, with overlap with US Eastern hours\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Own paid end to end, with our whole platform as your toolkit\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. fulltime yes\nlocations: \nremote: only\nmin_experience: 2",
+      "match_score": 5.83,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 4.67,
+            "overlap": 5.63,
+            "combined": 4.96
+          },
+          "backend": {
+            "cosine": 3.37,
+            "overlap": 5.26,
+            "combined": 3.94
+          },
+          "frontend": {
+            "cosine": 5.63,
+            "overlap": 6.31,
+            "combined": 5.83
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 5.63,
+        "keyword_overlap_score": 6.31,
+        "final_score": 5.83,
+        "top_keywords": [
+          {
+            "term": "end",
+            "weight": 0.1707
+          },
+          {
+            "term": "platform",
+            "weight": 0.1047
+          },
+          {
+            "term": "backed",
+            "weight": 0.0527
+          },
+          {
+            "term": "analytics",
+            "weight": 0.0349
+          },
+          {
+            "term": "cut",
+            "weight": 0.0349
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "9c5661b402b261810578d0647f43db25",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Sales Development Representative (SDR)",
+      "url": "https://www.workatastartup.com/jobs/123237",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou fill the calendar. You find the heads of marketing and founders who need search to become a real pipeline channel, start the conversation and book the meeting. $110K OTE.\n\n* Prospect and reach out across email, LinkedIn and phone\n* Research accounts and personalize every touch\n* Qualify inbound leads fast\n* Book meetings for our account executives and founder\n* Use AI and automation to do the work of a whole team\n\n## What we're looking for\n\n* Some sales, recruiting, consulting or startup experience, or a track record of winning at something hard\n* Competitive, resilient and comfortable with rejection\n* Curious about marketing and AI, and you learn fast\n* Great writer and communicator, willing to eat the shit\n* In person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* A clear path to closing deals yourself\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no",
+      "match_score": 3.57,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.11,
+            "overlap": 4.64,
+            "combined": 3.57
+          },
+          "backend": {
+            "cosine": 2.58,
+            "overlap": 4.14,
+            "combined": 3.05
+          },
+          "frontend": {
+            "cosine": 1.16,
+            "overlap": 4.85,
+            "combined": 2.27
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.11,
+        "keyword_overlap_score": 4.64,
+        "final_score": 3.57,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.1896
+          },
+          {
+            "term": "team",
+            "weight": 0.1757
+          },
+          {
+            "term": "learn",
+            "weight": 0.0948
+          },
+          {
+            "term": "agent",
+            "weight": 0.0474
+          },
+          {
+            "term": "email",
+            "weight": 0.0474
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "bf884fa5abb9b74fd0f547a4b292fc1e",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Deployment Strategist",
+      "url": "https://www.workatastartup.com/jobs/123040",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou take customers from signed contract to agents running in production. You turn \"we need more pipeline from AEO\" into agents wired into their data, CMS and approval process.\n\n* Get customers live in days: connectors, context, content published\n* Find where the pipeline is and build the agents to go get it\n* Tie everything to leads and pipeline, not vanity metrics\n* Turn what you learn into playbooks and product feedback\n\n## What we're looking for\n\n* Consulting, banking, implementation, growth or early-startup experience where you owned customer outcomes. Former founders are a plus.\n* Technical enough to work with APIs and webhooks, and you already build with AI\n* Great writer and communicator, willing to eat the shit\n* In person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Own your customers end to end\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 2",
+      "match_score": 5.39,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.0,
+            "overlap": 6.29,
+            "combined": 5.39
+          },
+          "backend": {
+            "cosine": 4.18,
+            "overlap": 6.02,
+            "combined": 4.73
+          },
+          "frontend": {
+            "cosine": 3.88,
+            "overlap": 7.28,
+            "combined": 4.9
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 5.0,
+        "keyword_overlap_score": 6.29,
+        "final_score": 5.39,
+        "top_keywords": [
+          {
+            "term": "agents",
+            "weight": 0.1438
+          },
+          {
+            "term": "ai",
+            "weight": 0.1438
+          },
+          {
+            "term": "team",
+            "weight": 0.1184
+          },
+          {
+            "term": "end",
+            "weight": 0.0959
+          },
+          {
+            "term": "learn",
+            "weight": 0.0959
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5437bc16d6672207c6b1628595f60641",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Full-Stack Engineer (Remote)",
+      "url": "https://www.workatastartup.com/jobs/123045",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou build the agents and the system they run on. Models can write code now, so the bottleneck is taste, architecture and knowing what to build. You own features end to end, from talking to customers to shipping to production.\n\n* Build agents that do real marketing work in production, reliably\n* Own core product surfaces across frontend and backend\n* Ship integrations with the CMSs, data providers and tools our customers use\n* Push what LLMs can do: tool use, multi-step planning, evals\n\n## What we're looking for\n\n* 2+ years shipping production software at a startup. Former founders are a plus.\n* Strong across the stack. We use TypeScript, Hono, Svelte and Postgres.\n* AI-pilled. You build with coding agents every day and have opinions on how\n* You've built LLM-powered systems that run in production, not just demos\n* Product mindset, grinder, great written communicator\n* Fully remote, with overlap with US Eastern hours\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Own what you build end to end, no handoffs\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, call with an engineer, take-home (please use AI), final call, offer. jobs_skill 90 Node.js 144 jobs_skill 99 PostgreSQL 79 jobs_skill 138 TypeScript 45 jobs_skill 310 Svelte 0 fulltime none\nlocations: \nremote: only\nmin_experience: 2",
+      "match_score": 9.16,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 7.87,
+            "overlap": 11.59,
+            "combined": 8.98
+          },
+          "backend": {
+            "cosine": 6.59,
+            "overlap": 10.53,
+            "combined": 7.77
+          },
+          "frontend": {
+            "cosine": 8.09,
+            "overlap": 11.65,
+            "combined": 9.16
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 8.09,
+        "keyword_overlap_score": 11.65,
+        "final_score": 9.16,
+        "top_keywords": [
+          {
+            "term": "end",
+            "weight": 0.1623
+          },
+          {
+            "term": "production",
+            "weight": 0.1327
+          },
+          {
+            "term": "engineer",
+            "weight": 0.0664
+          },
+          {
+            "term": "backed",
+            "weight": 0.0501
+          },
+          {
+            "term": "frontend",
+            "weight": 0.0406
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "2610b3b718839884bcde9abbbde6025d",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Events Marketer",
+      "url": "https://www.workatastartup.com/jobs/123042",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou own every event we run or show up at, from intimate dinners with heads of marketing to the industry conferences our buyers attend. You make Maintouch the company marketers want to be in a room with.\n\n* Host our own dinners, roundtables and happy hours in NYC, SF and wherever our customers are\n* Pick the conferences worth going to, then make them count: side events, booked meetings, follow-up\n* Fill the room with the right people and turn them into pipeline\n* Run everything end to end: venues, vendors, budget, invites, logistics\n* Track what each event produces and double down on what works\n\n## What we're looking for\n\n* 2+ years running events, field marketing or community, ideally at a B2B startup\n* You know how to get busy people to show up\n* Obsessive about details, calm when things break on the day\n* Great writer and communicator, willing to eat the shit\n* Happy to travel, in person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Build our events program from scratch and own it end to end\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 2",
+      "match_score": 4.23,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.62,
+            "overlap": 4.97,
+            "combined": 4.02
+          },
+          "backend": {
+            "cosine": 1.09,
+            "overlap": 3.38,
+            "combined": 1.78
+          },
+          "frontend": {
+            "cosine": 3.97,
+            "overlap": 4.85,
+            "combined": 4.24
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 3.97,
+        "keyword_overlap_score": 4.85,
+        "final_score": 4.23,
+        "top_keywords": [
+          {
+            "term": "end",
+            "weight": 0.1746
+          },
+          {
+            "term": "backed",
+            "weight": 0.0539
+          },
+          {
+            "term": "platform",
+            "weight": 0.0357
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3892a48ea0086f66f7cb2d6595de17e2",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Head of Deployments",
+      "url": "https://www.workatastartup.com/jobs/123041",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou build and lead the team that takes customers from signed contract to agents running in production.\n\n* Hire and lead a team of Deployment Strategists\n* Own time to live, retention and expansion across the customer base\n* Build the playbooks and agent templates that make every deployment faster than the last\n* Run point on our largest and most complex deployments yourself\n* Be the voice of the customer to product and engineering\n\n## What we're looking for\n\n* 5+ years in consulting, banking, implementation, forward-deployed or customer-facing roles, including leading a team. Former founders are a plus.\n* Technical enough to work with APIs and webhooks, and you already build with AI\n* Great writer and communicator, willing to eat the shit\n* In person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Build a function from scratch and own it end to end\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b6b4d855130ecf9481a9f092ba41aae0",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Growth Lead",
+      "url": "https://www.workatastartup.com/jobs/123043",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou figure out how Maintouch grows. Every channel is on the table, and you find the ones that work, scale them and kill the ones that don't. We sell growth, so ours has to be the best in the room.\n\n* Run SEO and AEO for Maintouch on our own platform\n* Test and scale paid, outbound, social, founder-led content, launches and lifecycle\n* Own the self-serve funnel from signup to paid\n* Build the attribution and reporting that tells us what's actually driving pipeline\n* Run a steady stream of experiments and share what you learn\n\n## What we're looking for\n\n* 3+ years in growth at an early-stage B2B startup, ideally as the first or only growth hire. Former founders are a plus.\n* You've owned a pipeline number, not just traffic\n* Technical enough to work with data, APIs and automation, and you already build with AI\n* Great writer and communicator, willing to eat the shit\n* In person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Own growth end to end, with our whole platform as your toolkit\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 3",
+      "match_score": 4.59,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 4.14,
+            "overlap": 5.63,
+            "combined": 4.59
+          },
+          "backend": {
+            "cosine": 3.39,
+            "overlap": 5.26,
+            "combined": 3.95
+          },
+          "frontend": {
+            "cosine": 3.81,
+            "overlap": 6.8,
+            "combined": 4.71
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 4.14,
+        "keyword_overlap_score": 5.63,
+        "final_score": 4.59,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.1284
+          },
+          {
+            "term": "team",
+            "weight": 0.1058
+          },
+          {
+            "term": "platform",
+            "weight": 0.105
+          },
+          {
+            "term": "end",
+            "weight": 0.0856
+          },
+          {
+            "term": "learn",
+            "weight": 0.0856
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "770b70f6ed20e24df5e922e2e88ce8b3",
+      "source": "yc",
+      "company": "Maintouch",
+      "role": "Partnerships Lead",
+      "url": "https://www.workatastartup.com/jobs/123044",
+      "jd_text": "Maintouch is an AI agent platform that helps marketing teams build pipeline. Anyone can generate a blog post with Claude now. The hard part is everything around it: context, brand, approvals, and keeping it all working week after week. \n\nOur founder grew up working at his family's SEO agency, then got a BS and MS in machine learning from UC Berkeley. \n\n## The role\n\nYou build our partner channel from scratch. Agencies, fractional CMOs, investors and other companies that sell to marketers all talk to our buyers every day. Your job is to turn them into a pipeline engine.\n\n* Recruit and activate partners who resell, refer or deliver on Maintouch\n* Design the program: tiers, incentives, onboarding and enablement\n* Own partner-sourced pipeline and revenue\n* Run co-marketing and co-published research with partners\n* Find the integration and tech partners that make us easier to buy\n\n## What we're looking for\n\n* 3+ years in partnerships, channel sales, business development or agency-side roles. Former founders are a plus.\n* You've built a program, not just managed one\n* A network in the marketing, agency or VC world is a big plus\n* Great writer and communicator, willing to eat the shit\n* In person in SoHo, NYC\n\n## Why join\n\n* YC-backed, lean team of ex-founders, above-market comp\n* Build the partner channel from scratch and own it end to end\n* If you want to start a company one day, there's no better place to learn\n\n## Process\n\nFounder call, team call, take-home (please use AI), final call, offer. New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 3",
+      "match_score": 3.47,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.36,
+            "overlap": 4.97,
+            "combined": 3.14
+          },
+          "backend": {
+            "cosine": 1.27,
+            "overlap": 3.76,
+            "combined": 2.01
+          },
+          "frontend": {
+            "cosine": 2.67,
+            "overlap": 5.34,
+            "combined": 3.47
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 2.67,
+        "keyword_overlap_score": 5.34,
+        "final_score": 3.47,
+        "top_keywords": [
+          {
+            "term": "end",
+            "weight": 0.086
+          },
+          {
+            "term": "backed",
+            "weight": 0.0531
+          },
+          {
+            "term": "built",
+            "weight": 0.0352
+          },
+          {
+            "term": "platform",
+            "weight": 0.0352
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "6c1985812197716b16f42a832cee1361",
+      "source": "yc",
+      "company": "Whitespace",
+      "role": "Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/126074",
+      "jd_text": "### **Building world-class software**\r\n\r\nWe are rebuilding the software infrastructure of the supply chain. You will hold the line between AI slop and a well-crafted, thoughtfully designed product that is a joy to use. On a daily basis, this looks like:\r\n\r\n* **Talking to users** and iterating with them to discover their pain points and friction when using the software\r\n* **Prototyping UI/UX constantly** on new ideas and form factors. You should have a strong intuition for what's intuitive to use.\r\n* **Building evals** to improve agent performance\r\n\r\n### **Working closely with customers**\r\n\r\nYou will own relationships with customers as you iterate our product. For many of these customers, you will be the face of Whitespace for them. On a daily basis, this looks like:\r\n\r\n* **Building relationships with customers.** You're the technical advisor on their journey to AI adoption. You'll understand what they want to achieve with their business, and help them achieve that through Whitespace.\r\n* **Iterating the product with users.** You'll ship fast and iterate new features with our users. This means gathering constant feedback and working through signals (often noisy) to internalize what it means for the product.\r\n* **Solving technical issues for customers.** You are the first line of support. You should be super responsive at addressing their issues. Our customers rely on our software working.\r\n\r\n### **Solving hard technical problems**\r\n\r\nYou will solve technical problems that are largely unsolved by anyone in the world. Some of the ones we are working on today:\r\n\r\n* **Optimizing warehouse inventory.** This is a multi-reward objective with tons of edge cases and nuances that traditional ML algorithms can't handle.\r\n* **Connecting with legacy systems at scale.** We've been doing this by building agents to integrate seamlessly with ERP, CRM, WMS, and an assortment of legacy software. What used to take 2 months can now take 2 hours.\r\n* **Building a system to capture tribal knowledge.** It's very hard to capture knowledge that's been scattered across places and living in operators' heads for 20+ years.\r\n\r\n### **And most importantly, you'll be building the company with us.** \r\n\r\nThere's still a lot that we haven't figured out, like how to scale our product to serve the next 100+ customers, how to sell our product at scale, and how to create a strong company culture. As the first hire of the company, you'll play a huge role in the company for many years to come. London, England, GB fulltime none\nlocations: London, England, GB\nremote: no\nmin_experience: 1",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-11-30T20:54:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "3e03b865382f02fb728af836b5a64169",
       "source": "wellfound",
