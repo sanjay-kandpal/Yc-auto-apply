@@ -1,15 +1,690 @@
 {
-  "exported_at": "2026-12-01T14:26:52+00:00",
+  "exported_at": "2026-12-02T07:45:20+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1425,
+    "discovered": 1439,
     "pending_approval": 299,
     "submitted": 10,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "66364fbf474fef689ea03e53e862ce5c",
+      "source": "wellfound",
+      "company": "Projection Labs",
+      "role": "Founding AI Engineer — RL Environments & Evals",
+      "url": "https://wellfound.com/jobs/5143305-founding-ai-engineer-rl-environments-evals",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:18+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "8d3600c1d09c3d195c268d71743b293a",
+      "source": "wellfound",
+      "company": "Arivihan Technologies",
+      "role": "Frontend Engineer",
+      "url": "https://wellfound.com/jobs/4762814-frontend-engineer",
+      "jd_text": "Indore\nlocationNames: Indore",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:16+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "502d5f292989f42e7a2a3c6adac37c7a",
+      "source": "wellfound",
+      "company": "Arivihan Technologies",
+      "role": "JAVA Backend Engineer",
+      "url": "https://wellfound.com/jobs/5130406-java-backend-engineer",
+      "jd_text": "Indore\nlocationNames: Indore",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:14+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "a409fa69e5d9d1af8acc27b1fa4ee5c3",
+      "source": "wellfound",
+      "company": "Arivihan Technologies",
+      "role": "Backend Engineer (JAVA)",
+      "url": "https://wellfound.com/jobs/5138020-backend-engineer-java",
+      "jd_text": "Indore\nlocationNames: Indore",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:12+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "a242b98b5c6bf267d12d179fb9bfa364",
+      "source": "wellfound",
+      "company": "Tecavy",
+      "role": "Full-Stack Developer - AI SaaS",
+      "url": "https://wellfound.com/jobs/4897619-full-stack-developer-ai-saas",
+      "jd_text": "India Gate\nlocationNames: India Gate\nremote: true",
+      "match_score": 1.53,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:10+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.91,
+            "overlap": 0.66,
+            "combined": 1.53
+          },
+          "backend": {
+            "cosine": 1.16,
+            "overlap": 0.0,
+            "combined": 0.81
+          },
+          "frontend": {
+            "cosine": 0.0,
+            "overlap": 0.0,
+            "combined": 0.0
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 1.91,
+        "keyword_overlap_score": 0.66,
+        "final_score": 1.53,
+        "top_keywords": [
+          {
+            "term": "stack",
+            "weight": 0.2105
+          },
+          {
+            "term": "ai",
+            "weight": 0.1704
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "bae60ab1aecd74be4353525c7b2e6510",
+      "source": "wellfound",
+      "company": "AI47Labs",
+      "role": "Forward Deployed Engineer (FDE)",
+      "url": "https://wellfound.com/jobs/5149749-forward-deployed-engineer-fde",
+      "jd_text": "Noida\nlocationNames: Noida",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:07+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "8673933c5173dbcb2cc2047d68894059",
+      "source": "wellfound",
+      "company": "Livaa",
+      "role": "Mobile Developer (Android & iOS)",
+      "url": "https://wellfound.com/jobs/5143302-mobile-developer-android-ios",
+      "jd_text": "Hyderabad\nlocationNames: Hyderabad",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:05+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "825c5bb07ae58f027afc46d805b0fe76",
+      "source": "wellfound",
+      "company": "BrainSightAI",
+      "role": "MERN Stack Developer (Front End)",
+      "url": "https://wellfound.com/jobs/4385549-mern-stack-developer-front-end",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "542734e0bceb653906d25ac4a60a1c49",
+      "source": "wellfound",
+      "company": "AccioJob",
+      "role": "Full Stack Developer",
+      "url": "https://wellfound.com/jobs/5153833-ai-engineer-llm-engineer-clone",
+      "jd_text": "Bengaluru Gurgaon Pune Hyderabad Chennai\nlocationNames: Bengaluru Gurgaon Pune Hyderabad Chennai",
+      "match_score": 1.64,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.92,
+            "overlap": 0.99,
+            "combined": 1.64
+          },
+          "backend": {
+            "cosine": 1.3,
+            "overlap": 0.38,
+            "combined": 1.02
+          },
+          "frontend": {
+            "cosine": 1.51,
+            "overlap": 0.49,
+            "combined": 1.21
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 1.92,
+        "keyword_overlap_score": 0.99,
+        "final_score": 1.64,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.2351
+          },
+          {
+            "term": "stack",
+            "weight": 0.1776
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "0434cb46b7ea620143aac86b1b1e0326",
+      "source": "wellfound",
+      "company": "AccioJob",
+      "role": "Software Engineer (Backend)",
+      "url": "https://wellfound.com/jobs/5153831-forward-deployed-engineer-solutions-engineer-clone",
+      "jd_text": "Bengaluru Gurgaon Pune Hyderabad Chennai\nlocationNames: Bengaluru Gurgaon Pune Hyderabad Chennai",
+      "match_score": 2.87,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.45,
+            "overlap": 0.99,
+            "combined": 2.01
+          },
+          "backend": {
+            "cosine": 3.61,
+            "overlap": 1.13,
+            "combined": 2.86
+          },
+          "frontend": {
+            "cosine": 2.66,
+            "overlap": 1.46,
+            "combined": 2.3
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 3.61,
+        "keyword_overlap_score": 1.13,
+        "final_score": 2.87,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.2355
+          },
+          {
+            "term": "backend",
+            "weight": 0.1178
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1178
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3198ccd7ddffdb01822521196f6ca249",
+      "source": "wellfound",
+      "company": "AccioJob",
+      "role": "Forward Deployed Engineer / Solutions Engineer",
+      "url": "https://wellfound.com/jobs/5153830-ai-engineer-llm-engineer-clone",
+      "jd_text": "Bengaluru Gurgaon Pune Hyderabad Chennai\nlocationNames: Bengaluru Gurgaon Pune Hyderabad Chennai",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:45:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3c4fb3c8f1bfd9a4fb012c0be03fcbcd",
+      "source": "wellfound",
+      "company": "Cliperact",
+      "role": "Software Engineer - Javascript",
+      "url": "https://wellfound.com/jobs/3171258-software-engineer-javascript",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 2.57,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:44:59+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.45,
+            "overlap": 0.99,
+            "combined": 2.01
+          },
+          "backend": {
+            "cosine": 2.62,
+            "overlap": 1.13,
+            "combined": 2.17
+          },
+          "frontend": {
+            "cosine": 3.04,
+            "overlap": 1.46,
+            "combined": 2.57
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 3.04,
+        "keyword_overlap_score": 1.46,
+        "final_score": 2.57,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.3777
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1889
+          },
+          {
+            "term": "javascript",
+            "weight": 0.1889
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "db87a8e7d9cca7302c529f10e3397eb7",
+      "source": "wellfound",
+      "company": "Caspor AI",
+      "role": "Software Engineer",
+      "url": "https://wellfound.com/jobs/5153860-software-engineer",
+      "jd_text": "Houston\nlocationNames: Houston\nremote: true",
+      "match_score": 0.97,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:44:57+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.94,
+            "overlap": 0.33,
+            "combined": 0.76
+          },
+          "backend": {
+            "cosine": 1.0,
+            "overlap": 0.38,
+            "combined": 0.82
+          },
+          "frontend": {
+            "cosine": 1.17,
+            "overlap": 0.49,
+            "combined": 0.96
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 1.17,
+        "keyword_overlap_score": 0.49,
+        "final_score": 0.97,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.1814
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "cb2b4732946ad97327e27a61b3262888",
+      "source": "wellfound",
+      "company": "CipherSchools",
+      "role": "DSA Mentor (Java/C++) + SDE | CipherSchools",
+      "url": "https://wellfound.com/jobs/5156818-dsa-mentor-java-c-sde-cipherschools",
+      "jd_text": "Delhi Gurgaon Chandigarh Noida Mohali\nlocationNames: Delhi Gurgaon Chandigarh Noida Mohali",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-02T07:44:57+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "20812f10db47ca27ddbf08fdebaa2a92",
       "source": "wellfound",
