@@ -1,15 +1,488 @@
 {
-  "exported_at": "2026-12-03T17:57:32+00:00",
+  "exported_at": "2026-12-04T09:34:49+00:00",
   "daily_cap": 5,
-  "submitted_today": 1,
+  "submitted_today": 0,
   "counts": {
-    "discovered": 1458,
+    "discovered": 1468,
     "submitted": 11,
     "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "1b414190f0e9faab13d0b9bf7815b657",
+      "source": "wellfound",
+      "company": "Decentro",
+      "role": "Junior Security Engineer",
+      "url": "https://wellfound.com/jobs/4980132-junior-security-engineer",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:47+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c589c470da6662309bb96d08f36ee50d",
+      "source": "wellfound",
+      "company": "Decentro",
+      "role": "Front End Developer",
+      "url": "https://wellfound.com/jobs/3265562-front-end-developer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:45+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "e5cc5162216db3b93a1ab034e7eed2d6",
+      "source": "wellfound",
+      "company": "Decentro",
+      "role": "Software Development Engineer (SDE)",
+      "url": "https://wellfound.com/jobs/936512-ai-sde",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:42+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b4c772f7b98347c8cf392ddad7475913",
+      "source": "wellfound",
+      "company": "Circuit House Technologies",
+      "role": "Android Developer",
+      "url": "https://wellfound.com/jobs/4670304-android-developer",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:40+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "bcdb65716a499e28c576b3951ecbb93d",
+      "source": "wellfound",
+      "company": "Circuit House Technologies",
+      "role": "Frontend Engineer",
+      "url": "https://wellfound.com/jobs/4473355-frontend-engineer",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 3.61,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:37+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.86,
+            "overlap": 0.99,
+            "combined": 2.3
+          },
+          "backend": {
+            "cosine": 2.22,
+            "overlap": 0.75,
+            "combined": 1.78
+          },
+          "frontend": {
+            "cosine": 4.53,
+            "overlap": 1.46,
+            "combined": 3.6
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 4.53,
+        "keyword_overlap_score": 1.46,
+        "final_score": 3.61,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.4011
+          },
+          {
+            "term": "frontend",
+            "weight": 0.2453
+          },
+          {
+            "term": "engineer",
+            "weight": 0.2006
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fa5a4b98ce0ab7252d4dd5b48b6dee90",
+      "source": "wellfound",
+      "company": "Kodense",
+      "role": "Junior Forward Deployed Engineer",
+      "url": "https://wellfound.com/jobs/5206205-junior-forward-deployed-engineer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:35+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b1e060a4ab204b02b59656172e57f93a",
+      "source": "wellfound",
+      "company": "Health Compiler",
+      "role": "Web Developer",
+      "url": "https://wellfound.com/jobs/5206141-web-developer",
+      "jd_text": "Pune\nlocationNames: Pune",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:33+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "28b09e1da3443043f97e2e01aeb48e88",
+      "source": "wellfound",
+      "company": "InfinitologyAI",
+      "role": "Full Stack Software Engineer",
+      "url": "https://wellfound.com/jobs/5172504-full-stack-software-engineer",
+      "jd_text": "Gurugram\nlocationNames: Gurugram",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:30+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "17304599a8f522601db18c50e7625c5a",
+      "source": "wellfound",
+      "company": "troveo",
+      "role": "Frontend Full Stack Engineer",
+      "url": "https://wellfound.com/jobs/5192626-frontend-full-stack-engineer",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban\nremote: true",
+      "match_score": 3.13,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:28+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.44,
+            "overlap": 1.66,
+            "combined": 2.9
+          },
+          "backend": {
+            "cosine": 1.89,
+            "overlap": 0.75,
+            "combined": 1.55
+          },
+          "frontend": {
+            "cosine": 3.84,
+            "overlap": 1.46,
+            "combined": 3.13
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 3.84,
+        "keyword_overlap_score": 1.46,
+        "final_score": 3.13,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.3406
+          },
+          {
+            "term": "frontend",
+            "weight": 0.2083
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1703
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "11aaa363d658dc85e4356d085cc5d81d",
+      "source": "wellfound",
+      "company": "Nohl",
+      "role": "AI-First Software Engineer",
+      "url": "https://wellfound.com/jobs/5201153-ai-first-software-engineer",
+      "jd_text": "Kansas City\nlocationNames: Kansas City\nremote: true",
+      "match_score": 1.53,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T09:34:25+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.9,
+            "overlap": 0.33,
+            "combined": 1.43
+          },
+          "backend": {
+            "cosine": 2.03,
+            "overlap": 0.38,
+            "combined": 1.53
+          },
+          "frontend": {
+            "cosine": 0.94,
+            "overlap": 0.49,
+            "combined": 0.81
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 2.03,
+        "keyword_overlap_score": 0.38,
+        "final_score": 1.53,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.1793
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1465
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "5950c7c326e3968086331d19d44ca9df",
       "source": "yc",
