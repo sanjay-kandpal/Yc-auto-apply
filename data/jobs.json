@@ -1,15 +1,130 @@
 {
-  "exported_at": "2026-12-04T18:52:16+00:00",
+  "exported_at": "2026-12-04T20:24:14+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1478,
+    "discovered": 1480,
     "submitted": 11,
     "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "621599a891ccea5f910d3e8a986f62c1",
+      "source": "yc",
+      "company": "David AI",
+      "role": "Recruiting Coordinator",
+      "url": "https://www.workatastartup.com/jobs/127902",
+      "jd_text": "## **About David AI**\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n**About the Role**\n\nThis role will sit at the center of our recruiting effort, owning the coordination that keeps everything moving. You’ll collaborate with recruiters and hiring stakeholders, while gaining exposure to the full hiring lifecycle at a fast-growing AI company. This role is a great fit for an experienced coordinator looking to grow their career and will report to our Manager of People Operations & Recruiting Operations.\n\n**What You'll Do**\n\n- Own interview scheduling end-to-end across multiple roles with attention to detail and speed\n\n- Flex your project management muscle by owning scheduling timelines and SLAs — tracking progress, surfacing risks early, and keeping recruiters and hiring managers informed\n\n- Champion a white-glove candidate experience from start to finish — from clear, warm communications to greeting onsite candidates\n\n- Be a systems expert: maintain Ashby (our Applicant Tracking System) as the single source of truth, including stage updates, candidate notes, and pipeline hygiene\n\n- Build relationships and work closely with recruiters, hiring managers, and interviewers to keep every search on track\n\n- Help uplevel the processes and systems that power this function — looking for smarter, faster ways to work, including where AI tools can lighten the load\n\n- Have opportunities to work on recruiting operations projects, sourcing efforts, and more\n\n**What We're Looking For**\n\n- 1+ year of Recruiting Coordinator experience with Ashby ATS experience preferred\n\n- An interest in building a career in recruiting, sourcing, or talent-adjacent roles\n\n- Genuine care for the candidate experience and for building relationships\n\n- Strong written communication — your emails are clear, warm, and you follow up when needed\n\n- High energy but professional — you can read the room, whether it's a nervous candidate, a rushed hiring manager, or a founder coming up to you with a question\n\n- Exceptional organizational instincts — you notice what others miss and fix it without being asked\n\n- Strong command of Google Workspace (Gmail, Calendar, Docs, Sheets) for scheduling and communication\n\n- Comfortable operating in ambiguity and in a fast-paced office environment\n\n- Able to thrive working in office 5 days a week\n\n## **Benefits**\n\n- Unlimited PTO.\n\n- Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n- FSA & HSA access.\n\n- 401k access.\n\n- Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n- Unlimited company-sponsored Barry's classes.\n\n## **Visas**\n\nWe sponsor international candidates across several visa types, including H-1B _transfers_, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.\n\n San Francisco fulltime yes\nlocations: San Francisco\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T20:24:10+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "e46eb04aed48c446e71121a96f412354",
+      "source": "yc",
+      "company": "David AI",
+      "role": "Technical Product Manager, Evals",
+      "url": "https://www.workatastartup.com/jobs/127901",
+      "jd_text": "## **About David AI**\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n## **About the Evals team**\n\nThe Evals team at David AI builds the evaluation platform and the library of evals that AI labs and product teams use to measure how their voice models perform. Teams use the platform during development, to compare checkpoints during training, and to monitor models in production. The eval library includes benchmarks for areas like conversational dynamics and multilingual speech recognition, and we keep adding to it as models improve and new failure modes appear.\n\n## **About this role**\n\nWe’re hiring a Technical Product Manager to own our Evals product surface, from early prototypes through production scale. This includes the evaluation platform labs use across the model lifecycle, our library of evals and benchmarks, the pipelines and tooling behind scoring and review, and products for new markets. You'll need the technical depth to understand how voice models are trained and where they fail, the ability to build the first MVP yourself, and the judgment to work with engineering, research and customers to turn early evals into reliable products at scale.\n\n## **In this role, you will**\n\n- Own the strategy and roadmap for your area of the Evals platform, from 0→1 prototypes through scaled production systems.\n\n- Take full-stack accountability across product, research, engineering and customers, solving bottlenecks and ensuring delivery.\n\n- Turn our research team's evals into product workflows that customers can run, review and compare throughout model development.\n\n- Build the first version yourself (scripts, queries, dashboards and prototypes), then partner with engineering to implement it at scale.\n\n- Know when to move fast and when to slow down for alignment, with a bias for rapid prototyping.\n\n- Partner with Engineering, Forward Deployed Engineering, Research and Operations to focus the team on the most important problems and take new platform features from idea to deployment.\n\n- Use data to guide decisions, diagnose issues, and measure platform reliability, turnaround time, cost and customer adoption.\n\n## **Your background looks like**\n\n- Undergraduate degree in Computer Science or another technical / STEM field, or comparable work experience.\n\n- 2-8 years of experience in product, operations, consulting, or startup environments.\n\n- Direct experience as a product manager, technical program manager, founder, or technical operator accountable for outcomes.\n\n- A track record of building your own tools in operationally complex roles, or of taking a messy business problem from data foundation through analysis to implementation.\n\n- Systems thinker who can spot leverage points and design for scale and durability.\n\n- Strong product intuition, able to work with engineers and researchers to get to the right answer fast.\n\n- High-execution operator: fast, detail-oriented, and uncompromising on quality.\n\n- Collaborative and low-ego, willing to roll up your sleeves.\n\n## **Benefits**\n\n- Unlimited PTO.\n\n- Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n- FSA & HSA access.\n\n- 401k access.\n\n- Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n- Unlimited company-sponsored Barry's classes.\n\n## **Visas**\n\nWe sponsor international candidates across several visa types, including H-1B _transfers_, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.\n\n San Francisco New York City fulltime yes\nlocations: San Francisco New York City\nremote: no\nmin_experience: 5",
+      "match_score": 6.94,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-04T20:24:10+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.66,
+            "overlap": 9.93,
+            "combined": 6.94
+          },
+          "backend": {
+            "cosine": 5.46,
+            "overlap": 9.4,
+            "combined": 6.64
+          },
+          "frontend": {
+            "cosine": 3.24,
+            "overlap": 10.19,
+            "combined": 5.33
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 5.66,
+        "keyword_overlap_score": 9.93,
+        "final_score": 6.94,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.1346
+          },
+          {
+            "term": "team",
+            "weight": 0.1109
+          },
+          {
+            "term": "platform",
+            "weight": 0.1101
+          },
+          {
+            "term": "technical",
+            "weight": 0.1101
+          },
+          {
+            "term": "manager",
+            "weight": 0.0898
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "ac84b03f39f8d0fd4687ca6e84df499a",
       "source": "wellfound",
