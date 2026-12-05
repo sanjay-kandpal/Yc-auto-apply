@@ -1,15 +1,130 @@
 {
-  "exported_at": "2026-12-05T10:25:58+00:00",
+  "exported_at": "2026-12-05T16:53:22+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1487,
+    "discovered": 1489,
     "submitted": 11,
     "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "b48bd60f6c4d494fb721ba5ba9603565",
+      "source": "yc",
+      "company": "David AI",
+      "role": "Staff Product Designer",
+      "url": "https://www.workatastartup.com/jobs/128224",
+      "jd_text": "## **About David AI**\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n**About this role**\n\nWe're hiring a **Staff Product Designer** to join our Design team, which crafts the experiences and products behind every dataset and eval we deliver. You'll design for three groups: AI researchers who need to trust the data we send them, global contributors who record and review audio for us, and operators who manage quality across many projects. You'll own design across entire products, from discovery and concept exploration through to the smallest implementation details, and help shape product direction alongside engineering. As a senior member of a small design team, you'll also help define how we work and the culture of design at David AI.\n\n**In this role, you will**\n\n- Own end-to-end product design across core product surfaces, from discovery and concept exploration to shipped product.\n\n- Translate complex technical workflows for contributors, operators and AI researchers into intuitive, efficient, thoughtfully crafted experiences.\n\n- Define and synthesize user requirements that shape our product strategy, partnering closely with engineering to identify opportunities and define what we build.\n\n- Champion a high bar for design craft, from information architecture and interaction design to visual execution and the smallest implementation details.\n\n- Prototype rapidly with AI tools alongside Figma to test ideas with real users and move fast.\n\n- Build and define our design system so a small team can ship consistent, polished product\n\n**Your background looks like**\n\n- 8+ years of product design experience, with a portfolio that shows strong UX thinking and visual polish.\n\n- Experience owning entire products or major product areas, not just features.\n\n- Experience designing complex, workflow-heavy or data-dense products such as internal tools, marketplaces or ops platforms.\n\n- High agency: you find the right problems to solve and take them from ambiguity to shipped product without waiting for direction.\n\n- Thrives in a dynamic, fast-paced environment and ships often while maintaining the quality bar.\n\n- Fluent in AI tools for prototyping (e.g. Cursor, Claude, v0) in addition to Figma.\n\n- Clear communicator who can influence product direction with engineers, researchers and leadership.\n\n**Bonus points if you have**\n\n- Startup experience at a high-growth AI company\n\n- Experience designing for crowd or contributor workforces\n\n- An interest in audio, voice interfaces or speech technology\n\n## **Benefits**\n\n- Unlimited PTO.\n\n- Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n- FSA & HSA access.\n\n- 401k access.\n\n- Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n- Unlimited company-sponsored Barry's classes.\n\n## **Visas**\n\nWe sponsor international candidates across several visa types, including H-1B _transfers_, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.\n\n San Francisco fulltime yes\nlocations: San Francisco\nremote: no\nmin_experience: 8",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T16:53:19+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "81c876f909400b4e13a778a855cae4d3",
+      "source": "yc",
+      "company": "David AI",
+      "role": "Senior IT Systems Engineer",
+      "url": "https://www.workatastartup.com/jobs/128223",
+      "jd_text": "## **About David AI**\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n## **About this role**\n\nWe're hiring a **Senior IT Systems Engineer** to own the physical and virtual systems that keep David AI running and secure. That spans the office (network, Wi‑Fi, AV and meeting rooms) and the company's devices, identity, access and software vendors. In a larger company this work would be split across several teams; here you'll do all of it, and set how IT and security work at David AI as we grow.\n\n## **In this role, you will**\n\n- Design, run and secure our office networks across San Francisco and New York, including Wi‑Fi, firewalls, switching and VPN.\n\n- Own the office's physical tech and security: AV, meeting room infrastructure, access control and the hardware our team relies on every day.\n\n- Manage our device fleet through MDM (Jamf or equivalent) across Mac and Linux.\n\n- Own identity and access in Okta, and automate onboarding and offboarding so people have the right access on day one and lose it on their last day.\n\n- Manage IT and security vendors, from evaluation and contracts to day-to-day relationships.\n\n- Build internal automation and tooling, using scripting and AI tools, so IT scales without adding headcount.\n\n- Help drive our compliance work (SOC 2, GDPR) by putting in place the controls and evidence auditors need.\n\n- Access and security key administration using tools like Okta, Infisical and other technologies.\n\n## **Your background looks like**\n\n- 5+ years in IT systems engineering, with meaningful exposure to security.\n\n- Startup experience is required: you've been the person who figures it out without a big team behind you.\n\n- Strong networking skills: you've designed and run office networks and are comfortable with Wi‑Fi, VLANs, firewalls, VPNs and cloud networking.\n\n- Hands-on experience with MDM (Jamf or equivalent) and Okta or similar identity providers.\n\n- Experience setting up and supporting office AV and meeting room systems.\n\n- Scripting fluency in Bash or Python, and working knowledge of AWS or GCP.\n\n- Demonstrated examples of building automation solutions, preferably with AI Tooling.\n\n- A strong generalist who enjoys wearing many hats, owns a wide surface area and moves quickly.\n\n## **Bonus points if you have**\n\n- Startup experience at a high-growth AI company\n\n- Experience helping build or scale a design team's practices, rituals or culture\n\n- Experience designing for crowd or contributor workforces\n\n- An interest in audio, voice interfaces or speech technology\n\n## **Benefits**\n\n- Unlimited PTO.\n\n- Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n- FSA & HSA access.\n\n- 401k access.\n\n- Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n- Unlimited company-sponsored Barry's classes.\n\n## **Visas**\n\nWe sponsor international candidates across several visa types, including H-1B _transfers_, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.\n\n San Francisco fulltime yes\nlocations: San Francisco\nremote: no\nmin_experience: 5",
+      "match_score": 6.3,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T16:53:19+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.03,
+            "overlap": 9.27,
+            "combined": 6.3
+          },
+          "backend": {
+            "cosine": 4.87,
+            "overlap": 8.65,
+            "combined": 6.0
+          },
+          "frontend": {
+            "cosine": 3.12,
+            "overlap": 10.68,
+            "combined": 5.39
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 5.03,
+        "keyword_overlap_score": 9.27,
+        "final_score": 6.3,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.2255
+          },
+          {
+            "term": "access",
+            "weight": 0.1434
+          },
+          {
+            "term": "security",
+            "weight": 0.1253
+          },
+          {
+            "term": "experience",
+            "weight": 0.1229
+          },
+          {
+            "term": "team",
+            "weight": 0.0928
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "aac52ad011056167a1887b9d9f7702bb",
       "source": "wellfound",
