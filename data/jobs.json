@@ -1,15 +1,286 @@
 {
-  "exported_at": "2026-12-05T06:10:35+00:00",
+  "exported_at": "2026-12-05T10:25:58+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1481,
+    "discovered": 1487,
     "submitted": 11,
     "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "aac52ad011056167a1887b9d9f7702bb",
+      "source": "wellfound",
+      "company": "Teal India",
+      "role": "Data Engineer (YOE 0.6-2)",
+      "url": "https://wellfound.com/jobs/4246035-data-engineer-yoe-0-2",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T10:25:55+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "882fc2b5ce8fd7f057c7c76196ced95a",
+      "source": "wellfound",
+      "company": "Hebbrix",
+      "role": "Frontend Developer (React)",
+      "url": "https://wellfound.com/jobs/5154541-frontend-developer-react",
+      "jd_text": "Ahmedabad\nlocationNames: Ahmedabad",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T10:25:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5e0d9e30ea826f178b163e17089c1ec2",
+      "source": "wellfound",
+      "company": "Hebbrix",
+      "role": "Backend and AI Engineer (Python, LLMs)",
+      "url": "https://wellfound.com/jobs/5154547-backend-and-ai-engineer-python-llms",
+      "jd_text": "Ahmedabad\nlocationNames: Ahmedabad",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T10:25:51+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "6c9bdd5197bbef8776290b485ede8cdf",
+      "source": "wellfound",
+      "company": "Botsplash",
+      "role": "Mobile App Developer (React Native & Node.js)",
+      "url": "https://wellfound.com/jobs/5210955-fullstack-engineer-node-js-react-postgresql-clone",
+      "jd_text": "India Gate\nlocationNames: India Gate\nremote: true",
+      "match_score": 6.66,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T10:25:48+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.79,
+            "overlap": 1.32,
+            "combined": 4.45
+          },
+          "backend": {
+            "cosine": 5.01,
+            "overlap": 1.5,
+            "combined": 3.96
+          },
+          "frontend": {
+            "cosine": 8.68,
+            "overlap": 1.94,
+            "combined": 6.66
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 8.68,
+        "keyword_overlap_score": 1.94,
+        "final_score": 6.66,
+        "top_keywords": [
+          {
+            "term": "app",
+            "weight": 0.1377
+          },
+          {
+            "term": "js",
+            "weight": 0.1377
+          },
+          {
+            "term": "native",
+            "weight": 0.1377
+          },
+          {
+            "term": "node",
+            "weight": 0.1377
+          },
+          {
+            "term": "react",
+            "weight": 0.1377
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c43f56c6f885748e90a77a9dfc996a62",
+      "source": "wellfound",
+      "company": "CipherSchools",
+      "role": "Microsoft Certified Trainer (MCT) | CipherSchools",
+      "url": "https://wellfound.com/jobs/5232719-dsa-mentor-java-c-sde-cipherschools-clone",
+      "jd_text": "Delhi Gurgaon Chandigarh Noida Mohali\nlocationNames: Delhi Gurgaon Chandigarh Noida Mohali",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T10:25:46+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c488dca5192c837ddf42c1497ef91871",
+      "source": "wellfound",
+      "company": "CipherSchools",
+      "role": "AI/ML Mentor | CipherSchools",
+      "url": "https://wellfound.com/jobs/5232134-dsa-mentor-java-c-sde-cipherschools-clone",
+      "jd_text": "Delhi Gurgaon Chandigarh Noida Mohali\nlocationNames: Delhi Gurgaon Chandigarh Noida Mohali",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-05T10:25:46+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "50d34edc8e4e57e2251d06063a0bae74",
       "source": "yc",
