@@ -1,15 +1,301 @@
 {
-  "exported_at": "2026-12-07T06:24:52+00:00",
+  "exported_at": "2026-12-07T11:14:38+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1499,
+    "discovered": 1504,
     "submitted": 11,
     "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "fe665179468d18c1ac2854e07947eda9",
+      "source": "wellfound",
+      "company": "Leovian Logic",
+      "role": "Software Developer Who Can Actually Talk to Clients",
+      "url": "https://wellfound.com/jobs/5237773-software-developer-who-can-actually-talk-to-clients",
+      "jd_text": "Missouri\nlocationNames: Missouri\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-07T11:14:36+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5c4185feaf1325be8ef95366a8219812",
+      "source": "wellfound",
+      "company": "The Data Family",
+      "role": "Full-Stack AI Engineer",
+      "url": "https://wellfound.com/jobs/5240770-full-stack-ai-engineer",
+      "jd_text": "Bangalore Urban Delhi\nlocationNames: Bangalore Urban Delhi\nremote: true",
+      "match_score": 2.8,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-07T11:14:33+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.44,
+            "overlap": 1.32,
+            "combined": 2.8
+          },
+          "backend": {
+            "cosine": 2.77,
+            "overlap": 0.75,
+            "combined": 2.16
+          },
+          "frontend": {
+            "cosine": 1.84,
+            "overlap": 0.97,
+            "combined": 1.58
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.44,
+        "keyword_overlap_score": 1.32,
+        "final_score": 2.8,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.2852
+          },
+          {
+            "term": "stack",
+            "weight": 0.2155
+          },
+          {
+            "term": "ai",
+            "weight": 0.1744
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1426
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "224ea9637902b7dd5ae982af5fe55ecd",
+      "source": "wellfound",
+      "company": "Compuco",
+      "role": "CiviCRM / PHP Engineer (Mid-level to Senior)",
+      "url": "https://wellfound.com/jobs/5243152-civicrm-php-engineer-mid-level-to-senior",
+      "jd_text": "London\nlocationNames: London\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-07T11:14:31+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "1cd2163b242ee1ee088780fa34c47b26",
+      "source": "wellfound",
+      "company": "AI Interview Assistant",
+      "role": "Full Stack Developer",
+      "url": "https://wellfound.com/jobs/5206416-data-analyst-clone",
+      "jd_text": "California\nlocationNames: California\nremote: true",
+      "match_score": 0.93,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-07T11:14:29+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.05,
+            "overlap": 0.66,
+            "combined": 0.94
+          },
+          "backend": {
+            "cosine": 0.0,
+            "overlap": 0.0,
+            "combined": 0.0
+          },
+          "frontend": {
+            "cosine": 0.0,
+            "overlap": 0.0,
+            "combined": 0.0
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 1.05,
+        "keyword_overlap_score": 0.66,
+        "final_score": 0.93,
+        "top_keywords": [
+          {
+            "term": "stack",
+            "weight": 0.2685
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "caaa80e5bf65f2b4957a8702de7ad0c2",
+      "source": "wellfound",
+      "company": "Simplismart",
+      "role": "Full Stack Engineer – Data Platform",
+      "url": "https://wellfound.com/jobs/5243217-full-stack-engineer-data-platform",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru",
+      "match_score": 8.88,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-07T11:14:27+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 11.83,
+            "overlap": 1.99,
+            "combined": 8.88
+          },
+          "backend": {
+            "cosine": 10.86,
+            "overlap": 1.5,
+            "combined": 8.06
+          },
+          "frontend": {
+            "cosine": 9.89,
+            "overlap": 1.94,
+            "combined": 7.5
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 11.83,
+        "keyword_overlap_score": 1.99,
+        "final_score": 8.88,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.5557
+          },
+          {
+            "term": "stack",
+            "weight": 0.4198
+          },
+          {
+            "term": "data",
+            "weight": 0.2778
+          },
+          {
+            "term": "engineer",
+            "weight": 0.2778
+          },
+          {
+            "term": "platform",
+            "weight": 0.2778
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "b60d87ab069f48e38a43aa4e183c4d77",
       "source": "wellfound",
