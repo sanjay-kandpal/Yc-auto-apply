@@ -1,15 +1,483 @@
 {
-  "exported_at": "2026-12-09T09:49:34+00:00",
+  "exported_at": "2026-12-09T14:32:58+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1520,
+    "discovered": 1529,
     "submitted": 11,
     "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "b053e23c9cf534122c217ce8121943f8",
+      "source": "wellfound",
+      "company": "Vistaar Digital Communications Jobs",
+      "role": "AI Developer",
+      "url": "https://wellfound.com/jobs/5245390-ai-developer",
+      "jd_text": "Borivali East\nlocationNames: Borivali East",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3ed47cbb85d22bfcba2f7826f620dc3b",
+      "source": "wellfound",
+      "company": "recruitSG",
+      "role": "IT Executive (Mid-Career Programme)",
+      "url": "https://wellfound.com/jobs/5254115-it-executive-mid-career-programme",
+      "jd_text": "Singapore\nlocationNames: Singapore",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:54+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "d9d9f917e9be264957825d14fc4f7520",
+      "source": "wellfound",
+      "company": "Tekraken",
+      "role": "Junior software engineer, CKD clients engineering",
+      "url": "https://wellfound.com/jobs/5243318-junior-software-engineer-ckd-clients-engineering",
+      "jd_text": "Austin\nlocationNames: Austin\nremote: true",
+      "match_score": 0.82,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:51+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.77,
+            "overlap": 0.33,
+            "combined": 0.64
+          },
+          "backend": {
+            "cosine": 0.83,
+            "overlap": 0.38,
+            "combined": 0.69
+          },
+          "frontend": {
+            "cosine": 0.96,
+            "overlap": 0.49,
+            "combined": 0.82
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 0.96,
+        "keyword_overlap_score": 0.49,
+        "final_score": 0.82,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.149
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "d3eb5a406ff517b96359447607f148a4",
+      "source": "wellfound",
+      "company": "Rezifi",
+      "role": "Fresher Backend SDE",
+      "url": "https://wellfound.com/jobs/5269014-fresher-backend-sde",
+      "jd_text": "Haryana\nlocationNames: Haryana\nremote: true",
+      "match_score": 1.78,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:49+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.89,
+            "overlap": 0.33,
+            "combined": 0.72
+          },
+          "backend": {
+            "cosine": 2.38,
+            "overlap": 0.38,
+            "combined": 1.78
+          },
+          "frontend": {
+            "cosine": 0.55,
+            "overlap": 0.49,
+            "combined": 0.53
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 2.38,
+        "keyword_overlap_score": 0.38,
+        "final_score": 1.78,
+        "top_keywords": [
+          {
+            "term": "backend",
+            "weight": 0.1714
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5948c8552d4d88a76318d4c8ff8b1e26",
+      "source": "wellfound",
+      "company": "Rezifi",
+      "role": "Fresher Gen AI Engineer",
+      "url": "https://wellfound.com/jobs/5269013-fresher-gen-ai-engineer",
+      "jd_text": "Haryana\nlocationNames: Haryana\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:47+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "dab089890dfe65a592d3da7398d493dd",
+      "source": "wellfound",
+      "company": "Rezifi",
+      "role": "Fresher Frontend SDE",
+      "url": "https://wellfound.com/jobs/5269012-fresher-frontend-sde",
+      "jd_text": "Haryana\nlocationNames: Haryana\nremote: true",
+      "match_score": 1.29,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:45+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.66,
+            "overlap": 0.33,
+            "combined": 0.56
+          },
+          "backend": {
+            "cosine": 0.0,
+            "overlap": 0.0,
+            "combined": 0.0
+          },
+          "frontend": {
+            "cosine": 1.64,
+            "overlap": 0.49,
+            "combined": 1.29
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 1.64,
+        "keyword_overlap_score": 0.49,
+        "final_score": 1.29,
+        "top_keywords": [
+          {
+            "term": "frontend",
+            "weight": 0.2081
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b94b0c68ae34c3db0d81100e5fa534b5",
+      "source": "wellfound",
+      "company": "IDfy - Baldor Technologies",
+      "role": "Senior Software Engineer",
+      "url": "https://wellfound.com/jobs/5268079-senior-software-engineer",
+      "jd_text": "Mumbai\nlocationNames: Mumbai",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:43+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "bffa4650dd8e6d04ad9ab970380d26b0",
+      "source": "wellfound",
+      "company": "AveFold",
+      "role": "Software Engineer",
+      "url": "https://wellfound.com/jobs/5243205-software-engineer",
+      "jd_text": "San Francisco Bengaluru Cape Town\nlocationNames: San Francisco Bengaluru Cape Town\nremote: true",
+      "match_score": 1.82,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:43+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.76,
+            "overlap": 0.66,
+            "combined": 1.43
+          },
+          "backend": {
+            "cosine": 1.88,
+            "overlap": 0.75,
+            "combined": 1.54
+          },
+          "frontend": {
+            "cosine": 2.18,
+            "overlap": 0.97,
+            "combined": 1.82
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 2.18,
+        "keyword_overlap_score": 0.97,
+        "final_score": 1.82,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.2258
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1129
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b29e54d356779f84454865bc65a9c6ea",
+      "source": "wellfound",
+      "company": "Patronus",
+      "role": "Full stack Engineer",
+      "url": "https://wellfound.com/jobs/5256399-full-stack-engineer-ai-data-pipelines-clone",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru",
+      "match_score": 4.95,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-09T14:32:41+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.5,
+            "overlap": 1.32,
+            "combined": 4.95
+          },
+          "backend": {
+            "cosine": 5.02,
+            "overlap": 0.75,
+            "combined": 3.74
+          },
+          "frontend": {
+            "cosine": 5.84,
+            "overlap": 0.97,
+            "combined": 4.38
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 6.5,
+        "keyword_overlap_score": 1.32,
+        "final_score": 4.95,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.6043
+          },
+          {
+            "term": "stack",
+            "weight": 0.4565
+          },
+          {
+            "term": "engineer",
+            "weight": 0.3021
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "dca058a9c1b22dbea8ecaa8151efaaac",
       "source": "wellfound",
