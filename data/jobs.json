@@ -1,15 +1,139 @@
 {
-  "exported_at": "2026-12-10T02:30:45+00:00",
+  "exported_at": "2026-12-10T07:28:47+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
+    "discovered": 1541,
     "pending_approval": 303,
-    "discovered": 1539,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "9081b10896515cf48c530b3eacd749b0",
+      "source": "wellfound",
+      "company": "JATGS",
+      "role": "Software Engineer",
+      "url": "https://wellfound.com/jobs/5243531-software-engineer",
+      "jd_text": "San Francisco\nlocationNames: San Francisco\nremote: true",
+      "match_score": 0.82,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T07:28:46+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.77,
+            "overlap": 0.33,
+            "combined": 0.64
+          },
+          "backend": {
+            "cosine": 0.83,
+            "overlap": 0.38,
+            "combined": 0.69
+          },
+          "frontend": {
+            "cosine": 0.96,
+            "overlap": 0.49,
+            "combined": 0.82
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 0.96,
+        "keyword_overlap_score": 0.49,
+        "final_score": 0.82,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.149
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3c341bf26b324c0e38c159c490c8316b",
+      "source": "wellfound",
+      "company": "Beam Health",
+      "role": "Forward Deployed Software Engineer",
+      "url": "https://wellfound.com/jobs/5269079-forward-deployed-software-engineer",
+      "jd_text": "New York City New Jersey\nlocationNames: New York City New Jersey\nremote: true",
+      "match_score": 0.9,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T07:28:43+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.7,
+            "overlap": 0.66,
+            "combined": 0.69
+          },
+          "backend": {
+            "cosine": 0.75,
+            "overlap": 0.75,
+            "combined": 0.75
+          },
+          "frontend": {
+            "cosine": 0.87,
+            "overlap": 0.97,
+            "combined": 0.9
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 0.87,
+        "keyword_overlap_score": 0.97,
+        "final_score": 0.9,
+        "top_keywords": [
+          {
+            "term": "deployed",
+            "weight": 0.0901
+          },
+          {
+            "term": "engineer",
+            "weight": 0.0901
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "442cc614ade8d39a74e3762ddcb648b4",
       "source": "yc",
