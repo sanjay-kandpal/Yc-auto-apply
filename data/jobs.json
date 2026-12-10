@@ -1,15 +1,91 @@
 {
-  "exported_at": "2026-12-10T07:28:47+00:00",
+  "exported_at": "2026-12-10T19:18:52+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1541,
+    "discovered": 1542,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "dcf1a4b26277bc998f5acb42ffb68e74",
+      "source": "yc",
+      "company": "Solve Intelligence",
+      "role": "US Full Stack Engineer (Back-End Leaning)",
+      "url": "https://www.workatastartup.com/jobs/129478",
+      "jd_text": "At **Solve Intelligence** , we aren’t just \"using\" AI - we are building the proprietary algorithms that define the future of Intellectual Property. We have real paying users, massive traction, and a mission to build a billion-dollar company.\n\n🏗️ The Role: Full Stack Engineer. (Back-End Leaning)\n\nWe are looking for a super-talented engineer to help us build state-of-the-art AI products **extremely fast**. You will lead the development of algorithms that push the envelope of what is possible with LLMs.\n\n**What you’ll own:**\n\n- **Production-Ready AI:** Develop and deploy proprietary algorithms that significantly increase the quality of generated patents.\n\n- **SOTA Evaluation Pipelines:** Build a robust, high-scale evaluation framework to benchmark our proprietary models and steer the direction of our R&D.\n\n- **Advanced Prompt Engineering:** Research and implement cutting-edge prompting methods to maximize model efficacy.\n\n- **Full-Stack Impact:** While focused on AI, you’ll work across the stack (Python, Postgres, React) to ensure our research translates into a seamless user experience.\n\n💡 About Solve Intelligence\n\nWe are the fastest-growing startup transforming the IP landscape. Our AI platform manages everything from invention harvesting to patent generation.\n\n- **Growth:** 20-30% MoM revenue growth; selling to 700+ global IP teams (DLA Piper, tech giants, and boutiques).\n\n- **Impact:** Users report 50-90% efficiency improvements.\n\n- **Backing:** Recently featured in[  Sifted ](https://sifted.eu/articles/solve-intelligence-visionaries-20vc) following our **$40M Series B** announcement, bringing our total funding to **$55M** from elite investors including **Y Combinator, 20VC, Visionaries and others**.\n\n👋 Co-Founders & Team\n\nYou will work directly with a founding team of AI PhDs and elite engineers:\n\n- [ Sanj ](https://www.linkedin.com/in/sanj-ahilan-844b33137/) **(CRO):** PhD in AI (Gatsby Unit, UCL), ex-Huawei R&D, former lead at Magic Carpet AI (acquired).\n\n- [ Chris ](https://www.linkedin.com/in/chris-parsonson/) **(CEO):** PhD in AI (UCL), published researcher, ex-Dyson and Alan Turing Institute.\n\n- [ Angus ](https://www.linkedin.com/in/angus-parsonson/) **(CTO):** MEng Computer Science, ex-Qualcomm and Coremont (Brevan Howard).\n\n🚀 Who You Are\n\nWe are a young company of highly motivated \"hackers\" building at a relentless pace.\n\n- **Speed is your default:** You want to put things in the hands of customers in days, not months.\n\n- **You are a grinder:** You have a strong work ethic and are willing to go the extra mile (long nights/weekends) to achieve excellence.\n\n- **You are an optimist:** You thrive in a high-energy, positive environment and take extreme ownership of your outcomes.\n\n🛠️ What You Bring\n\n**Must-Haves:**\n\n- **Expert Python Skills:** Deep experience building and shipping AI solutions.\n\n- **Production Experience:** A history of shipping algorithms and/or evaluation pipelines into live environments.\n\n- **LLM Mastery:** Practical experience with prompt engineering and modern LLM architectures.\n\n- **Technical Versatility:** Familiarity with the full stack (Postgres, TypeScript, React).\n\n- **Clear Communication:** Ability to articulate complex technical decisions clearly.\n\n**Nice-to-Haves:**\n\n- Publications at top ML conferences (NeurIPS, ICLR, ICML).\n\n- Familiarity with frameworks like OpenAI Evals.\n\n- A history of interesting GitHub contributions or \"impressively difficult\" side projects.\n\n🎁 What We Offer\n\n- **Salary:** Competitive base, plus significant equity.\n\n- **Founding impact:** You’ll shape our US engineering team from day one.\n\n- **Benefits:** Comprehensive health, dental and vision cover, a 401(k), enhanced parental leave and meals in the office.\n\n- **Location:** In person in New York, 5 days a week.\n\n**Ready to build the future of AI? Apply now. 🚀**\n\n New York fulltime yes\nlocations: New York\nremote: no",
+      "match_score": 8.85,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T19:18:48+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 8.24,
+            "overlap": 10.26,
+            "combined": 8.84
+          },
+          "backend": {
+            "cosine": 6.54,
+            "overlap": 9.02,
+            "combined": 7.28
+          },
+          "frontend": {
+            "cosine": 6.56,
+            "overlap": 10.68,
+            "combined": 7.8
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 8.24,
+        "keyword_overlap_score": 10.26,
+        "final_score": 8.85,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.2946
+          },
+          {
+            "term": "stack",
+            "weight": 0.1654
+          },
+          {
+            "term": "team",
+            "weight": 0.0993
+          },
+          {
+            "term": "algorithms",
+            "weight": 0.0876
+          },
+          {
+            "term": "experience",
+            "weight": 0.0876
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "9081b10896515cf48c530b3eacd749b0",
       "source": "wellfound",
