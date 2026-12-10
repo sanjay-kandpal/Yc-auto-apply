@@ -1,15 +1,894 @@
 {
-  "exported_at": "2026-12-09T14:32:58+00:00",
+  "exported_at": "2026-12-10T02:30:45+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1529,
+    "pending_approval": 303,
+    "discovered": 1539,
     "submitted": 11,
-    "pending_approval": 299,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "442cc614ade8d39a74e3762ddcb648b4",
+      "source": "yc",
+      "company": "YouShift",
+      "role": "Product Engineer",
+      "url": "https://www.workatastartup.com/jobs/129077",
+      "jd_text": "### **About YouShift**\n\nHealthcare runs on people — but the systems that manage them are outdated. At YouShift, we’re building the AI-powered workforce OS for healthcare teams. Our platform replaces spreadsheets and fragmented legacy tools with an intelligent scheduling engine managed by AI agents that handles complex rules, compliance, and real-world operational constraints at scale.\n\nOur investors include Y Combinator (YC) and Bain Capital Ventures—partners who believe in our mission to redefine how hospitals operate. We’re channeling this investment into building a world-class team: people with relentless drive, sharp problem-solving skills, and the passion to push limits in a fast-paced, high-intensity environment. If this resonates, you belong at YouShift.\n\n### **About The Role**\n\nFull-Stack Engineers at YouShift own meaningful parts of the product and infrastructure end-to-end.\n\nThis role combines building new capabilities while improving systems already running in production. You will design systems from scratch — and take responsibility for their reliability once they’re live.\n\nYou won’t just implement specs. You’ll help define them.\n\nYou’ll work across:\n\n* Frontend: React (web), potentially React Native (mobile)\n* Backend: TypeScript, Node, PostgreSQL\n* Architecture: Strong domain modeling, hexagonal design principles\n* Infrastructure: AWS, deployments, monitoring, production debugging\n\n### **What You’ll Do**\n\n* Build and own product features end-to-end: UI → API → database → deployment.\n* Design clear interfaces for complex workflows (scheduling, rules engines, approvals, operations dashboards).\n* Model real-world operational constraints in clean, maintainable systems.\n* Improve reliability: testing strategy, CI/CD, observability, performance.\n* Debug production issues thoughtfully and systematically.\n* Ship frequently and iterate with real users.\n* Use modern AI development tooling to move faster without lowering quality.\n\n### **What We’re Looking For**\n\n* 2+ years (or equivalent experience) shipping production software in high-ownership environments.\n* Strong in TypeScript and comfortable across the stack (React + Node).\n* Solid fundamentals in data modeling and backend system design.\n* Good product instincts — you care about usability and clarity.\n* High agency: you take ownership of problems and drive them to completion.\n* Pragmatic but disciplined: you value clean abstractions and systems that can evolve.\n\n### **Nice to Have**\n\n* React Native experience.\n* Experience with strongly-typed API patterns (tRPC, Zod, TanStack Query).\n* Familiarity with constraint-based systems or scheduling logic.\n* AWS experience and Terraform (deployments, networking basics, observability).\n* Experience improving testing and QA pipelines.\n\n### **What It’s Like to Join**\n\n* Small team. High ownership. No bureaucracy.\n* You’ll design systems and see them in production quickly.\n* We move fast and expect intensity.\n* Real customers. Real operational impact.\n* Early equity and meaningful technical influence.\n\nIf you’re excited about building deep systems that handle real-world complexity — and taking responsibility for the full lifecycle of what you ship — we’d love to talk. New York, NY, US fulltime none\nlocations: New York, NY, US\nremote: no\nmin_experience: 1",
+      "match_score": 11.47,
+      "resume_variant": "frontend",
+      "draft_answer": "At NeoStats, I built the React front end for an occupational hygiene reporting portal end-to-end, scoped requirements directly with clients, and optimized reporting APIs using Redis to cut fetch latency from 500ms to 10ms. For YouShift, I want to bring that same high-ownership approach to designing intuitive interfaces and reliable data pipelines for complex healthcare workflows.\nGitHub: https://github.com/sanjay-kandpal",
+      "status": "pending_approval",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 8.87,
+            "overlap": 12.91,
+            "combined": 10.08
+          },
+          "backend": {
+            "cosine": 7.62,
+            "overlap": 12.03,
+            "combined": 8.95
+          },
+          "frontend": {
+            "cosine": 9.93,
+            "overlap": 15.05,
+            "combined": 11.46
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 9.93,
+        "keyword_overlap_score": 15.05,
+        "final_score": 11.47,
+        "top_keywords": [
+          {
+            "term": "real",
+            "weight": 0.1393
+          },
+          {
+            "term": "experience",
+            "weight": 0.1161
+          },
+          {
+            "term": "production",
+            "weight": 0.1161
+          },
+          {
+            "term": "end",
+            "weight": 0.1136
+          },
+          {
+            "term": "react",
+            "weight": 0.0928
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": "2026-12-10T02:30:33+00:00",
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "00ebad00abdc786e6879bed5c88165fc",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "GTM Lead US",
+      "url": "https://www.workatastartup.com/jobs/129116",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n## The role\n\nAs GTM Lead US, you will help take Parallel from zero to its first paying hospitals in the US. You will work side by side with Paul, our CEO and co-founder, who leads the US launch on the ground. You are our first US hire: you will build the pipeline, run discovery and the first pilots, and turn what works into a playbook the next hires can follow.\n\nParallel uses AI to reduce administrative workload in hospitals, starting with medical coding. Our product is live in around 100 French hospitals and clinics, and the US is one of our first two international markets, with Germany.\n\n- **Reports to:** Paul Lafforgue, CEO and co-founder.\n\n- **Location:** New York, in person with Paul. Regular travel to hospitals and conferences across the US. 4 weeks of onboarding in Paris at the start.\n\n- **Team:** you will help hire the next 3 to 5 people in 2027 and shape the team for 2027.\n\n**Your mission for 2027:** with Paul, sign the first US pilots, convert them into paying contracts and build a repeatable playbook.\n\n## What you will do\n\n1. **Build and run the pipeline**\n\n2. **Sign and run the first pilots**\n\n3. **Build the US playbook**\n\n4. **Make Parallel visible in the US**\n\n5. **Help build the team**\n\n## Who you are\n\n**Experience**\n\n- Based in the US, with US work authorization.\n\n- 3 to 6 years of experience, including at least 2 years in a customer-facing role with US hospitals or health systems: health-tech sales or business development, revenue cycle, or consulting for providers.\n\n- At least one early-stage or scale-up experience: you joined a startup of fewer than 50 people, launched a new product or market, or founded something.\n\n- You have prospected and booked your own meetings.\n\n**Mindset**\n\n- **Hands-on:** you do the work yourself, from cold emails to conference logistics.\n\n- **Persuasive:** you can hold a conversation with a CFO or a VP of Revenue Cycle and earn a second meeting.\n\n- **Organised:** you run several pilots and follow-ups at once without dropping anything.\n\n- **Builder:** you like an empty playbook and turning what works into a process.\n\n- **Clear writer:** you write short notes that others can act on.\n\n- **Ambitious:** you want to grow with the US business.\n\n**Our values**\n\n1. **Play to Win**\n\nWe are not here just to participate, ship something “good enough”, or enjoy the startup ride. We want to win. That means caring deeply about outcomes, moving fast and being willing to put in the intensity required when it matters.\n\n1. **High Trust, High Standards**\n\nTrust is our default. If you joined us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with responsibility. The more freedom we give, the higher the standard we expect.\n\n1. **Low Ego, Hands-On**\n\nNo one at Parallel is above doing the work. Titles, seniority and past achievements don't exempt anyone from getting their hands dirty. Everyone should be willing to step into the arena when needed. Leadership means taking responsibility, not creating distance from execution.\n\n1. **Don't Take Yourself Too Seriously**\n\nWe are extremely serious about our mission. We don't need to be extremely serious about ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laugh, celebrate and bring energy to the people around them. High standards and good vibes are not opposites. We want both.\n\n## Nice to have\n\n- You know the US hospital revenue cycle: DRGs, CDI, coding, denials.\n\n- You have worked at a revenue cycle or CDI vendor, or in a health system's revenue cycle team.\n\n- You speak French.\n\n- You have been part of a company's launch in a new market.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n New York fulltime yes\nlocations: New York\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ac02bb7d7e5b85f7aa56fe377ea6bab5",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Forward Deployed Engineer",
+      "url": "https://www.workatastartup.com/jobs/129114",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n# The role\n\n##   \nContext\n\nParallel deploys **AI, RPA and computer use** solutions in healthcare facilities. We're looking for someone who can **technically lead these deployments on the ground** , adapting to real-world environments and to each facility's specific constraints. Someone who can be **the technical interface between the Parallel platform and our customers** , and lead deployments **end to end**.\n\n### What you'll do\n\n- **Understand the IT infrastructure** of each facility.\n\n- **Adapt our platform to their constraints** : interfaces, integrations, security, network architecture, on-premise deployments.\n\n- **Unblock projects** by working directly on the product when needed.\n\n- **Identify and solve blockers** , both technical and organizational.\n\n- **Support customers through change management** so they use Parallel effectively.\n\n- Help progressively define **our deployment standards**.\n\n**In your first months,** you will have **led and stabilized deployments at our customers' sites** , built **specific adaptations and integrations** for each facility, and ramped up on **our AI and RPA / computer use stacks, interoperability and on-premise infrastructure**.\n\n## Who you are\n\n- You have at least **5 years of experience** in full-stack development.\n\n- You graduated from a top engineering school.\n\n- You are proficient in **Node.js and TypeScript** (NestJS, Express, Prisma, Postgres) as well as **React** (TanStack, Tailwind).\n\n- You have already worked with **LLMs and AI agents** , on personal or professional projects (LangChain, Hugging Face).\n\n- You enjoy **working directly with customers** and know how to **help non-technical users** get to grips with a tool.\n\n- You are comfortable in **complex, non-standardized environments** and with **infrastructure: networking, security, on-premise deployments**.\n\n- You have already **connected systems together**.\n\n- You can quickly understand a problem, take ownership of it and find **pragmatic solutions**.\n\n- You are an engineer with **a real feel for the field and for customers**.\n\n## Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n## Hiring process\n\n1. Call with the Hiring team (30 min)\n\n2. Call with Chris, CTO (30 min)\n\n3. Case study and interviews with Chris and Paul, the founders, at our office in Paris 2nd (2 hours)\n\n4. Reference checks\n\n## Why join us?\n\n- **A problem that matters** : reducing admin work in hospitals directly gives time back to care teams. The impact is concrete.\n\n- **A different technical approach** : agents that work on existing systems without heavy integration, a real competitive advantage that you put in place on the ground.\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 40+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime none\nlocations: Paris\nremote: no\nmin_experience: 3",
+      "match_score": 8.62,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 7.08,
+            "overlap": 11.26,
+            "combined": 8.33
+          },
+          "backend": {
+            "cosine": 6.32,
+            "overlap": 10.9,
+            "combined": 7.69
+          },
+          "frontend": {
+            "cosine": 7.11,
+            "overlap": 12.14,
+            "combined": 8.62
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 7.11,
+        "keyword_overlap_score": 12.14,
+        "final_score": 8.62,
+        "top_keywords": [
+          {
+            "term": "technical",
+            "weight": 0.0895
+          },
+          {
+            "term": "directly",
+            "weight": 0.0876
+          },
+          {
+            "term": "platform",
+            "weight": 0.0716
+          },
+          {
+            "term": "real",
+            "weight": 0.0716
+          },
+          {
+            "term": "projects",
+            "weight": 0.0537
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ca7118ee56f685a0b8fff586d5cba0a3",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Software Engineer, AI Systems (early career)",
+      "url": "https://www.workatastartup.com/jobs/129120",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n## Context\n\nWe're at a turning point. We're hiring a **Software Engineer AI Systems** to help us scale: not just to write code, but to **shape our architecture, make key product decisions and define our engineering culture**.\n\nYou will own **the entire tech stack** , from backend services to user interfaces, and help us deploy reliable AI agents in hospitals.\n\n&nbsp;\n\n## What you'll do\n\nThese are open problems, not tickets. You'll take them on with the CTO and our senior engineers.\n\n- **Agent orchestration.** Coordinate many agents running long, multi-step workflows end to end: planning, retries, handoffs, state that survives failures, and business rules that differ for every hospital.\n\n- **Computer use.** Our agents operate hospital software the way a person does, through the screen, on systems that were never built for automation. Make them fast, precise and robust when interfaces change.\n\n- **Distributed systems.** Run thousands of concurrent agent sessions across customers, with isolation, queuing, scheduling and HDS-compliant data flows between hospital systems and our stack.\n\n- **Reliability of non-deterministic systems.** An LLM doesn't do the same thing twice. Design the evals, guardrails, verification loops and observability that make a probabilistic system trustworthy in production — in a hospital.\n\n- **Execution cost optimization.** Every step an agent takes costs tokens, compute and time. Pick the right model for each task, cache, batch and cut steps without losing quality, so the economics hold as we scale.\n\n- **Human-agent collaboration.** Decide when an agent acts alone, when it asks, and how a doctor or administrator reviews, corrects and trusts its work. Then build interfaces they actually want to use.\n\n**In your first months,** you will own systems end to end, from backend services to the interfaces our users touch and put AI agents into production with a high, measurable level of reliability.   \nThat means production systems, not prototypes: secure, HDS-compliant and built for demanding hospital environments.\n\n## Who you are\n\n- You have **2 to 4 years building full-stack products in production** , and you've owned systems that real users depend on.\n\n- **You've built with LLMs and agents** , at work or on your own projects, and you know where they break.\n\n- You're comfortable across the stack and the infrastructure under it, from the API to deployment.\n\n- **You care about product as much as code**. You challenge what doesn't make sense and propose something better.\n\n- You're autonomous and pragmatic: at this stage, a shipped solution beats a perfect one.\n\n- You graduated from a top engineering school.\n\n**Our stack today:** TypeScript and Node.js (NestJS, Express, Prisma, Postgres), React (TanStack, Tailwind), AWS, Docker, Terraform, Kubernetes and GitHub Actions, plus LLM tooling such as LangChain and Hugging Face. Knowing it helps; you'll also help decide where it goes next.What you'll do\n\n## Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n## Hiring process\n\n1. Call with the Hiring team (30 min)\n\n2. Call with Chris, CTO (30 min)\n\n3. Final round at our office in Paris 2nd : Case study with Senior Engineers (1h30) and a Founder interview with Chris and Paul (CEO)\n\n4. Reference checks\n\n## Why join us?\n\n- **Real autonomy** : we don't hand you a backlog. You co-build the architecture and set the engineering culture.\n\n- **A different technical approach** : agents that work on existing systems without heavy integration, a real competitive advantage that you build.\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 40+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime none\nlocations: Paris\nremote: no\nmin_experience: 1",
+      "match_score": 11.94,
+      "resume_variant": "fullstack",
+      "draft_answer": "I've built local LLM agents using Ollama and validated tool-calling reliability against model APIs while architecting end-to-end full-stack systems with FastAPI, React, and Express.js in production. By introducing RabbitMQ for concurrency, integrating Redis caching to cut fetch latency by 98%, and deploying scalable apps on Azure AKS and Docker, I am ready to help build reliable AI agent systems for hospital workflows.\nGitHub: https://github.com/sanjay-kandpal",
+      "status": "pending_approval",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 9.53,
+            "overlap": 17.55,
+            "combined": 11.94
+          },
+          "backend": {
+            "cosine": 8.31,
+            "overlap": 17.29,
+            "combined": 11.01
+          },
+          "frontend": {
+            "cosine": 7.54,
+            "overlap": 17.96,
+            "combined": 10.67
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 9.53,
+        "keyword_overlap_score": 17.55,
+        "final_score": 11.94,
+        "top_keywords": [
+          {
+            "term": "agents",
+            "weight": 0.1687
+          },
+          {
+            "term": "agent",
+            "weight": 0.1312
+          },
+          {
+            "term": "ai",
+            "weight": 0.1312
+          },
+          {
+            "term": "stack",
+            "weight": 0.1158
+          },
+          {
+            "term": "team",
+            "weight": 0.1158
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": "2026-12-10T02:30:20+00:00",
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "db7caa200d7a728bebbdfaab75c89340",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Engineering Lead, US",
+      "url": "https://www.workatastartup.com/jobs/129118",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n# The role\n\nAs our Engineering Lead for the US market, you will own Parallel's technical roadmap for the US and be the first engineering leader in our New York office. You will make our product work for US hospitals, ship it into our first pilots, and build the New York engineering team around you.\n\nParallel uses AI to take administrative work off hospital teams, starting with inpatient coding. Our agents read the full patient record before billing, find what was documented but not coded, and coders validate every suggestion. We work with around 100 hospitals and clinics in France and are launching in the US in 2027.\n\n- **Reports to:** Chris Rydhal, CTO and co-founder. You work every day with Paul Lafforgue, CEO and co-founder, who leads the US launch, and with our Head of Coding, US.\n\n- **Location:** New York. Regular trips to pilot hospitals, plus 2 to 4 weeks of onboarding in Paris.\n\n- **Team:** a Forward Deployed Engineer and an AI engineer joining from Paris in 2027, then the engineers you hire as we grow.\n\n**Your mission for 2027:** make our product ready for US hospitals, live in our first pilots, and build an engineering team in New York that strong engineers want to join.\n\n# What you will own\n\n1. **The US technical roadmap**\n\n2. **The US pack of our engine**\n\n3. **US integrations and data**\n\n4. **US infrastructure and security**\n\n5. **Pilots**\n\n6. **The New York team**\n\n# Who you are\n\n**Experience**\n\n- 4 to 8 years in software engineering, including at least 2 years leading a small team or as tech lead.\n\n- Hands-on: you still read and write code, and you get into the codebase when something needs unblocking.\n\n- You have shipped a product that handles US patient data: HIPAA, BAAs, security reviews with hospital IT.\n\n- You have built EHR integrations (HL7, FHIR), ideally on Meditech, Oracle Health (Cerner) or Altera.\n\n- LLMs or ML in production are a plus.\n\n**Mindset**\n\n- **Builder:** you have taken something from zero to real and want to do it again.\n\n- **Owner:** you care about the product outcome, not just the engineering process.\n\n- **Bridge builder:** you work well with a team in Paris, 6 hours ahead, and keep one product, not two.\n\n- **Low ego, hands-on:** you take on whatever the US launch needs.\n\n**Our values**\n\n- **Play to Win:** we want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards:** trust is our starting point, and the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On:** no one is above the work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously:** we take our mission very seriously, not ourselves.\n\n# Hiring process\n\n1. Intro call with Paul (30 min).\n\n2. Technical deep dive with Chris (60 min): a system you built and the hard calls you made.\n\n3. Design session (90 min, in person in New York or by video): design our first US pilot, end to end (see Case study).\n\n4. Meet the team: Head of Coding, US and one of our AI engineers in Paris.\n\n5. References.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n New York fulltime yes\nlocations: New York\nremote: no\nmin_experience: 5",
+      "match_score": 5.91,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 4.75,
+            "overlap": 8.61,
+            "combined": 5.91
+          },
+          "backend": {
+            "cosine": 3.91,
+            "overlap": 9.02,
+            "combined": 5.45
+          },
+          "frontend": {
+            "cosine": 3.48,
+            "overlap": 8.74,
+            "combined": 5.06
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 4.75,
+        "keyword_overlap_score": 8.61,
+        "final_score": 5.91,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.2202
+          },
+          {
+            "term": "ai",
+            "weight": 0.1114
+          },
+          {
+            "term": "agents",
+            "weight": 0.0891
+          },
+          {
+            "term": "technical",
+            "weight": 0.0729
+          },
+          {
+            "term": "agent",
+            "weight": 0.0446
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "9fa5dd7c5ef4a787e6e5a84fc36b3c20",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Product Designer",
+      "url": "https://www.workatastartup.com/jobs/129117",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n# **The role**\n\n## **Context**\n\nWe're looking for a Product Designer to join our first Designer on Parallel's design: the app used every day by hospital coding teams, as well as the brand. You'll work daily with Product Managers, Engineers and the Ops team.\n\nYou'll work on complex, domain-specific topics, with demanding users.\n\n&nbsp;\n\n## **Missions**\n\n- **Shape the product vision:** You'll help define where Parallel's product goes next. You turn what you learn from coding teams, usage data and the field into a clear point of view, and you defend it.\n\n- **Own your projects end to end:** From spotting the problem to seeing it used in production: you frame the need, prioritize, make the trade-offs, design and follow through until it ships, you don't just execute.\n\n- **Build trust in AI:** Our agents take on real work for medical coders. Your job is to design experiences that make them confident in what the AI does: they understand its output, stay in control, and feel assisted, never replaced.\n\n- **Work hand in hand with engineering:** You collaborate daily with engineers and the AI team, understand technical constraints, prototype in code with tools like Claude or Cursor, and push to production yourself when it's the fastest way.\n\n- **Go deep into a demanding domain:** Medical coding is complex and our users are experts with high expectations. You spend time with them to understand their real constraints: they're overworked and short on time, so using Parallel should be the part of their job they love.\n\n- **Keep the bar high on craft and brand:** You co-own the design system and the app's visual standards, and you shape how Parallel comes across as a brand. You don't stop at the Figma file: you're accountable for how the app looks in production.\n\n- **Act on your ideas:** Spotted something worth building? You have the autonomy to make it happen!\n\n**In your first 3 months** , you’ll have audited our coding app and shipped its first quick wins, shipped 2 product epics end to end with measured impact, and made your first mark on the Parallel brand.\n\n&nbsp;\n\n# **Who you are**\n\n- You have **4 to 7 years of experience**.\n\n- You have experience as a **strongly product-minded Product Designer, gained in a B2B SaaS startup or scale-up.**\n\n- You have high standards for the visual quality of interfaces.\n\n- You can **take on product management topics**.\n\n- You want to work on the brand as well.\n\n- You use tools like Claude or Cursor to speed up your work.\n\n&nbsp;\n\n# **Our values**\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n# **Hiring process**\n\n1. First call with the hiring team (30 min)\n\n2. Interview with Théo, about your portfolio or past experience (30 min)\n\n3. Case study and meetings at our Paris office (2 hours)\n\n4. Reference checks\n\n# **Why join us?**\n\n- **A rare opportunity** : join very early and build something that has a real impact on how hospitals run.\n\n- **Access to everything you need** : tools, resources and equipment.\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 40+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n&nbsp;\n\n&nbsp;\n\n&nbsp;\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime none\nlocations: Paris\nremote: no\nmin_experience: 3",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "4bee17bbfac23e2f6b686272d3f8bfcc",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Engineering Manager",
+      "url": "https://www.workatastartup.com/jobs/129115",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n# The role  \n\n## Context\n\nOur tech team has **10 people** , all reporting directly to the CTO, and it will **double by 2027**. A flat organization got us this far; for what comes next, we need **managers who stay close to the code**.\n\nThe team is organized into streams, each led by a PM and a Stream Owner: **Coding** , **Extraction** and **Activity** (activity management, dashboards and our assistant products).\n\nSo we're looking for our **first Engineering Manager** to manage the engineers in their stream and own it end to end as **Stream Owner**.\n\n##   \nWhat you'll do\n\n- **Directly manage the engineers in your stream** (AI Engineers, Software Engineers, Forward Deployed Engineers): 1:1s, feedback, development, performance.\n\n- **Own your stream end to end** as Stream Owner: its technical direction and delivery, with your PM.\n\n- **Stay very hands-on technically** : around **50% technical / 50% management** , a bit more technical in the first months.\n\n- **Drive your team's tech culture** : code quality, rituals, standards, knowledge sharing.\n\n- **Onboard new engineers** and ensure continuity as the team evolves.\n\n- Work every day with **PMs, Ops and the other Stream Owners** to keep priorities aligned.\n\n**In your first months,** you are **a recognized Stream Owner** : you know **your stream's code, customers and roadmap** inside out. Your team **delivers reliably and consistently** , every engineer knows what is expected of them and how they are progressing, and new joiners get up to speed quickly. Over time, your role goes beyond your stream: you help **structure the entire tech organization**.\n\n##   \nWho you are\n\n- You have at least **5 years of experience** , including at least **2 years managing a team of engineers**.\n\n- You graduated from a top engineering school.\n\n- You have managed **4 to 5 people or more** , owning both their performance and the human side (feedback, development, difficult conversations).\n\n- You come from a **strong background in full-stack development or data** , and you still love to build.\n\n- You have worked **in a startup or scale-up** and are comfortable in a fast-paced environment with a lot of responsibility.\n\n- For you, **management is a way to have more impact, not a title** : you're happy to own a stream and write code.\n\n- You are **autonomous and pragmatic** : at this stage, a shipped solution beats a perfect one.\n\n- You speak **French**.\n\n## Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n## Hiring process\n\n1. Call with the Hiring team (30 min)\n\n2. Call with Chris, CTO (30 min)\n\n3. Case study (management and technical) at our office in Paris 2nd, followed by a meeting with Paul, CEO (2 hours in total, with some preparation beforehand)\n\n4. Reference checks\n\n## Why join us?\n\n- **A founding role** : you'll be our first Engineering Manager and will shape how the tech team grows from 10 to 20+ people.\n\n- **A different technical approach** : agents that work on hospitals' existing systems, without heavy integration.\n\n- **A problem that matters** : reducing admin work in hospitals gives time back to care teams.\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 40+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime none\nlocations: Paris\nremote: no\nmin_experience: 5",
+      "match_score": 7.84,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.23,
+            "overlap": 11.59,
+            "combined": 7.83
+          },
+          "backend": {
+            "cosine": 4.43,
+            "overlap": 10.53,
+            "combined": 6.26
+          },
+          "frontend": {
+            "cosine": 5.25,
+            "overlap": 10.68,
+            "combined": 6.88
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 6.23,
+        "keyword_overlap_score": 11.59,
+        "final_score": 7.84,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.2827
+          },
+          {
+            "term": "technical",
+            "weight": 0.0936
+          },
+          {
+            "term": "agents",
+            "weight": 0.0763
+          },
+          {
+            "term": "ai",
+            "weight": 0.0763
+          },
+          {
+            "term": "end",
+            "weight": 0.0763
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "f390500f0cc9d4d5c1f0298b1f87d39d",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "AI Engineer",
+      "url": "https://www.workatastartup.com/jobs/129112",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n## Context\n\nAI systems that can ease the administrative burden on hospitals only have value if they **run in production, in real hospitals, on sensitive health data**. That is the core of this role.\n\nYou won't just write models: you will **shape Parallel's AI architecture** , **define our machine learning strategy** and integrate intelligent systems directly into hospital workflows.\n\nYou will work **with the CTO and the founding team** , with **a very high level of autonomy** , from agentic LLM workflows to the way AI outputs reach doctors' tools.\n\n### What you'll do\n\n- **Production LLM systems** : design and deploy LLM-based systems that automate medical coding in real clinical environments.\n\n- **Agentic workflows** : build and evolve agent workflows suited to complex clinical operations.\n\n- **Secure data pipelines** : build secure, scalable data ingestion pipelines with hospital IT teams, compliant with health data security standards.\n\n- **Product integration** : integrate AI outputs into the applications used by doctors and hospital staff.\n\n- **AI roadmap** : define the AI roadmap with the CTO and own the full lifecycle of each AI feature: research, prototyping, evaluation, deployment and monitoring.\n\n**In your first months,** you will have taken ownership of our **LLM systems and agentic workflows** and shipped your **first improvements in real clinical environments**. You will have owned **an AI feature end to end** , from research to monitoring, through prototyping, evaluation and deployment. You will also have built or improved, with a hospital's IT team, **a secure data ingestion pipeline** compliant with health standards, and defined **the AI roadmap** for the coming months with the tech team.\n\n## Who you are\n\n- You have at least **3 years of experience** working on applied ML/AI problems in production: systems that run, not just POCs.\n\n- You graduated from a top engineering school.\n\n- You have **solid experience with LLMs and NLP** , especially prompt engineering and/or fine-tuning.\n\n- You are proficient in **Python or Node.js** and have worked with ML libraries (Hugging Face, LangChain, PyTorch...).\n\n- You have a strong sense of ownership and know how to **move quickly from prototype to product**.\n\n- You are **autonomous and action-oriented** , comfortable in a fast-moving startup where you build the core of the product rather than execute tickets.\n\n- You care more about **users' problems** than about the number of features shipped, and you like being close to the product and its users.\n\n- Bonus: knowledge of backend services (Node.js/TypeScript) and data infrastructure.\n\n- Bonus: experience with sensitive or regulated data (healthcare, finance...).\n\n## Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n## Hiring process\n\n1. Call with the Hiring team (30 min)\n\n2. Call with Chris, CTO (30 min)\n\n3. Case study and interviews with Chris and Paul, the founders, at our office in Paris 2nd (2 hours)\n\n4. Reference checks\n\n## Why join us?\n\n- **A rare opportunity** : from day one, you shape Parallel's AI architecture and machine learning strategy, with a very high level of autonomy alongside the founders.\n\n- **Real impact** : your systems directly reduce burnout among hospital teams and give them back time for patients.\n\n- **Cutting-edge projects that go to production** : LLM and agentic systems deployed in real clinical environments, with the engineering rigor needed to make them reliable (end-to-end typing, automated best practices, fast iteration with tools like Cursor).\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 40+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime none\nlocations: Paris\nremote: no\nmin_experience: 3",
+      "match_score": 12.21,
+      "resume_variant": "fullstack",
+      "draft_answer": "I have built and containerized local LLM agent workflows using Python, Ollama, and Phi-4-mini, validating tool-calling reliability on constrained hardware. Operating in regulated environments, I also owned secure, cloud-native compliance and reporting platforms on Azure with strict data governance.\nGitHub: https://github.com/sanjay-kandpal",
+      "status": "pending_approval",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 10.92,
+            "overlap": 15.23,
+            "combined": 12.22
+          },
+          "backend": {
+            "cosine": 10.23,
+            "overlap": 15.41,
+            "combined": 11.78
+          },
+          "frontend": {
+            "cosine": 8.71,
+            "overlap": 16.99,
+            "combined": 11.19
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 10.92,
+        "keyword_overlap_score": 15.23,
+        "final_score": 12.21,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.2738
+          },
+          {
+            "term": "team",
+            "weight": 0.1804
+          },
+          {
+            "term": "data",
+            "weight": 0.1045
+          },
+          {
+            "term": "workflows",
+            "weight": 0.1045
+          },
+          {
+            "term": "high",
+            "weight": 0.0913
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": "2026-12-10T02:29:56+00:00",
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "59d1036da3f17258f465052009f7a973",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Deployment Strategist",
+      "url": "https://www.workatastartup.com/jobs/129111",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals' hardest workflows**\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.  \nOur first agent automates medical coding.\n\n**We're in hypergrowth**: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\n**And it's still day one!** The architecture, the agent platform and the engineering culture are yours to shape.\n\n## Context\n\nUntil now, the Ops team has handled everything: customer onboarding, customer success, building internal processes and analytics. We're growing fast and we're hiring a **Deployment Strategist** to take on **a portfolio of customers** and help us **structure our operations** for the next stage.\n\nWith Clémentine, Head of Ops, you will deliver **the best possible experience to our hospital customers and our in-house coders** , from onboarding to long-term success, and help build the operational foundations that will let Parallel grow without losing quality.\n\n### What you'll do\n\n- Own onboarding and follow-up for a portfolio of **30+ customers** (hospitals and in-house coders), for smooth adoption and high-quality support.\n\n- Build and run scalable **customer success processes, tools and routines** to track customer satisfaction and usage.\n\n- Use data to identify blockers and opportunities in customer workflows and in our in-house coding operations.\n\n- **Act as the link between customers and the product and tech teams** , turning field feedback into concrete priorities.\n\n**Within 6 months,** you will have **managed a customer portfolio end to end** without escalation for routine situations, deployed and trained new customers without Clémentine's direct involvement, identified and implemented 1 or 2 process improvements in internal ops (tracking, dashboards, workflows), and become **a trusted point of contact** for customers and internal teams alike.\n\n## Who you are\n\n- You have **at least 4 years of experience** in a startup, a consulting firm or project management.\n\n- You have already **managed customer relationships directly** and are comfortable representing a company.\n\n- You are **autonomous and structured** : you manage your workload without being told what to do next, you build your own tracking tools, you follow up and close topics without being reminded.\n\n- You are pragmatic: you'd rather ship an imperfect solution and improve it than wait for the perfect framework.\n\n- You have an analytical mind: you look at the data, spot trends and propose concrete actions.\n\n- You communicate very well in French and know how to adapt your tone, whether you're talking to a hospital director or a medical coder, without changing the substance.\n\n- You're curious about product, AI or healthcare, or all three.\n\n- For you, the lack of a playbook is an opportunity, not a problem.\n\n## Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n## Hiring process\n\n1. Call with the Hiring team (30 min)\n\n2. Call with Clémentine, Head of Ops (30 min)\n\n3. Case study at our office in Paris 2nd, with Paul and Clémentine (2 hours)\n\n4. Reference checks\n\n## Why join us?\n\n- **A product already in production** : used every day in French hospitals, for real and fast impact.\n\n- **Real autonomy from day one** and a team where your work is visible and your voice matters.\n\n- **Real growth prospects** : you learn ops, analytics, product and account management at the same time, with a possible move to Lead Ops within 24 months as we structure the team into verticals.\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 40+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime none\nlocations: Paris\nremote: no\nmin_experience: 3",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fc73db40b0c9294fbe46c8a4e794a34c",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Product Manager",
+      "url": "https://www.workatastartup.com/jobs/129113",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals’ hardest workflows**  \n  \nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals — so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That’s our edge, and it’s a hard technical problem.\n\nOur first agent automates coding and frees up time for medical teams to focus on patients.\n\n**We’re in hypergrowth :**\n\n- seed and a $20M Series A led by Index Ventures, Y Combinator and Hexa closed in under a year.\n\n- 800+ customers and an international expansion underway (in Germany and the US)\n\n- a team of 30+ talents (from top engineering and business schools)\n\n**And it’s still day one.**\n\nThe future of healthcare isn't just digital, it's automated. Come help us build it!\n\n## Context\n\nParallel is a startup building an AI-native solution for hospitals and health systems. We operate at the intersection of healthcare, AI, and real-world impact. Our mission: reduce hospital burnout and unlock revenue through applied AI.\n\nYou'll join a small founding team and work directly with the CEO, CTO, engineering, and customers to shape this product.\n\n## Your mission\n\nAs our second Product Manager, you will:\n\n- Own part of the product roadmap from problem discovery to delivery and iteration\n\n- Work directly with hospital stakeholders (DIM, DSI, DAF, end-users) to deeply understand workflows and pain points\n\n- Translate real-world hospital needs into clear product specs and priorities\n\n- Partner closely with engineering to ship fast, make tradeoffs, and iterate in production\n\n- Define success metrics and ensure features drive real customer and business impact\n\n- Bring field insights (sales, operations) back into product decisions\n\n## Outcomes\n\n- Features that meaningfully reduce hospital burnout\n\n- Product used daily by hospitals\n\n- Roadmap aligned with real user needs\n\n- Measurable impact on customer operations and revenue\n\n## You are:\n\nThis job is for you if:\n\n- You have 3+ years of experience in Product Management (B2B SaaS), ideally on AI products\n\n- You're comfortable operating in ambiguity and making decisions with imperfect information\n\n- You enjoy talking directly to users and customers and letting that shape the product\n\n- You can translate technical constraints and AI capabilities into user value\n\n- You're willing to jump from discovery interviews to specs to production reviews in the same day\n\n- You're excited about being a founding PM, with ownership, responsibility, and accountability\n\n## Hiring process\n\n- 30 min chat with Paul (CEO)\n\n- Interview day, 2h in-person at our Paris office:\n\n- Offer\n\n## Why should you join us?\n\n- **Competitive compensation** : top market salary and equity packages\n\n- **Team-first culture** : monthly team events, offsites 2 times per year\n\n- **Great office** : bright and modern workspace in central Paris (Strasbourg Saint-Denis)\n\n- **Full benefits** : premium health insurance via Alan, Swile meal vouchers, latest Apple equipment, 50% public transport reimbursement, \"Mobilité Douce\" reimbursement\n\n- **Access to everything you need** : tools, resources, and hardware\n\n- **Rare opportunity** : join very early and build something with real impact on healthcare operations\n\n- **Flexibility:** on average one day of remote work per week, and one remote week per year\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime yes\nlocations: Paris\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "d36e9e92f91d2991a13c66ebe681ba06",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Engineering Lead, Germany",
+      "url": "https://www.workatastartup.com/jobs/129119",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals’ hardest workflows**  \n  \nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals — so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That’s our edge, and it’s a hard technical problem.\n\nOur first agent automates coding and frees up time for medical teams to focus on patients.\n\n**We’re in hypergrowth :**\n\n- seed and a $20M Series A led by Index Ventures, Y Combinator and Hexa closed in under a year.\n\n- 800+ customers and an international expansion underway (in Germany and the US)\n\n- a team of 30+ talents (from top engineering and business schools)\n\n**And it’s still day one.**\n\nThe future of healthcare isn't just digital, it's automated. Come help us build it!\n\n# The role\n\n## Context\n\nParallel uses AI to take administrative work off hospital teams, starting with inpatient coding. Our agents read the full patient record before billing, find what was documented but not coded, and coders validate every suggestion. We work with around 100 hospitals and clinics in France and are launching in Germany in 2027.\n\nYou will own our technical roadmap for Germany and be our first engineering leader in the country. You report to Chris Rydhal, CTO and co-founder, and work every day with our General Manager, Germany and our Head of Medical Coding, Germany. Berlin or Munich, hybrid, regular trips to pilot hospitals and to Paris.\n\n## Missions\n\n- **Own the German technical roadmap:** decide what we build for Germany and in what order, on top of the core engine we share with Paris.\n\n- **Adapt our engine to German coding** (ICD-10-GM, OPS, aG-DRG, DKR) with our Head of Medical Coding and AI engineers, and measure its accuracy.\n\n- **Run our agents on German hospital information systems** (Dedalus ORBIS first, then CGM, Nexus, Meierhofer, [i.s.h.med](http://i.s.h.med), Avelios) through ScreenFlow, our computer-use technology, and handle German data (§21 KHEntgG, §301 SGB V, HL7, FHIR / ISiK).\n\n- **Own the technical side of security and compliance:** C5 attestation, hospital security reviews (B3S, NIS2), EU hosting and on-premise deployments when pilots need them.\n\n- **Deploy our first German pilots** with our Forward Deployed Engineer.\n\n- **Build the German engineering team** , as one team with Paris.\n\n**In your first months,** you will get ScreenFlow running on Dedalus ORBIS at our first pilot hospital, ship the first version of our German engine with our Head of Medical Coding, drive the technical work for our C5 attestation, and hire our Forward Deployed Engineer.\n\n# Who you are\n\n- 8 to 12 years in software engineering, including at least 2 years leading a small team or as tech lead. Still hands-on.\n\n- You have shipped software into German hospitals or another regulated health environment.\n\n- You have built integrations with hospital information systems (HL7, FHIR, ideally ISiK) and worked with security certifications (C5, ISO 27001, B3S).\n\n- LLMs or ML in production are a plus. **Experience at a KIS, Medizincontrolling or billing software vendor is a big plus.**\n\n- A builder and an owner who keeps one product with Paris, not two.\n\n- Native German, fluent English.\n\n# Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n# Hiring process\n\n1. Intro call (30 min).\n\n2. Technical deep dive with Chris (60 min): a system you built and the hard calls you made.\n\n3. Design session (90 min, in person or by video): design our first German pilot, end to end.\n\n4. Meet the team (General Manager and Head of Medical Coding, Germany), then references.\n\n# Why join us?\n\n- Build the German product and engineering team from day one, on a founding team.\n\n- A product already live in around 100 hospitals, an AI engine and computer-use technology built for hospitals that can't wait for long integration projects.\n\n- A competitive package\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Berlin Munich fulltime yes\nlocations: Berlin Munich\nremote: no\nmin_experience: 5",
+      "match_score": 6.5,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 4.89,
+            "overlap": 10.26,
+            "combined": 6.5
+          },
+          "backend": {
+            "cosine": 4.24,
+            "overlap": 10.15,
+            "combined": 6.01
+          },
+          "frontend": {
+            "cosine": 3.96,
+            "overlap": 11.17,
+            "combined": 6.12
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 4.89,
+        "keyword_overlap_score": 10.26,
+        "final_score": 6.5,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.1621
+          },
+          {
+            "term": "agents",
+            "weight": 0.0937
+          },
+          {
+            "term": "ai",
+            "weight": 0.0937
+          },
+          {
+            "term": "technical",
+            "weight": 0.092
+          },
+          {
+            "term": "built",
+            "weight": 0.0613
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c41d146c4c7301640c07cb98ad29549a",
+      "source": "yc",
+      "company": "Parallel",
+      "role": "Senior Software Engineer, AI Systems",
+      "url": "https://www.workatastartup.com/jobs/129110",
+      "jd_text": "**At Parallel, we build AI agents that run hospitals’ hardest workflows**  \n  \nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals — so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That’s our edge, and it’s a hard technical problem.\n\nOur first agent automates coding and frees up time for medical teams to focus on patients.\n\n**We’re in hypergrowth :**\n\n- seed and a $20M Series A led by Index Ventures, Y Combinator and Hexa closed in under a year.\n\n- 800+ customers and an international expansion underway (in Germany and the US)\n\n- a team of 30+ talents (from top engineering and business schools)\n\n**And it’s still day one.**\n\nThe future of healthcare isn't just digital, it's automated. Come help us build it!\n\n## Context\n\nWe're at a turning point. We're hiring a **Senior Software Engineer, AI Systems** to help us scale: not just to write code, but to **shape our architecture, make key product decisions and define our engineering culture**.\n\nYou will own **the entire tech stack** , from backend services to user interfaces, and help us deploy reliable AI agents in hospitals.\n\n## What you'll do\n\nThese are open problems, not tickets. You'll take them on with the CTO and our senior engineers.\n\n- **Agent orchestration.** Coordinate many agents running long, multi-step workflows end to end: planning, retries, handoffs, state that survives failures, and business rules that differ for every hospital.\n\n- **Computer use.** Our agents operate hospital software the way a person does, through the screen, on systems that were never built for automation. Make them fast, precise and robust when interfaces change.\n\n- **Distributed systems.** Run thousands of concurrent agent sessions across customers, with isolation, queuing, scheduling and HDS-compliant data flows between hospital systems and our stack.\n\n- **Reliability of non-deterministic systems.** An LLM doesn't do the same thing twice. Design the evals, guardrails, verification loops and observability that make a probabilistic system trustworthy in production — in a hospital.\n\n- **Execution cost optimization.** Every step an agent takes costs tokens, compute and time. Pick the right model for each task, cache, batch and cut steps without losing quality, so the economics hold as we scale.\n\n- **Human-agent collaboration.** Decide when an agent acts alone, when it asks, and how a doctor or administrator reviews, corrects and trusts its work. Then build interfaces they actually want to use.\n\n**In your first months,** you will own systems end to end, from backend services to the interfaces our users touch and put AI agents into production with a high, measurable level of reliability.   \nThat means production systems, not prototypes: secure, HDS-compliant and built for demanding hospital environments.\n\n## Who you are\n\n- You have **5+ years building full-stack products in production** , and you've owned systems that real users depend on.\n\n- **You've built with LLMs and agents** , at work or on your own projects, and you know where they break.\n\n- You're comfortable across the stack and the infrastructure under it, from the API to deployment.\n\n- **You care about product as much as code**. You challenge what doesn't make sense and propose something better.\n\n- You're autonomous and pragmatic: at this stage, a shipped solution beats a perfect one.\n\n- You graduated from a top engineering school.\n\n**Our stack today:** TypeScript and Node.js (NestJS, Express, Prisma, Postgres), React (TanStack, Tailwind), AWS, Docker, Terraform, Kubernetes and GitHub Actions, plus LLM tooling such as LangChain and Hugging Face. Knowing it helps; you'll also help decide where it goes next.\n\n## Our values\n\n- **Play to Win** : we're not here to just take part, deliver something \"good enough\" or simply enjoy the startup ride. We want to win. That means caring about results, moving fast and bringing the right intensity when it matters.\n\n- **High Trust, High Standards** : trust is our starting point. If you join us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals, control and micromanagement. But trust comes with accountability: the more freedom you have, the higher the bar.\n\n- **Low Ego, Hands-On** : at Parallel, no one is above the work. No title, seniority or past success exempts anyone from getting involved in the actual work. Leading means taking responsibility, not distancing yourself from execution.\n\n- **Don't Take Yourself Too Seriously** : we take our mission very seriously, not ourselves. Building a company is intense. We want Parallel to remain a place where people enjoy spending time together, laughing, celebrating and giving energy to others. High standards and a good atmosphere aren't opposites: we want both.\n\n## Hiring process\n\n1. Call with the Hiring team (30 min)\n\n2. Call with Chris, CTO (30 min)\n\n3. Final round at our office in Paris 2nd : Case study with Senior Engineers (1h30) and a Founder interview with Chris and Paul (CEO)\n\n4. Reference checks\n\n## Why join us?\n\n- **Real autonomy** : we don't hand you a backlog. You co-build the architecture and set the engineering culture.\n\n- **A different technical approach** : agents that work on existing systems without heavy integration, a real competitive advantage that you build.\n\n- **Real traction** : seed and Series A ($20M with Index Ventures) closed in less than a year, 800+ customers and a team of 30+ people.\n\n- **Strong investors and founders** : Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI; founders who come from Meta, McKinsey and Hublo.\n\n- **A complete package** : competitive salary and equity (BSPCE), Alan health insurance, Swile meal vouchers, Apple equipment, 50% of public transport covered.\n\n- **A close-knit team** : a team event every month and two offsites a year.\n\n- **Our office** : Paris 2nd arrondissement.\n\n- **Flexibility** : on average one day of remote work per week and one week of remote work per year.\n\n**We care about who you are, not just what's on your CV.**  \nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\n Paris fulltime yes\nlocations: Paris\nremote: no\nmin_experience: 5",
+      "match_score": 11.96,
+      "resume_variant": "fullstack",
+      "draft_answer": "I have built full-stack products in production across FastAPI, React, and Node.js, and containerized an open-weight LLM with Docker to validate tool-calling reliability on constrained hardware. I also scaled a cloud-native platform on Azure, introducing RabbitMQ and Redis caching to prevent data loss and cut fetch latency from 500ms to 10ms under high load.\nGitHub: https://github.com/sanjay-kandpal",
+      "status": "pending_approval",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 9.42,
+            "overlap": 17.88,
+            "combined": 11.96
+          },
+          "backend": {
+            "cosine": 8.23,
+            "overlap": 17.67,
+            "combined": 11.06
+          },
+          "frontend": {
+            "cosine": 7.57,
+            "overlap": 18.45,
+            "combined": 10.84
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 9.42,
+        "keyword_overlap_score": 17.88,
+        "final_score": 11.96,
+        "top_keywords": [
+          {
+            "term": "agents",
+            "weight": 0.1659
+          },
+          {
+            "term": "ai",
+            "weight": 0.129
+          },
+          {
+            "term": "stack",
+            "weight": 0.1139
+          },
+          {
+            "term": "team",
+            "weight": 0.1139
+          },
+          {
+            "term": "agent",
+            "weight": 0.1106
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": "2026-12-10T02:30:08+00:00",
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b8641b9818f1400c27ef4c296d6d3109",
+      "source": "yc",
+      "company": "Yondu",
+      "role": "Mechatronics Intern (Spring)",
+      "url": "https://www.workatastartup.com/jobs/124952",
+      "jd_text": "**Requirements/Qualifications**\n\n* Currently pursuing a degree or recent grad in Computer Science, Robotics, Electrical Engineering, Mechanical Engineering, or a related field.\n* Has a citizenship/does not require any immigration or visa assistance.\n* Can commit to a full time internship role.\n\n**What You’ll Do**\n\n* Design and integrate electrical and mechanical systems.\n* Work with cutting edge humanoid robots in real deployments.\n* Rapidly prototype, and iterate based on changing demands.\n* Collaborate with software and simulation teams to meet their needs.\n\n**What We’re Looking For**\n\n* Experience with electromechanical systems or robotics.\n* Excellent mechanical intuition, you understand how things move, fail, and improve.\n* Experience with hand tools and disassembly, assembly, and documentation of systems.\n* Experience with Linux based operating systems (ROS 2 especially).\n* Experience with computer assembly and bandwidth architecture (USB and PCIE standards).\n* Skills in CAD and embedded systems.\n* Strong hands-on engineering and troubleshooting ability for both electrical and mechanical systems.\n* A portfolio and/or an independent project or 2 would be ideal to display real skills and end to end management of a project.\n* Experience with CAD software specifically Fusion360, KiCAD, and the .urdf format.\n* Experience with typical humanoid systems (BLDC actuators, CANbus, lithium based batteries).\n* Understanding of industrial requirements (IP Rating, MTBF).\n* An understanding of what makes systems reliable and the ability to design for it.\n\n**Why This Role**\n\n* Direct impact on company results.\n* Gaining experience with cutting edge systems.\n* Learn a variety of prototyping methods and end to end project ownershi Gardena, CA, US intern yes\nlocations: Gardena, CA, US\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ebc5a4d23ed3133ec7afdf058f64bf30",
+      "source": "yc",
+      "company": "David AI",
+      "role": "Research Product Manager",
+      "url": "https://www.workatastartup.com/jobs/129045",
+      "jd_text": "## **About David AI**\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n## **About David AI**\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world’s leading AI companies build better voice models and agents. We’re building the data and evaluation infrastructure behind those models. Founded in 2024, we’re a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n## **About this role**\n\nWe’re hiring a **Research Product Manager** to join our Product team, which uniquely works at the intersection of research, engineering, and operations to shape audio data products that power modern machine learning models. We translate emerging research into thoughtful, scalable data products, ensuring quality, coverage, and clarity for model builders. You will own the strategy and execution for critical parts of our audio data portfolio. You will work closely with Research, ML, Engineering, and Operations to translate model needs into concrete data roadmaps, quality frameworks, and customer-ready deliverables.\n\n## **In this role, you will**\n\n- Own product strategy and roadmaps for audio data products, from research-driven experimentation through scaled production and delivery for model builders.\n\n- Translate researcher model training needs into precise requirements for data collection, quality standards, evaluation, and documentation.\n\n- Partner closely with Research, ML, Engineering, and Operations to operationalize new datasets and capabilities.\n\n- Define metrics and success criteria to guide prioritization and measure impact across quality, coverage, cost, and speed.\n\n- Based on interest and background, specialize in specific areas such as data roadmap and expansion, data quality and metrics, and/or evaluation and commercialization.\n\n## **Your background looks like**\n\n- Undergraduate degree in Computer Science, Engineering, Data Science, or a related field\n\n- 4+ years of experience in product management, data platforms, ML infrastructure, or adjacent technical roles\n\n- Direct experience working across engineering, operations, and research or ML teams\n\n- Strong technical intuition around data pipelines, annotations, evaluation, and ML training workflows\n\n- Analytical and structured, with the ability to turn ambiguous problems into clear plans and tradeoffs\n\n## **Benefits**\n\n- Unlimited PTO.\n\n- Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n- FSA & HSA access.\n\n- 401k access.\n\n- Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n- Unlimited company-sponsored Barry’s classes.\n\n## **Benefits**\n\n- Unlimited PTO.\n\n- Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n- FSA & HSA access.\n\n- 401k access.\n\n- Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n- Unlimited company-sponsored Barry's classes.\n\n## **Visas**\n\nWe sponsor international candidates across several visa types, including H-1B _transfers_, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.\n\n San Francisco fulltime yes\nlocations: San Francisco\nremote: no\nmin_experience: 5",
+      "match_score": 7.02,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-10T02:29:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.75,
+            "overlap": 7.62,
+            "combined": 7.01
+          },
+          "backend": {
+            "cosine": 6.97,
+            "overlap": 7.14,
+            "combined": 7.02
+          },
+          "frontend": {
+            "cosine": 3.72,
+            "overlap": 8.25,
+            "combined": 5.08
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 6.97,
+        "keyword_overlap_score": 7.14,
+        "final_score": 7.02,
+        "top_keywords": [
+          {
+            "term": "data",
+            "weight": 0.2289
+          },
+          {
+            "term": "ai",
+            "weight": 0.1723
+          },
+          {
+            "term": "model",
+            "weight": 0.0862
+          },
+          {
+            "term": "access",
+            "weight": 0.0704
+          },
+          {
+            "term": "agents",
+            "weight": 0.0431
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "b053e23c9cf534122c217ce8121943f8",
       "source": "wellfound",
