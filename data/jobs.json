@@ -1,15 +1,254 @@
 {
-  "exported_at": "2026-12-10T19:18:52+00:00",
+  "exported_at": "2026-12-11T03:09:39+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1542,
+    "discovered": 1546,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "d8767ddb45f5ee530502d05961639b07",
+      "source": "wellfound",
+      "company": "Hookway",
+      "role": "Full Stack Developer Intern",
+      "url": "https://wellfound.com/jobs/5275109-full-stack-developer-intern",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-11T03:09:37+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "1a0f1f9a0e41dd82ba074592dab36aa2",
+      "source": "wellfound",
+      "company": "Sarcon",
+      "role": "Full-Stack Developer + Customer Success Associate (Code, Connect, Conquer!)",
+      "url": "https://wellfound.com/jobs/3194502-tech-enthusiast-customer-success-pro-code-connect-conquer",
+      "jd_text": "Pune Madurai Bihar Jharkhand Bangalore Urban Chennai\nlocationNames: Pune Madurai Bihar Jharkhand Bangalore Urban Chennai\nremote: true",
+      "match_score": 1.51,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-11T03:09:37+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.45,
+            "overlap": 1.66,
+            "combined": 1.51
+          },
+          "backend": {
+            "cosine": 0.99,
+            "overlap": 1.13,
+            "combined": 1.03
+          },
+          "frontend": {
+            "cosine": 1.15,
+            "overlap": 1.46,
+            "combined": 1.24
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 1.45,
+        "keyword_overlap_score": 1.66,
+        "final_score": 1.51,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.1783
+          },
+          {
+            "term": "stack",
+            "weight": 0.1347
+          },
+          {
+            "term": "associate",
+            "weight": 0.0892
+          },
+          {
+            "term": "code",
+            "weight": 0.0892
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "aaac236df6a3c26e4d7c8d4696cd540c",
+      "source": "wellfound",
+      "company": "ReLearn Labs",
+      "role": "Software Engineer, AI/ML",
+      "url": "https://wellfound.com/jobs/5300430-software-engineer-ai-ml",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru",
+      "match_score": 4.4,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-11T03:09:35+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.58,
+            "overlap": 0.66,
+            "combined": 4.11
+          },
+          "backend": {
+            "cosine": 5.96,
+            "overlap": 0.75,
+            "combined": 4.4
+          },
+          "frontend": {
+            "cosine": 4.62,
+            "overlap": 0.97,
+            "combined": 3.53
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 5.96,
+        "keyword_overlap_score": 0.75,
+        "final_score": 4.4,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.4779
+          },
+          {
+            "term": "ai",
+            "weight": 0.2923
+          },
+          {
+            "term": "engineer",
+            "weight": 0.239
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "2b35e838c88fa7206902d0bc546abafd",
+      "source": "wellfound",
+      "company": "Taskdesk",
+      "role": "Software Engineer",
+      "url": "https://wellfound.com/jobs/5245424-software-engineer",
+      "jd_text": "Heidelberg\nlocationNames: Heidelberg\nremote: true",
+      "match_score": 0.97,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-11T03:09:33+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.94,
+            "overlap": 0.33,
+            "combined": 0.76
+          },
+          "backend": {
+            "cosine": 1.0,
+            "overlap": 0.38,
+            "combined": 0.82
+          },
+          "frontend": {
+            "cosine": 1.17,
+            "overlap": 0.49,
+            "combined": 0.96
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 1.17,
+        "keyword_overlap_score": 0.49,
+        "final_score": 0.97,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.1814
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "dcf1a4b26277bc998f5acb42ffb68e74",
       "source": "yc",
