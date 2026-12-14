@@ -1,15 +1,54 @@
 {
-  "exported_at": "2026-12-14T07:34:04+00:00",
+  "exported_at": "2026-12-14T20:31:11+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1564,
+    "discovered": 1565,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "295666afa68617d47b821abcd54932ed",
+      "source": "yc",
+      "company": "SuperKalam",
+      "role": "UPSC Educator – YouTube (Contract, Remote, Mains cleared)",
+      "url": "https://www.workatastartup.com/jobs/130496",
+      "jd_text": "**(Contract) UPSC Educator – YouTube**\n\n**Type:** Contract\\\n**Compensation:** ₹6–8 LPA\\\n**Mode:** Remote (India only)\\\n**Hours:** Flexible, deliverable-based\\\n**Language:** Hindi / English / Hinglish\\\n**Start:** Immediate\n\n## About SuperKalam\n\nSuperKalam is a YC-backed, AI-first learning platform for UPSC aspirants. We help students build daily discipline and improve outcomes through practice, evaluation and personalised guidance.\n\n## Role overview\n\nWe're hiring a UPSC Educator to lead our YouTube teaching: exam-first GS content, and an engaged student community around it on YouTube and Telegram.\n\n## Non-negotiable\n\n* You must have reached the **UPSC CSE Interview (Personality Test) stage at least once between 2021 and 2026**. We verify this with your roll number.\n\n## Weekly deliverables\n\n* 6 long-form videos (30–60 min each) on GS topics, current affairs, PYQs and answer writing\n* 6 shorts, created as standalone pieces that are different from the long-form content (not clips cut from it)\n* Engaging our YouTube comments and Telegram community around each video\n* Basic editing of your own videos (cuts, captions, thumbnails). AI tools like Claude make this easy, and we'll help you set it up.\n\n## Desirable\n\n* iPad + Apple Pencil and a MacBook, so you can integrate faster into our existing ecosystem\n* Experience running a YouTube channel or Telegram group\n* A clear, structured teaching style that students enjoy\n\n## Who will do well here\n\n* You explain simply and don't overcomplicate\n* You keep student learning at the centre of everything you make\n* You ship consistently, every week\n* You understand exam temperament well\n\n## How to apply\n\n1. **Fill the Google Form (IMPORTANT):**  \n2. In the form, share a 10–15 min sample video teaching any GS topic (YouTube unlisted or Google Drive link).\n3. If you fit the role exactly and are looking urgently, email vimal (at) superkalam (dot) com with proof of work. Subject: \"UPSC Educator – Reaching out\".\n\n## Interview process\n\nShortlisted candidates get a WhatsApp message from our team, followed by a zoom or in-person meeting. We roll out offers within 7 days of first connect. contract none\nlocations: \nremote: only",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-14T20:31:07+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "c99567478b5aef34b83a51317a9fd6c7",
       "source": "wellfound",
