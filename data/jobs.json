@@ -1,15 +1,130 @@
 {
-  "exported_at": "2026-12-14T20:31:11+00:00",
+  "exported_at": "2026-12-15T07:28:08+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1565,
+    "discovered": 1567,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "458c084b1bf09df01f8c51724e7197ef",
+      "source": "wellfound",
+      "company": "LearnTube.ai (backed by Google)",
+      "role": "Senior C / C++ / C# (.NET) Developer - Remote",
+      "url": "https://wellfound.com/jobs/5318001-senior-c-c-c-net-developer-remote",
+      "jd_text": "Mumbai\nlocationNames: Mumbai\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-15T07:28:06+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "a5bb1c2f9d113b79fbf2505f5cca0a20",
+      "source": "wellfound",
+      "company": "Nohl",
+      "role": "AI-First Software Engineer",
+      "url": "https://wellfound.com/jobs/5201153",
+      "jd_text": "Kansas City NewTag Javascript 14781 javascript NewTag Node.js 17000 node-js NewTag Artificial Intelligence 17966 artificial-intelligence-1 NewTag TypeScript 94482 typescript NewTag React.js 139914 react-js NewTag LLMs 918359 llms\nlocationNames: Kansas City\nremote: true",
+      "match_score": 7.97,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-15T07:28:03+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 7.92,
+            "overlap": 1.32,
+            "combined": 5.94
+          },
+          "backend": {
+            "cosine": 7.11,
+            "overlap": 1.5,
+            "combined": 5.43
+          },
+          "frontend": {
+            "cosine": 10.56,
+            "overlap": 1.94,
+            "combined": 7.98
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 10.56,
+        "keyword_overlap_score": 1.94,
+        "final_score": 7.97,
+        "top_keywords": [
+          {
+            "term": "js",
+            "weight": 0.2359
+          },
+          {
+            "term": "javascript",
+            "weight": 0.1179
+          },
+          {
+            "term": "node",
+            "weight": 0.1179
+          },
+          {
+            "term": "react",
+            "weight": 0.1179
+          },
+          {
+            "term": "engineer",
+            "weight": 0.059
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "295666afa68617d47b821abcd54932ed",
       "source": "yc",
