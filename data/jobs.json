@@ -1,15 +1,83 @@
 {
-  "exported_at": "2026-12-17T20:22:14+00:00",
+  "exported_at": "2026-12-17T21:56:14+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1595,
+    "discovered": 1596,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "e628c7c505c0d56642dbf5d862136b9c",
+      "source": "wellfound",
+      "company": "Loxala",
+      "role": "Mobile Engineer (React Native)",
+      "url": "https://wellfound.com/jobs/5374010-mobile-engineer-react-native",
+      "jd_text": "New York City\nlocationNames: New York City\nremote: true",
+      "match_score": 2.75,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-17T21:56:12+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.32,
+            "overlap": 0.99,
+            "combined": 1.92
+          },
+          "backend": {
+            "cosine": 1.76,
+            "overlap": 1.13,
+            "combined": 1.57
+          },
+          "frontend": {
+            "cosine": 3.3,
+            "overlap": 1.46,
+            "combined": 2.75
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 3.3,
+        "keyword_overlap_score": 1.46,
+        "final_score": 2.75,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.1273
+          },
+          {
+            "term": "native",
+            "weight": 0.1273
+          },
+          {
+            "term": "react",
+            "weight": 0.1273
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "6ae5d21b6baf0fcde1eb1c7a3858d60c",
       "source": "yc",
