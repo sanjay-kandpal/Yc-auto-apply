@@ -1,15 +1,409 @@
 {
-  "exported_at": "2026-12-18T04:03:03+00:00",
+  "exported_at": "2026-12-18T07:55:37+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1596,
+    "discovered": 1603,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "900f3d1f83e61fd8598b935cc7326ae4",
+      "source": "wellfound",
+      "company": "TechOrCoffee",
+      "role": "Full Stack Web Developer",
+      "url": "https://wellfound.com/jobs/5245538-full-stack-web-developer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru\nremote: true",
+      "match_score": 2.59,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:35+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.28,
+            "overlap": 0.99,
+            "combined": 2.6
+          },
+          "backend": {
+            "cosine": 2.23,
+            "overlap": 0.38,
+            "combined": 1.67
+          },
+          "frontend": {
+            "cosine": 2.59,
+            "overlap": 0.49,
+            "combined": 1.96
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.28,
+        "keyword_overlap_score": 0.99,
+        "final_score": 2.59,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.4029
+          },
+          {
+            "term": "stack",
+            "weight": 0.3043
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "edc04591098c5dacff88420f31960cfb",
+      "source": "wellfound",
+      "company": "TechOrCoffee",
+      "role": "Full Stack Web Developer",
+      "url": "https://wellfound.com/jobs/5303906-full-stack-web-developer-clone",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru\nremote: true",
+      "match_score": 2.59,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.28,
+            "overlap": 0.99,
+            "combined": 2.6
+          },
+          "backend": {
+            "cosine": 2.23,
+            "overlap": 0.38,
+            "combined": 1.67
+          },
+          "frontend": {
+            "cosine": 2.59,
+            "overlap": 0.49,
+            "combined": 1.96
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.28,
+        "keyword_overlap_score": 0.99,
+        "final_score": 2.59,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.4029
+          },
+          {
+            "term": "stack",
+            "weight": 0.3043
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "6626777286f16f39c6a50d5009c66322",
+      "source": "wellfound",
+      "company": "Biopeak",
+      "role": "Senior AI Engineer",
+      "url": "https://wellfound.com/jobs/5314918-senior-ai-engineer",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:30+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "a0b0f2da5539165b9fd9218b6f6f8232",
+      "source": "wellfound",
+      "company": "Microcom",
+      "role": "Mid-Level Python Backend Developer – AI-assisted development (Remote, India)",
+      "url": "https://wellfound.com/jobs/5375476-senior-site-reliability-engineer-sre-devops-linux-remote-india-clone",
+      "jd_text": "Montreal\nlocationNames: Montreal\nremote: true",
+      "match_score": 2.7,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:28+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.3,
+            "overlap": 0.66,
+            "combined": 1.81
+          },
+          "backend": {
+            "cosine": 3.53,
+            "overlap": 0.75,
+            "combined": 2.7
+          },
+          "frontend": {
+            "cosine": 0.82,
+            "overlap": 0.97,
+            "combined": 0.86
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 3.53,
+        "keyword_overlap_score": 0.75,
+        "final_score": 2.7,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.155
+          },
+          {
+            "term": "backend",
+            "weight": 0.1267
+          },
+          {
+            "term": "python",
+            "weight": 0.1267
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "308e786a60532c2d8f73ed463b35fdd1",
+      "source": "wellfound",
+      "company": "Sunshine Advantage",
+      "role": "Senior AI Growth Marketing & Automation Engineer",
+      "url": "https://wellfound.com/jobs/5374430-senior-ai-growth-marketing-automation-engineer",
+      "jd_text": "Toms River\nlocationNames: Toms River\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:26+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b03df2522f0aa36119e9299914ec5817",
+      "source": "wellfound",
+      "company": "Tenvyro Tech",
+      "role": "Senior C# / .NET Software Engineer | 2k per month",
+      "url": "https://wellfound.com/jobs/5375070-senior-c-net-software-engineer-clone",
+      "jd_text": "Central America Latin America\nlocationNames: Central America Latin America\nremote: true",
+      "match_score": 0.7,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.48,
+            "overlap": 0.66,
+            "combined": 0.53
+          },
+          "backend": {
+            "cosine": 0.51,
+            "overlap": 0.75,
+            "combined": 0.58
+          },
+          "frontend": {
+            "cosine": 0.59,
+            "overlap": 0.97,
+            "combined": 0.71
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 0.59,
+        "keyword_overlap_score": 0.97,
+        "final_score": 0.7,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.0919
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b2654c8588383d550b7171c0394b5063",
+      "source": "wellfound",
+      "company": "Tenvyro Tech",
+      "role": "Senior C# / .NET Software Engineer",
+      "url": "https://wellfound.com/jobs/5035272-senior-c-net-software-engineer",
+      "jd_text": "Central America Latin America\nlocationNames: Central America Latin America\nremote: true",
+      "match_score": 0.57,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T07:55:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.49,
+            "overlap": 0.33,
+            "combined": 0.44
+          },
+          "backend": {
+            "cosine": 0.53,
+            "overlap": 0.38,
+            "combined": 0.48
+          },
+          "frontend": {
+            "cosine": 0.61,
+            "overlap": 0.49,
+            "combined": 0.57
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 0.61,
+        "keyword_overlap_score": 0.49,
+        "final_score": 0.57,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.0948
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "e628c7c505c0d56642dbf5d862136b9c",
       "source": "wellfound",
