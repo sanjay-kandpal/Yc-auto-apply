@@ -1,15 +1,147 @@
 {
-  "exported_at": "2026-12-18T10:31:21+00:00",
+  "exported_at": "2026-12-18T16:08:22+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1603,
+    "discovered": 1605,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "a8204c12fcae66a62d44fa58dc8bc48a",
+      "source": "wellfound",
+      "company": "zephico Technologies Priovate",
+      "role": "Senior React / React Native developer",
+      "url": "https://wellfound.com/jobs/5347452-senior-react-react-native-developer",
+      "jd_text": "Gujarat\nlocationNames: Gujarat\nremote: true",
+      "match_score": 4.34,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T16:08:19+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.79,
+            "overlap": 0.66,
+            "combined": 2.85
+          },
+          "backend": {
+            "cosine": 2.25,
+            "overlap": 0.75,
+            "combined": 1.8
+          },
+          "frontend": {
+            "cosine": 5.78,
+            "overlap": 0.97,
+            "combined": 4.33
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 5.78,
+        "keyword_overlap_score": 0.97,
+        "final_score": 4.34,
+        "top_keywords": [
+          {
+            "term": "react",
+            "weight": 0.3242
+          },
+          {
+            "term": "native",
+            "weight": 0.1621
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fa9f0f19a9892c912f156c2351e1c8a0",
+      "source": "wellfound",
+      "company": "NexBrix",
+      "role": "Mobile App Developer (React Native)",
+      "url": "https://wellfound.com/jobs/5375880-mobile-app-developer-react-native",
+      "jd_text": "Perth\nlocationNames: Perth\nremote: true",
+      "match_score": 3.46,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-18T16:08:16+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.6,
+            "overlap": 0.99,
+            "combined": 2.12
+          },
+          "backend": {
+            "cosine": 1.85,
+            "overlap": 1.13,
+            "combined": 1.63
+          },
+          "frontend": {
+            "cosine": 4.32,
+            "overlap": 1.46,
+            "combined": 3.46
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 4.32,
+        "keyword_overlap_score": 1.46,
+        "final_score": 3.46,
+        "top_keywords": [
+          {
+            "term": "app",
+            "weight": 0.1666
+          },
+          {
+            "term": "native",
+            "weight": 0.1666
+          },
+          {
+            "term": "react",
+            "weight": 0.1666
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "900f3d1f83e61fd8598b935cc7326ae4",
       "source": "wellfound",
