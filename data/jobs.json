@@ -1,15 +1,332 @@
 {
-  "exported_at": "2026-12-22T02:01:50+00:00",
+  "exported_at": "2026-12-22T08:39:54+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1630,
+    "discovered": 1636,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "c9958fedd219a59b9a1066c8e3b357ad",
+      "source": "wellfound",
+      "company": "ExtraCompass",
+      "role": "AI Developer – Generative AI, AI Agents & Automation",
+      "url": "https://wellfound.com/jobs/5377208-ai-developer-generative-ai-ai-agents-automation",
+      "jd_text": "Mumbai\nlocationNames: Mumbai\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T08:39:53+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c51fe72a00bb4ba41ab306dec0aea3df",
+      "source": "wellfound",
+      "company": "Save8",
+      "role": "Lead App Developer (React Native)",
+      "url": "https://wellfound.com/jobs/5381555-lead-app-developer-react-native",
+      "jd_text": "Gurgaon\nlocationNames: Gurgaon\nremote: true",
+      "match_score": 3.46,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T08:39:50+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.6,
+            "overlap": 0.99,
+            "combined": 2.12
+          },
+          "backend": {
+            "cosine": 1.85,
+            "overlap": 1.13,
+            "combined": 1.63
+          },
+          "frontend": {
+            "cosine": 4.32,
+            "overlap": 1.46,
+            "combined": 3.46
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 4.32,
+        "keyword_overlap_score": 1.46,
+        "final_score": 3.46,
+        "top_keywords": [
+          {
+            "term": "app",
+            "weight": 0.1666
+          },
+          {
+            "term": "native",
+            "weight": 0.1666
+          },
+          {
+            "term": "react",
+            "weight": 0.1666
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "9b6ff3ca8679721cc0f6741c145f3164",
+      "source": "wellfound",
+      "company": "Save8",
+      "role": "Backend Developer (Node.js / NestJS)",
+      "url": "https://wellfound.com/jobs/5381565-backend-developer-node-js-nestjs",
+      "jd_text": "Gurgaon\nlocationNames: Gurgaon\nremote: true",
+      "match_score": 4.9,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T08:39:48+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.24,
+            "overlap": 0.66,
+            "combined": 3.87
+          },
+          "backend": {
+            "cosine": 6.55,
+            "overlap": 0.75,
+            "combined": 4.81
+          },
+          "frontend": {
+            "cosine": 6.58,
+            "overlap": 0.97,
+            "combined": 4.9
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 6.58,
+        "keyword_overlap_score": 0.97,
+        "final_score": 4.9,
+        "top_keywords": [
+          {
+            "term": "backend",
+            "weight": 0.1666
+          },
+          {
+            "term": "js",
+            "weight": 0.1666
+          },
+          {
+            "term": "node",
+            "weight": 0.1666
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "45ce93b7af4cfb4c5e0cd9c78033089c",
+      "source": "wellfound",
+      "company": "Dinari",
+      "role": "Frontend Engineer",
+      "url": "https://wellfound.com/jobs/5377470-frontend-engineer",
+      "jd_text": "San Mateo\nlocationNames: San Mateo\nremote: true",
+      "match_score": 2.01,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T08:39:46+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.39,
+            "overlap": 0.66,
+            "combined": 1.17
+          },
+          "backend": {
+            "cosine": 0.85,
+            "overlap": 0.38,
+            "combined": 0.7
+          },
+          "frontend": {
+            "cosine": 2.46,
+            "overlap": 0.97,
+            "combined": 2.01
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 2.46,
+        "keyword_overlap_score": 0.97,
+        "final_score": 2.01,
+        "top_keywords": [
+          {
+            "term": "frontend",
+            "weight": 0.1868
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1527
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "73ae0a87441aaa546112c4368016f0ac",
+      "source": "wellfound",
+      "company": "Lusor",
+      "role": "Remote Developer - Mobile AI Agent Workflows",
+      "url": "https://wellfound.com/jobs/5377133-remote-developer-mobile-ai-agent-workflows",
+      "jd_text": "Buffalo\nlocationNames: Buffalo\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T08:39:44+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "9a3f4d1f89a2dd9569b848713bdb8b58",
+      "source": "wellfound",
+      "company": "Arrakis Ventures",
+      "role": "AI FULL STACK ENGINEER (RAG, Agents and On-Device AI)",
+      "url": "https://wellfound.com/jobs/5377175-ai-full-stack-engineer-rag-agents-and-on-device-ai",
+      "jd_text": "Worli\nlocationNames: Worli",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T08:39:42+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "cc92990361b96bf23bd61abe618894a5",
       "source": "yc",
