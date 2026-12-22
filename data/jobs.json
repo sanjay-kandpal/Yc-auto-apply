@@ -1,15 +1,54 @@
 {
-  "exported_at": "2026-12-22T08:39:54+00:00",
+  "exported_at": "2026-12-22T11:04:26+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1636,
+    "discovered": 1637,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "4887850ced06b4302e54ff148730a91d",
+      "source": "yc",
+      "company": "Nessie",
+      "role": "Growth Intern",
+      "url": "https://www.workatastartup.com/jobs/132444",
+      "jd_text": "Some of our enterprise customers started with one person using Nessie for their own work. **How do we make that happen at the next hundred companies?**\n\nNessie automatically syncs conversations and agent sessions across ChatGPT, Claude, Claude Code, Codex, Cursor, and dozens of other tools. An engineer can pick up a teammate’s debugging session. A salesperson can pull up what the team learned about a customer before a call.\n\nAs our Growth Intern, you’ll work directly with Anna and Tiger, Nessie’s founders, to grow Nessie from the bottom up. Together we’ll pick an audience and set a goal for how many people we want to get using Nessie regularly. You’ll decide how to reach them, run your own experiments, and help shape the product based on what you learn.\n\n## What you’ll own\n\n- **Distribution.** Turn the most interesting ways people use Nessie into demos, stories, and launches. Build an audience through Nessie’s channels and the founders’ accounts.\n- **User acquisition.** Find out where your audience discovers new tools. Test your ideas through online communities, direct outreach, partnerships, or events in SF. When something works, see if you can repeat it.\n- **Team adoption.** What makes someone invite their first teammate? Talk to users who did and those who didn’t. Work with us to test changes to onboarding and sharing that help more teams get started.\n- **Growth analytics.** Track which efforts lead to signups, which users come back, and how often a second person on the team becomes active. Use that evidence to decide what to expand, change, or stop.\n\n## Who you are\n\n- **You’re good at social media.** You can turn the same product story into a sharp post on X and a LinkedIn post people send to their teammates. You can show us something you made and explain why it worked.\n- **You’ve gotten strangers to do something you cared about.** Maybe you filled a room for an event, found the first users for a side project, or built a niche online community. Even a handful of people counts. We want to hear how you did it.\n- **You’re scrappy.** You’ll walk up to someone, make a direct ask, hear no, and try again. You can get a first version out today with what you have.\n- **You have taste.** You can spot the ten seconds of a product demo worth sharing and write a line that makes someone want to watch.\n- **You use AI tools in your own work.** You can show us a workflow you’ve figured out and explain why it’s useful.\n- **You pay attention to what happens next.** If a post gets 20,000 views and nobody tries the product, you’ll want to figure out why.\n\n**Bonus points** if you’ve already built an engaged following on X or LinkedIn.\n\nWe welcome first-time interns. Any major or school year is fine.\n\n## What we offer\n\n- $5K–$8K per month\n- In-person work in San Francisco\n- You must be authorized to work in the US for the duration of the internship. We don’t offer visa sponsorship for this role.\n- Expensed meals in the office\n- A flight stipend to come to SF\n- Daily work alongside the founders, with mentorship and direct feedback on your growth experiments\n- A clear path to a full-time offer for interns who do great work San Francisco, CA, US intern yes\nlocations: San Francisco, CA, US\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T11:04:22+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "c9958fedd219a59b9a1066c8e3b357ad",
       "source": "wellfound",
