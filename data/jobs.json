@@ -1,15 +1,245 @@
 {
-  "exported_at": "2026-12-22T17:29:17+00:00",
+  "exported_at": "2026-12-22T18:50:54+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1646,
+    "discovered": 1650,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "bbfc4fd0ab8565008da1a480e477589a",
+      "source": "yc",
+      "company": "Truss",
+      "role": "Founding Growth Marketer",
+      "url": "https://www.workatastartup.com/jobs/132497",
+      "jd_text": "Truss is a fintech platform for construction companies: business banking, invoicing, payables, and charge cards built for contractors. We grow product-led: contractors find us, sign up, and start moving money on their own. We want every contractor in America to know the name and trust it with their money.\n\nWe're hiring a **Founding Growth Marketer** to own that funnel end to end. Our buyers are small business owners, and they behave like consumers: they find us on their phone, decide fast, and drop off fast. We want someone who has built and optimized consumer-grade funnels and knows how to turn attention into accounts that actually transact, not just signups.\n\nYou'll be the first marketing hire and work directly with the founders and our Growth Engineer. The equity is the point: you're joining to build the growth engine of the company and own a real piece of it.  \n\\\nWe already have a viral loop. 50% of new customers are signing up after receiving a payment. Venmo/cashapp growth engine.\n\n## Compensation\n\n* **$150K salary**, paid in CAD if you're based in Canada and in USD if you're based in the US\n* **0.5% to 1% equity**\n\n## Locations\n\nCalgary, AB · Montreal, QC · Austin, TX · New York, NY · San Francisco, CA\n\n## What You'll Actually Do\n\n* **Own the funnel.** Map every step from first touch to first transaction, find where people drop off, and fix it.\n* **Run experiments constantly.** Landing pages, onboarding flows, pricing pages, lifecycle emails, referral loops. Ship tests weekly and kill what doesn't work.\n* **Build lifecycle and activation.** Email, SMS, and in-product nudges that get new signups to their first payment and keep them coming back.\n* **Measure everything.** Use PostHog and our product data to tie spend to revenue, and report CAC, activation, and payback honestly.\n* **Pair with growth engineering.** Work with our Growth Engineer to instrument the funnel and ship product changes that move conversion.\n\n## What We're Looking For\n\n* 3+ years in growth or performance marketing, ideally at a consumer or PLG company.\n* You've owned a consumer-style self-serve funnel and can show the numbers you moved.\n* Hands-on with paid social and search. You've managed real budgets and scaled what worked.\n* Data-fluent: comfortable in product analytics (PostHog, Amplitude, Mixpanel) and spreadsheets, and you think in cohorts, conversion rates, and payback.\n* Strong writer who can draft ad copy, landing pages, and emails that sound like a person.\n* Eye for good design and brand voice.\n* Founder mindset: you want ownership, move fast, and are energized by building from zero.\n* Must be legally authorized to work in Canada or the US.\n\n## Nice to Haves\n\n* Experience marketing to trades, construction, or small business owners.\n* Fintech, payments, or banking experience.\n* Short-form video and creator/UGC campaigns.\n* Referral or viral loop design.\n\n## About the Interview\n\n* 15-minute phone/video screen with the founder\n* Working session: audit our signup funnel and propose your first three experiments\n* Follow-up interviews with the team Calgary, AB, Canada Montreal, QC, Canada Austin, TX, USA New York, NY, USA San Francisco, CA, USA fulltime yes\nlocations: Calgary, AB, Canada Montreal, QC, Canada Austin, TX, USA New York, NY, USA San Francisco, CA, USA\nremote: yes\nmin_experience: 3",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T18:50:51+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "511f98da68a444fb42c7afd79b38f721",
+      "source": "yc",
+      "company": "Truss",
+      "role": "Growth Engineer",
+      "url": "https://www.workatastartup.com/jobs/126800",
+      "jd_text": "Truss is a fintech platform for construction companies: business banking, invoicing, payables, and charge cards built for contractors. We grow product-led: contractors find us, sign up, and start moving money on their own, so the signup and onboarding experience *is* our growth engine.\n\nWe're hiring a **Growth Engineer** to be the engineer on our growth team. You'll work side by side with our Founding Growth Marketer, who moves fast and uses AI coding tools like Claude Code to prototype landing pages, onboarding tweaks, and experiments. Your job is to make sure what ships is production-ready: you'll write the changes that need a real engineer and review the ones that don't, so we can move at growth speed without shipping something insecure or broken.\n\nBecause we move money for our customers, the bar is real. We can't launch junk, and we can't take shortcuts on security. You'll be the person who makes speed and safety work together.\n\n## Compensation\n\n* **CAD $125K to $150K** if you're based in Canada\n* **USD $150K** if you're based in the US\n\n## Locations\n\nCalgary, AB · Montreal, QC · Austin, TX · New York, NY · San Francisco, CA\n\n## What You'll Actually Do\n\n* **Ship growth experiments.** Build signup flows, onboarding steps, landing pages, referral loops, and in-product nudges that move conversion and activation.\n* **Review and harden AI-assisted code.** Review what the growth team prototypes, catch bugs and security issues, and get it to production quality before it goes live.\n* **Guard the fintech bar.** Make sure growth changes respect auth, permissions, data privacy, and payments flows. Nothing ships that puts customer money or data at risk.\n* **Instrument the funnel.** Set up event tracking in PostHog, build the data the growth team needs, and make experiment results trustworthy.\n* **Build growth infrastructure.** Feature flags, A/B testing, lifecycle email and SMS triggers, and integrations with our marketing tools.\n* **Work with the core engineering team.** Follow our code review, testing, and deploy practices, and know when a change needs a second set of eyes.\n\n## What We're Looking For\n\n* 1 to 3 years of experience as a software engineer on a real engineering team, with code review, testing, and production deploys.\n* Solid full-stack skills. Our stack is Python/Django and React.\n* You care about security and code quality, and you can explain why a change isn't safe to ship.\n* You have an eye for growth: you're curious about funnels, conversion, and what makes users sign up and stick.\n* Comfortable working with AI coding tools and reviewing code you didn't write.\n* Clear communicator who can work closely with a non-engineer marketer.\n* Must be legally authorized to work in Canada or the US.\n\n## Nice to Haves\n\n* Experience on a growth, PLG, or consumer product team.\n* Fintech, payments, or banking experience.\n* Experience with PostHog, feature flagging, or experimentation frameworks.\n* Kubernetes or cloud infrastructure experience.\n\n## About the Interview\n\n* 15-minute phone/video screen\n* Technical session: review a pull request for bugs and security issues, then build a small growth feature\n* Follow-up interviews with the team Calgary, AB, Canada Montreal, QC, Canada Austin, TX, USA New York, NY, USA San Francisco, CA, USA jobs_skill 35 Django 61 jobs_skill 63 JavaScript 314 jobs_skill 107 Python 288 jobs_skill 111 React 174 fulltime none\nlocations: Calgary, AB, Canada Montreal, QC, Canada Austin, TX, USA New York, NY, USA San Francisco, CA, USA\nremote: no\nmin_experience: 1",
+      "match_score": 7.64,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T18:50:51+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.23,
+            "overlap": 10.93,
+            "combined": 7.64
+          },
+          "backend": {
+            "cosine": 5.12,
+            "overlap": 10.15,
+            "combined": 6.63
+          },
+          "frontend": {
+            "cosine": 4.96,
+            "overlap": 12.14,
+            "combined": 7.11
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 6.23,
+        "keyword_overlap_score": 10.93,
+        "final_score": 7.64,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.185
+          },
+          {
+            "term": "code",
+            "weight": 0.1049
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1049
+          },
+          {
+            "term": "experience",
+            "weight": 0.1049
+          },
+          {
+            "term": "security",
+            "weight": 0.0856
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "b63d1daaf9f5258b00a4b3831fb01866",
+      "source": "yc",
+      "company": "Truss",
+      "role": "Partnerships Sales Lead",
+      "url": "https://www.workatastartup.com/jobs/118352",
+      "jd_text": "**Earn 10% of the revenue from every partnership you sign, every quarter, for as long as you're here. No cap.**\n\nTruss is the financial platform for construction companies: business banking, invoicing and payments, and charge cards, built for contractors. We grow through construction software platforms, accounting and bookkeeping firms, and franchises that bring their customers to Truss.\n\nThis role is built for someone who wants their pay tied directly to what they bring in.\n\n## How you get paid\n\n- **10% of net revenue** from every partnership you sign, paid quarterly\n- **Recurring:** commission keeps paying on those customers for as long as you're with us, not just in the quarter you close\n- **Uncapped:** every partner you add stacks on top of the last\n- **$45K base** while you build your book. The base is designed to fall away: once you pass $200K a year, you've outgrown it\n- **$40K trade show budget** in year one to get in front of partners\n\n## What you'll do\n\n- Find, sign and launch partners: construction software platforms, accounting and bookkeeping firms, and franchises\n- Target: at least one partner with 5,000+ customers each quarter\n- Manage your partners after signing so their customers keep coming, which also keeps your commission growing\n\n## You might be a fit if you\n\n- Have closed partnership or channel deals at a fintech or vertical SaaS company\n- Know construction, trades or SMB software (a big plus)\n- Would rather bet on yourself than take a big salary\n\n**Location:** Austin, TX preferred, or remote in the US. Contractor role. Austin, TX, US fulltime yes\nlocations: Austin, TX, US\nremote: yes\nmin_experience: 3",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T18:50:51+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c5d31e6ec8ee58aa3f441ea6990df7e5",
+      "source": "yc",
+      "company": "Truss",
+      "role": "Senior Full Stack Engineer (AI-native)",
+      "url": "https://www.workatastartup.com/jobs/120558",
+      "jd_text": "**Tell us about something you shipped that would have taken you much longer without AI. What did you hand off? What did you check yourself? Where did you have to step in?**\n\nWe're hiring an engineer who can take a messy problem, figure out what matters, and ship a solution they're willing to own in production. You'll work directly with the founders on a payments platform, from the React screen a customer uses to the Django service that moves their money.\n\nWe're a small team, and AI is how we ship like a bigger one. We build in Cursor and coordinate in Linear. We use AI to investigate unfamiliar code, prototype, write tests, and review changes. We care about how much you can deliver with it and how you know the result is right. On a money-moving path, that might mean tracing what happens when a request is retried, checking whether a customer could be charged twice, and making sure we can tell what happened in production.\n\n## What you'll own\n\n- Take a customer problem from a rough brief through scoping, implementation, testing, deployment, and follow-up.\n- Build across React, TypeScript, Django, and Postgres. Work directly with payment processors, banking APIs, and financial data providers.\n- Use AI every day to move work forward. Give it enough context to do useful work, run tasks in parallel when it helps, and review what it produces the way you'd review a teammate's PR before it ships.\n- Make the tradeoffs a small team needs someone to make. Decide what to ship now, what needs a closer look, and what can wait. Write down the reasoning so the team can keep moving.\n\n## What we're looking for\n\n- You've owned production software. You can point to something you took from an unclear problem to a release and explain what happened after it shipped.\n- You're strong across the stack. You've built substantial React and TypeScript interfaces, written Python services, and worked with Postgres schemas, migrations, and query performance. Django experience helps you ramp up quickly.\n- You already ship faster with AI, and you can show it. Walk us through a real workflow you've built: where it saves you time, where it fails, and how you catch its mistakes. We use Cursor, and we want to hear what you've learned with your tools.\n- You know where to slow down. You can ship a small UI improvement quickly and give a payment flow the extra scrutiny it needs.\n- You work well with a small team. You make progress with incomplete information, surface blockers early, and communicate decisions clearly in writing.\n\nFintech, banking integrations, AI agent workflows, and early-stage startup experience are all useful. If you've ever climbed the ladder in StarCraft, Warcraft III, or Age of Empires, tell us what it taught you about prioritizing under pressure.\n\n## How to apply\n\nSend us a short example of something you shipped with AI. A few sentences are enough. Tell us what you owned, how AI changed your approach, how much time it saved, and how you verified the result. A link is welcome if you can share one.\n\nThe interview is a 15-minute founder call followed by a 60-minute technical video interview. If hired, you'll spend your first two weeks onsite with the founder. We offer a professional development budget and support for conference attendance.\n\nRemote hires must already be authorized to work in Canada. We don't offer sponsorship for Canada-based roles. For the San Francisco role, TN support may be available to eligible Canadian citizens relocating to the U.S. San Francisco, CA, US jobs_skill 35 Django 61 jobs_skill 99 PostgreSQL 79 jobs_skill 107 Python 288 jobs_skill 111 React 174 jobs_skill 138 TypeScript 45 jobs_skill 331 AI Agents 0 fulltime yes\nlocations: San Francisco, CA, US\nremote: yes\nmin_experience: 6",
+      "match_score": 8.65,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T18:50:51+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.97,
+            "overlap": 12.58,
+            "combined": 8.66
+          },
+          "backend": {
+            "cosine": 6.1,
+            "overlap": 12.03,
+            "combined": 7.88
+          },
+          "frontend": {
+            "cosine": 5.55,
+            "overlap": 14.56,
+            "combined": 8.25
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 6.97,
+        "keyword_overlap_score": 12.58,
+        "final_score": 8.65,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.2572
+          },
+          {
+            "term": "team",
+            "weight": 0.1271
+          },
+          {
+            "term": "react",
+            "weight": 0.0841
+          },
+          {
+            "term": "stack",
+            "weight": 0.0636
+          },
+          {
+            "term": "production",
+            "weight": 0.0631
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "49dc5609104ee2f5e8928befb35ab9a7",
       "source": "wellfound",
