@@ -1,15 +1,532 @@
 {
-  "exported_at": "2026-12-22T11:04:26+00:00",
+  "exported_at": "2026-12-22T17:29:17+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1637,
+    "discovered": 1646,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "49dc5609104ee2f5e8928befb35ab9a7",
+      "source": "wellfound",
+      "company": "Antino",
+      "role": "Software Development Engineer ( Backend SDE-1 )",
+      "url": "https://wellfound.com/jobs/5382682-software-development-engineer-backend-sde-1",
+      "jd_text": "Bangalore Rural Gurugram\nlocationNames: Bangalore Rural Gurugram",
+      "match_score": 2.82,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:29:14+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.2,
+            "overlap": 0.99,
+            "combined": 1.84
+          },
+          "backend": {
+            "cosine": 3.54,
+            "overlap": 1.13,
+            "combined": 2.82
+          },
+          "frontend": {
+            "cosine": 2.28,
+            "overlap": 1.46,
+            "combined": 2.03
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 3.54,
+        "keyword_overlap_score": 1.13,
+        "final_score": 2.82,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.2827
+          },
+          {
+            "term": "backend",
+            "weight": 0.1413
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1413
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "0a5ac7496f9bd2ce09790d3c8fb42982",
+      "source": "wellfound",
+      "company": "Antino",
+      "role": "Software Engineer – Backend & Distributed Systems",
+      "url": "https://wellfound.com/jobs/5382830-software-engineer-backend-distributed-systems",
+      "jd_text": "Bangalore Urban Gurugram\nlocationNames: Bangalore Urban Gurugram",
+      "match_score": 2.82,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:29:13+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.2,
+            "overlap": 0.99,
+            "combined": 1.84
+          },
+          "backend": {
+            "cosine": 3.54,
+            "overlap": 1.13,
+            "combined": 2.82
+          },
+          "frontend": {
+            "cosine": 2.28,
+            "overlap": 1.46,
+            "combined": 2.03
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 3.54,
+        "keyword_overlap_score": 1.13,
+        "final_score": 2.82,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.2827
+          },
+          {
+            "term": "backend",
+            "weight": 0.1413
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1413
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "98062bcbc5d92a2baec8b69768e39dc5",
+      "source": "wellfound",
+      "company": "Antino",
+      "role": "Product Backend Engineer",
+      "url": "https://wellfound.com/jobs/5382867-product-backend-engineer",
+      "jd_text": "Bangalore Urban Gurugram\nlocationNames: Bangalore Urban Gurugram",
+      "match_score": 3.02,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:29:11+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.38,
+            "overlap": 0.99,
+            "combined": 1.97
+          },
+          "backend": {
+            "cosine": 3.83,
+            "overlap": 1.13,
+            "combined": 3.02
+          },
+          "frontend": {
+            "cosine": 2.46,
+            "overlap": 1.46,
+            "combined": 2.16
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 3.83,
+        "keyword_overlap_score": 1.13,
+        "final_score": 3.02,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.306
+          },
+          {
+            "term": "backend",
+            "weight": 0.153
+          },
+          {
+            "term": "engineer",
+            "weight": 0.153
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "7837d52850f4ea61ebdd54a00cae479a",
+      "source": "wellfound",
+      "company": "Collzap",
+      "role": "Software Engineer (Leadership & Ownership Role)",
+      "url": "https://wellfound.com/jobs/5385101-software-engineer-leadership-ownership-role",
+      "jd_text": "Delhi\nlocationNames: Delhi\nremote: true",
+      "match_score": 0.85,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:29:08+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 0.81,
+            "overlap": 0.33,
+            "combined": 0.66
+          },
+          "backend": {
+            "cosine": 0.86,
+            "overlap": 0.38,
+            "combined": 0.72
+          },
+          "frontend": {
+            "cosine": 1.0,
+            "overlap": 0.49,
+            "combined": 0.85
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 1.0,
+        "keyword_overlap_score": 0.49,
+        "final_score": 0.85,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.1554
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "7c297b06e81976a796e46a355386cc27",
+      "source": "wellfound",
+      "company": "LearnTube.ai (backed by Google)",
+      "role": "Java AI Engineer",
+      "url": "https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone",
+      "jd_text": "Mumbai\nlocationNames: Mumbai\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:29:06+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "e81648e145e0852f1139499887522d44",
+      "source": "wellfound",
+      "company": "LearnTube.ai (backed by Google)",
+      "role": "Node.js AI Engineer",
+      "url": "https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone",
+      "jd_text": "Mumbai\nlocationNames: Mumbai\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:29:02+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ef63b640c4bbf38295b64ac047a01335",
+      "source": "wellfound",
+      "company": "LearnTube.ai (backed by Google)",
+      "role": "Python AI Engineer",
+      "url": "https://wellfound.com/jobs/5377281-ai-software-engineer-clone",
+      "jd_text": "Mumbai\nlocationNames: Mumbai\nremote: true",
+      "match_score": 2.74,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:28:59+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.36,
+            "overlap": 0.66,
+            "combined": 2.55
+          },
+          "backend": {
+            "cosine": 3.59,
+            "overlap": 0.75,
+            "combined": 2.74
+          },
+          "frontend": {
+            "cosine": 1.79,
+            "overlap": 0.97,
+            "combined": 1.54
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 3.59,
+        "keyword_overlap_score": 0.75,
+        "final_score": 2.74,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.2263
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1851
+          },
+          {
+            "term": "python",
+            "weight": 0.1851
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "2a84f07cf8361fa550f4da7122aa64d3",
+      "source": "wellfound",
+      "company": "ATTYR",
+      "role": "Founding AI/ML Engineer",
+      "url": "https://wellfound.com/jobs/5137634-founding-ai-ml-engineer",
+      "jd_text": "Hyderabad\nlocationNames: Hyderabad",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:28:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fd829a4d7d5212267b0001643c5905c5",
+      "source": "wellfound",
+      "company": "Solara6",
+      "role": "AI-First Full-Stack Engineer",
+      "url": "https://wellfound.com/jobs/5385095-ai-first-full-stack-engineer",
+      "jd_text": "Chicago\nlocationNames: Chicago\nremote: true",
+      "match_score": 2.69,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-22T17:28:54+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.42,
+            "overlap": 0.99,
+            "combined": 2.69
+          },
+          "backend": {
+            "cosine": 2.51,
+            "overlap": 0.38,
+            "combined": 1.87
+          },
+          "frontend": {
+            "cosine": 1.17,
+            "overlap": 0.49,
+            "combined": 0.96
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.42,
+        "keyword_overlap_score": 0.99,
+        "final_score": 2.69,
+        "top_keywords": [
+          {
+            "term": "stack",
+            "weight": 0.2736
+          },
+          {
+            "term": "ai",
+            "weight": 0.2215
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1811
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "4887850ced06b4302e54ff148730a91d",
       "source": "yc",
