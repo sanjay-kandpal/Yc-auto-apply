@@ -1,15 +1,635 @@
 {
-  "exported_at": "2026-12-22T22:52:49+00:00",
+  "exported_at": "2026-12-23T00:14:27+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1650,
+    "discovered": 1664,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "698e0851e61b0d4adde767e6c8eef1e8",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Software Engineer, Growth",
+      "url": "https://www.workatastartup.com/jobs/132509",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nGrowth engineering at Garage builds the systems that turn our sales motion into a machine. The industry runs on PDFs, phone calls, and software built in 2003, and we'd rather build the modern version in-house than wire together someone else's tools.\n\nYou'll work closely with our sales team and the dealers, manufacturers, fleet operators, and government buyers who move specialty assets across the country. This involves owning the data infrastructure, internal tools, and AI-powered workflows that fill our pipeline.\n\n- Build the data infrastructure that finds every prospect in the industry by turning fragmented data into pipelines.\n\n- Ship internal tools that make our sales team dramatically more effective. This includes outbound automation, lead routing, sequencing, deal-room tooling.\n\n- Apply AI and LLMs to unstructured data and turn it into signals that fill our pipeline.\n\n- Build agents that work in the background to compound our sales advantage.\n\n&nbsp;\n\n## **What We’re Looking For**\n\n- You think in systems, not tickets.\n\n- You get excited by operating in a high-performance startup environment.\n\n- You would love to be customer-facing.\n\n- You play for the front of the jersey, having strong opinions, a willingness to question the status quo, and a drive to become a real expert in whatever space you work in. All while being a great team communicator.\n\n&nbsp;\n\n## **Required**\n\n- Extremely AI-native, living on the cutting edge. AI is how you ship.\n\n- A track record of shipping high-quality products at scale, including with and for agents.\n\n- Experience designing and working with scalable databases and APIs.\n\n&nbsp;\n\n## **Nice to have**\n\n- Startup experience as a technical co-founder or early engineer at a Series A/B/C startup.\n\n- Experience working with messy real-world data from analog sources.\n\n- Familiarity with sales and marketing automation tools (Clay, HubSpot, Salesforce, Apollo).\n\n- 2+ years of experience.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 6.7,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.74,
+            "overlap": 8.94,
+            "combined": 6.7
+          },
+          "backend": {
+            "cosine": 5.41,
+            "overlap": 9.02,
+            "combined": 6.49
+          },
+          "frontend": {
+            "cosine": 4.47,
+            "overlap": 11.17,
+            "combined": 6.48
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 5.74,
+        "keyword_overlap_score": 8.94,
+        "final_score": 6.7,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.1708
+          },
+          {
+            "term": "data",
+            "weight": 0.0942
+          },
+          {
+            "term": "experience",
+            "weight": 0.0942
+          },
+          {
+            "term": "ai",
+            "weight": 0.0922
+          },
+          {
+            "term": "high",
+            "weight": 0.0922
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "d193a0967f1018f63f596f46e995c08f",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Growth Marketer",
+      "url": "https://www.workatastartup.com/jobs/132518",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## About the Role\n\nWe're looking for a Growth Marketer to help expand Garage's organic growth channels and reach new buyers and sellers. Working closely with the Head of Marketing, you'll develop creative, cost-effective ways to acquire customers, grow our audience, and strengthen our presence across organic social, content, partnerships, and search.\n\nThis is a hands-on role for a resourceful marketer who enjoys experimenting with new ideas, moving quickly, and turning successful initiatives into repeatable sources of growth.\n\n## What You'll Do\n\n- Build and grow organic acquisition channels across social media, content, SEO/AEO, and earned media to increase brand awareness and drive customer growth.\n\n- Develop creative marketing initiatives, including creator partnerships, referral programs, and customer advocacy campaigns, to expand our reach and engagement.\n\n- Experiment with new channels and growth opportunities, partnering with Marketing, Sales, and Product to measure results, refine approaches, and scale what works.\n\n## Who You Are\n\n- 2–4 years of experience in growth, organic, or content marketing, ideally at a high-growth startup or technology company.\n\n- Strong creative instincts and analytical skills, with hands-on experience growing audiences, developing content, or executing successful organic acquisition campaigns.\n\n- Resourceful, adaptable, and execution-oriented, with the ability to manage multiple initiatives, test new ideas, and thrive in a fast-paced startup environment.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "cbfd513da55d5bf11177cd1186cabb9d",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Head of Talent",
+      "url": "https://www.workatastartup.com/jobs/132519",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nAs the Head of Talent, you will own and build the recruiting function behind Garage’s next stage of growth. You'll partner closely with the CEO and leadership team to attract exceptional talent across engineering, growth, marketing, operations, and corporate functions, helping us scale rapidly without compromising on our talent bar.\n\nThis is a hands-on leadership role for someone who is equally excited about closing exceptional candidates as they are about building a world-class recruiting organization. You'll set the talent acquisition strategy, own high-priority searches, build scalable recruiting systems, and ultimately grow and lead the team responsible for bringing Garage's next generation of talent on board.\n\n- Own Garage's end-to-end talent acquisition strategy, partnering directly with the Chief of Staff and functional leaders on hiring priorities, headcount planning, and execution.\n\n- Lead full-cycle recruiting for critical and senior-level roles, personally sourcing, assessing, and closing exceptional candidates.\n\n- Build and lead Garage's internal recruiting function, hiring and developing a high-performing team as the company scales.\n\n- Design scalable recruiting processes, systems, and infrastructure that enable rapid hiring while maintaining an exceptionally high talent bar.\n\n- Establish and track recruiting KPIs, leveraging data to improve funnel performance, hiring velocity, candidate quality, and overall recruiting effectiveness.\n\n- Build Garage's employer brand and create a differentiated candidate experience that attracts the best talent in a competitive market.\n\n## **Who You Are**\n\n- **Builder mentality.** Excited to build a recruiting function from the ground up, with the ability to operate strategically while remaining deeply hands-on.\n\n- **Exceptional talent judgment.** Has an instinct for identifying outstanding people and a relentless commitment to raising the talent bar.\n\n- **Strong operator.** Highly analytical, organized, and process-oriented, with the ability to translate ambitious hiring goals into clear plans and measurable results.\n\n- **Compelling recruiter and closer.** Knows how to engage top talent, build meaningful relationships, and get exceptional candidates excited about joining Garage.\n\n- **High ownership and bias toward action.** Thrives in fast-paced, ambiguous environments, moves with urgency, and takes personal accountability for outcomes.\n\n- **Trusted leadership partner.** Able to influence executives, challenge assumptions, and provide thoughtful guidance on hiring decisions and organizational growth.\n\n## **What You'll Need**\n\n- 8+ years of recruiting experience, including experience owning talent acquisition strategy and leading recruiting teams.\n\n- Experience building or scaling recruiting at a high-growth, venture-backed startup, ideally through periods of significant headcount expansion.\n\n- Proven track record of recruiting and closing exceptional talent across multiple functions, including technical and GTM roles.\n\n- Experience partnering directly with founders and senior executives on hiring strategy, workforce planning, and critical searches.\n\n- Strong understanding of the NYC talent market, with an established network and experience recruiting for in-office teams.\n\n- Deep familiarity with modern recruiting tools, sourcing platforms, and applicant tracking systems such as Ashby.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "e390caf4f826e2c1af7b20645e437755",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Founding Product Marketer",
+      "url": "https://www.workatastartup.com/jobs/132520",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nWe're looking for a Founding Product Marketer to own Garage's positioning, messaging, and go-to-market strategy as we grow our existing marketplace and expand into new products and verticals.\n\nYou'll work closely with our founders, engineering, sales, and marketing teams to understand our customers, identify new opportunities for the business, and shape how we bring products to market.\n\nWe're looking for someone who combines strong customer intuition with commercial judgment and enjoys building from scratch. As our first product marketing hire, you'll have meaningful ownership over both the direction of our products and their success in the market.\n\n## **What You’ll Do**\n\n- **Become a customer expert.** Interview buyers and sellers, listen to sales calls, and study the competitive landscape to uncover unmet needs, validate new ideas, and inform what we build.\n\n- **Bring products to market.** Guide go-to-market strategy and execution for emerging products, services, and verticals.\n\n- **Craft positioning and messaging.** Develop product narratives, differentiated positioning, and compelling messaging across products, customer segments, and both sides of the marketplace. Explain our value in relatable, easy-to-understand terms.\n\n- **Help our sales team win.** Develop pitch narratives, customer stories, competitive guidance, and objection-handling resources that improve sales effectiveness.\n\n- **Drive adoption and revenue growth.** Partner crossfunctionally to improve the customer journey, educate customers, increase conversion, expand product adoption, and drive repeat transactions.\n\n## **Who You Are**\n\n- 4+ years of experience in product marketing, product, growth, or an adjacent go-to-market role at a high-growth company, with a track record of successfully bringing products to market.\n\n- Exceptional written and verbal communication skills, with the ability to distill complex ideas into compelling narratives for different audiences.\n\n- Intellectual curiosity, strong customer intuition, analytical rigor, and commercial judgment.\n\n- A hands-on builder who thrives in ambiguity, takes ownership from strategy through execution, and is excited to build a function from scratch.\n\n- Experience with zero-to-one product launches, two-sided marketplaces, sales-assisted and self-serve motions, or complex purchasing cycles is a plus, as is familiarity with government, public safety, or industrial markets.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "637fdc7dbd7e3409de6fea4eeba77b4c",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Performance Creative Strategist",
+      "url": "https://www.workatastartup.com/jobs/132521",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nAs Performance Creative Strategist at Garage, you'll ideate, produce, and iterate on the performance ad creative that drives our growth. Reporting directly to the Head of Marketing, you'll play a key role in building our creative machine, combining data-driven insights and direct-response instincts with creative storytelling to drive efficient customer acquisition and deliver on growth metrics.\n\nWe're looking for a resourceful, results-driven creative thinker with exceptional communication skills. You write hooks and scripts that stop scrolls and drive action, and you're comfortable collaborating with creators, producing and editing short-form video, and constantly iterating based on performance data. You'll work closely with the marketing team to develop the systems that scale our creative output and increase its effectiveness.\n\n## **What You’ll Do**\n\n- Own creative development end-to-end, from concepting and scripting to sourcing, shooting, and editing paid social ads across Meta, TikTok, YouTube, and other channels.\n\n- Apply customer psychology, jobs-to-be-done thinking, and direct-response frameworks to develop compelling hooks, scripts, offers, and creative briefs tailored to each customer segment.\n\n- Analyze performance across personas, hooks, and concepts to inform testing roadmaps, lower acquisition costs, and build a system for scaling winning creative.\n\n- Spend time with customers to uncover insights, source authentic content, and inform creative direction.\n\n- Partner with the broader marketing team to translate business objectives into high-performing campaigns while staying ahead of emerging formats, trends, and platform best practices.\n\n## **Who You Are**\n\n- 3–5 years of experience in creative strategy, performance marketing, or direct response.\n\n- An exceptional storyteller with strong copywriting skills, creative taste, and a deep understanding of direct response and persuasion frameworks like AIDA and PASDA.\n\n- A strategist with hands-on experience in CapCut, Adobe Premiere, or similar tools and a track record of producing high-performing paid social ads (portfolio required).\n\n- Analytical and resourceful, with the ability to translate performance data into testable hypotheses and leverage AI tools to scale creative workflows.\n\n- Experience in a high-growth startup, marketplace, or e-commerce business, or experience building and scaling creator programs, is a plus.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "116cda22ac1d324fe7c6b176dffc2f99",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Sales Development Manager",
+      "url": "https://www.workatastartup.com/jobs/132522",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nYou will serve as a front-line manager for a founding team of Sales Development Representatives, responsible for outbound prospecting and pipeline generation across Garage’s verticals.\n\nYou will lead and evolve the sales development motion by providing 1:1 coaching, onboarding, training, and mentorship; setting team strategy; and partnering closely with Sales, Marketing, Product, and Executive Leadership to drive pipeline and business outcomes.\n\nAs a member of the Sales Leadership team, you will play a critical role in developing SDR talent, scaling effective outbound practices, and building out Garage’s outbound go-to-market motion from 0-1.\n\n&nbsp;\n\n## **What You'll Do**\n\n- Lead, coach, and develop Garage’s SDR team through regular 1:1s, live call coaching, and role-plays, with a clear growth plan for each person.\n\n- Own the team’s meeting and pipeline goals. Track daily activity and conversion, spot problems early, and report results and forecasts to leadership.\n\n- Recruit, onboard, and ramp new SDRs on our marketplace, our customers, and the equipment they buy and sell.\n\n- Build the outbound playbook: who we target, what we say, and how we work accounts across phone, email, and other channels. Lead by example by prospecting alongside the team.\n\n- Partner with Account Executives and marketing on target accounts, fast follow-up with inbound leads, clean handoffs, and campaigns for new verticals.\n\n&nbsp;\n\n## **Who You Are**\n\n- 2+ years of experience in sales development or another quota-carrying sales role, with a track record of consistently beating outbound targets.\n\n- Experience coaching or managing SDRs, including hiring and ramping new reps, with team results to show for it.\n\n- A builder who can create process where little exists, and who is comfortable changing it as the team grows.\n\n- Data-driven, with working knowledge of a CRM, sales engagement and calling tools, and AI tools. You use the numbers to decide what to coach and what to fix.\n\n- An effective communicator who can earn trust with a fire chief, a fleet manager, or a business owner, and teach others to do the same.\n\n- Competitive, resilient, and team-first, with a high bar for talent and a bias toward action.\n\n- Bonus: experience at a high-growth startup or marketplace, or selling to local governments or heavy equipment businesses.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "814b21e3ae5f1e4221c6cfe07aaa35ae",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Software Engineer, Design",
+      "url": "https://www.workatastartup.com/jobs/132510",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nGood design is a core feature of our platform. When people are looking to buy and sell assets that are valued as much as an actual house, it’s important the product experience is clean, smooth, and intuitive. Since the beginning, we’ve been very intentional about maintaining a high bar for product design.\n\nWe love going into the details, talking to our customers, and building the pixels nobody asked for but always wanted. You’ll join a small team working directly with the Co-founder and CTO.\n\n- Build and ship polished, production-quality UI across our core products (including a mobile app).\n\n- Craft UI details including layouts, typography, responsiveness, motion, and micro-interactions using Tailwind CSS.\n\n- Contribute to shared UI foundations including components, patterns, and design tokens.\n\n- Work across the stack using React, Next.js, and TypeScript to deliver fast, reliable interfaces.\n\n- Optimize for performance, accessibility, and maintainability without compromising on design.\n\n- Raise the bar for frontend craft through code reviews, critiques, and shared standards.\n\n&nbsp;\n\n## **What we’re looking for**\n\n- Strong eye for design and interaction with taste you can both defend and implement.\n\n- Comfort working across design, product, and engineering to ship work.\n\n- You think in systems, not tickets.\n\n- You get excited by operating in a high-performance startup environment.\n\n- You would love to be customer-facing.\n\n- You play for the front of the jersey, having strong opinions, a willingness to question the status quo, and a drive to become a real expert in whatever space you work in. All while being a great team communicator.\n\n&nbsp;\n\n## **Required**\n\n- Strong experience with React, Next.js, Tailwind, and TypeScript in production environments.\n\n- Exceptional CSS skills with a proven ability to build pixel-perfect, resilient user interfaces.\n\n- Portfolio that demonstrates high-craft frontend or design engineering work.\n\n&nbsp;\n\n## **Nice to have**\n\n- Startup experience as a technical co-founder or early engineer at a Series A/B/C startup.\n\n- 4+ years of experience.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 7.57,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 4.78,
+            "overlap": 10.93,
+            "combined": 6.63
+          },
+          "backend": {
+            "cosine": 3.84,
+            "overlap": 9.77,
+            "combined": 5.62
+          },
+          "frontend": {
+            "cosine": 5.82,
+            "overlap": 11.65,
+            "combined": 7.57
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 5.82,
+        "keyword_overlap_score": 11.65,
+        "final_score": 7.57,
+        "top_keywords": [
+          {
+            "term": "experience",
+            "weight": 0.0884
+          },
+          {
+            "term": "ui",
+            "weight": 0.0802
+          },
+          {
+            "term": "directly",
+            "weight": 0.0649
+          },
+          {
+            "term": "platform",
+            "weight": 0.0531
+          },
+          {
+            "term": "frontend",
+            "weight": 0.0433
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "97cb6885dd4b5003b5b6d5d0aec351d4",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Performance Marketer",
+      "url": "https://www.workatastartup.com/jobs/132511",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## About the Role\n\nWe're looking for a Performance Marketer to own paid acquisition and drive customer growth at Garage. Working closely with the Head of Marketing, you'll manage campaigns across paid social, search, and emerging channels, with a focus on scaling acquisition efficiently and expanding our reach.\n\nThis is a hands-on role for someone who combines deep performance marketing expertise with the creativity and commercial judgment to identify growth opportunities beyond paid channels.\n\n## What You'll Do\n\n- Own paid acquisition across social, search, and emerging channels, managing budgets, optimizing campaign performance, and scaling customer acquisition efficiently.\n\n- Drive experimentation across creative, landing pages, and conversion funnels, using attribution, incrementality, and performance data to guide investment decisions.\n\n- Partner with Sales, Product, and Operations to identify growth opportunities, improve conversion, and drive measurable business results.\n\n## Who You Are\n\n- 4+ years of hands-on performance marketing experience at a high-growth startup or technology company, with a proven track record of scaling paid acquisition efficiently.\n\n- Strong analytical and creative instincts, with experience in performance measurement, attribution, and high-velocity experimentation.\n\n- A versatile, hands-on marketer who thrives in a fast-paced environment and can contribute beyond paid acquisition to broader growth initiatives.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "f97f1d333d8717bd039cf97d2c5854bf",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Growth Marketer",
+      "url": "https://www.workatastartup.com/jobs/132512",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## About the Role\n\nWe're looking for a Growth Marketer to help expand Garage's organic growth channels and reach new buyers and sellers. Working closely with the Head of Marketing, you'll develop creative, cost-effective ways to acquire customers, grow our audience, and strengthen our presence across organic social, content, partnerships, and search.\n\nThis is a hands-on role for a resourceful marketer who enjoys experimenting with new ideas, moving quickly, and turning successful initiatives into repeatable sources of growth.\n\n## What You'll Do\n\n- Build and grow organic acquisition channels across social media, content, SEO/AEO, and earned media to increase brand awareness and drive customer growth.\n\n- Develop creative marketing initiatives, including creator partnerships, referral programs, and customer advocacy campaigns, to expand our reach and engagement.\n\n- Experiment with new channels and growth opportunities, partnering with Marketing, Sales, and Product to measure results, refine approaches, and scale what works.\n\n## Who You Are\n\n- 2–4 years of experience in growth, organic, or content marketing, ideally at a high-growth startup or technology company.\n\n- Strong creative instincts and analytical skills, with hands-on experience growing audiences, developing content, or executing successful organic acquisition campaigns.\n\n- Resourceful, adaptable, and execution-oriented, with the ability to manage multiple initiatives, test new ideas, and thrive in a fast-paced startup environment.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3cc095edcb84ec17a912825964b7c924",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Head of Talent",
+      "url": "https://www.workatastartup.com/jobs/132513",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nAs the Head of Talent, you will own and build the recruiting function behind Garage’s next stage of growth. You'll partner closely with the CEO and leadership team to attract exceptional talent across engineering, growth, marketing, operations, and corporate functions, helping us scale rapidly without compromising on our talent bar.\n\nThis is a hands-on leadership role for someone who is equally excited about closing exceptional candidates as they are about building a world-class recruiting organization. You'll set the talent acquisition strategy, own high-priority searches, build scalable recruiting systems, and ultimately grow and lead the team responsible for bringing Garage's next generation of talent on board.\n\n- Own Garage's end-to-end talent acquisition strategy, partnering directly with the Chief of Staff and functional leaders on hiring priorities, headcount planning, and execution.\n\n- Lead full-cycle recruiting for critical and senior-level roles, personally sourcing, assessing, and closing exceptional candidates.\n\n- Build and lead Garage's internal recruiting function, hiring and developing a high-performing team as the company scales.\n\n- Design scalable recruiting processes, systems, and infrastructure that enable rapid hiring while maintaining an exceptionally high talent bar.\n\n- Establish and track recruiting KPIs, leveraging data to improve funnel performance, hiring velocity, candidate quality, and overall recruiting effectiveness.\n\n- Build Garage's employer brand and create a differentiated candidate experience that attracts the best talent in a competitive market.\n\n## **Who You Are**\n\n- **Builder mentality.** Excited to build a recruiting function from the ground up, with the ability to operate strategically while remaining deeply hands-on.\n\n- **Exceptional talent judgment.** Has an instinct for identifying outstanding people and a relentless commitment to raising the talent bar.\n\n- **Strong operator.** Highly analytical, organized, and process-oriented, with the ability to translate ambitious hiring goals into clear plans and measurable results.\n\n- **Compelling recruiter and closer.** Knows how to engage top talent, build meaningful relationships, and get exceptional candidates excited about joining Garage.\n\n- **High ownership and bias toward action.** Thrives in fast-paced, ambiguous environments, moves with urgency, and takes personal accountability for outcomes.\n\n- **Trusted leadership partner.** Able to influence executives, challenge assumptions, and provide thoughtful guidance on hiring decisions and organizational growth.\n\n## **What You'll Need**\n\n- 8+ years of recruiting experience, including experience owning talent acquisition strategy and leading recruiting teams.\n\n- Experience building or scaling recruiting at a high-growth, venture-backed startup, ideally through periods of significant headcount expansion.\n\n- Proven track record of recruiting and closing exceptional talent across multiple functions, including technical and GTM roles.\n\n- Experience partnering directly with founders and senior executives on hiring strategy, workforce planning, and critical searches.\n\n- Strong understanding of the NYC talent market, with an established network and experience recruiting for in-office teams.\n\n- Deep familiarity with modern recruiting tools, sourcing platforms, and applicant tracking systems such as Ashby.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fbbfdbccddcb3c6adf796164fc66e7e9",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Founding Product Marketer",
+      "url": "https://www.workatastartup.com/jobs/132514",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nWe're looking for a Founding Product Marketer to own Garage's positioning, messaging, and go-to-market strategy as we grow our existing marketplace and expand into new products and verticals.\n\nYou'll work closely with our founders, engineering, sales, and marketing teams to understand our customers, identify new opportunities for the business, and shape how we bring products to market.\n\nWe're looking for someone who combines strong customer intuition with commercial judgment and enjoys building from scratch. As our first product marketing hire, you'll have meaningful ownership over both the direction of our products and their success in the market.\n\n## **What You’ll Do**\n\n- **Become a customer expert.** Interview buyers and sellers, listen to sales calls, and study the competitive landscape to uncover unmet needs, validate new ideas, and inform what we build.\n\n- **Bring products to market.** Guide go-to-market strategy and execution for emerging products, services, and verticals.\n\n- **Craft positioning and messaging.** Develop product narratives, differentiated positioning, and compelling messaging across products, customer segments, and both sides of the marketplace. Explain our value in relatable, easy-to-understand terms.\n\n- **Help our sales team win.** Develop pitch narratives, customer stories, competitive guidance, and objection-handling resources that improve sales effectiveness.\n\n- **Drive adoption and revenue growth.** Partner crossfunctionally to improve the customer journey, educate customers, increase conversion, expand product adoption, and drive repeat transactions.\n\n## **Who You Are**\n\n- 4+ years of experience in product marketing, product, growth, or an adjacent go-to-market role at a high-growth company, with a track record of successfully bringing products to market.\n\n- Exceptional written and verbal communication skills, with the ability to distill complex ideas into compelling narratives for different audiences.\n\n- Intellectual curiosity, strong customer intuition, analytical rigor, and commercial judgment.\n\n- A hands-on builder who thrives in ambiguity, takes ownership from strategy through execution, and is excited to build a function from scratch.\n\n- Experience with zero-to-one product launches, two-sided marketplaces, sales-assisted and self-serve motions, or complex purchasing cycles is a plus, as is familiarity with government, public safety, or industrial markets.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "56887e0fc3f5f1b9258a718382b43e55",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Performance Creative Strategist",
+      "url": "https://www.workatastartup.com/jobs/132515",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nAs Performance Creative Strategist at Garage, you'll ideate, produce, and iterate on the performance ad creative that drives our growth. Reporting directly to the Head of Marketing, you'll play a key role in building our creative machine, combining data-driven insights and direct-response instincts with creative storytelling to drive efficient customer acquisition and deliver on growth metrics.\n\nWe're looking for a resourceful, results-driven creative thinker with exceptional communication skills. You write hooks and scripts that stop scrolls and drive action, and you're comfortable collaborating with creators, producing and editing short-form video, and constantly iterating based on performance data. You'll work closely with the marketing team to develop the systems that scale our creative output and increase its effectiveness.\n\n## **What You’ll Do**\n\n- Own creative development end-to-end, from concepting and scripting to sourcing, shooting, and editing paid social ads across Meta, TikTok, YouTube, and other channels.\n\n- Apply customer psychology, jobs-to-be-done thinking, and direct-response frameworks to develop compelling hooks, scripts, offers, and creative briefs tailored to each customer segment.\n\n- Analyze performance across personas, hooks, and concepts to inform testing roadmaps, lower acquisition costs, and build a system for scaling winning creative.\n\n- Spend time with customers to uncover insights, source authentic content, and inform creative direction.\n\n- Partner with the broader marketing team to translate business objectives into high-performing campaigns while staying ahead of emerging formats, trends, and platform best practices.\n\n## **Who You Are**\n\n- 3–5 years of experience in creative strategy, performance marketing, or direct response.\n\n- An exceptional storyteller with strong copywriting skills, creative taste, and a deep understanding of direct response and persuasion frameworks like AIDA and PASDA.\n\n- A strategist with hands-on experience in CapCut, Adobe Premiere, or similar tools and a track record of producing high-performing paid social ads (portfolio required).\n\n- Analytical and resourceful, with the ability to translate performance data into testable hypotheses and leverage AI tools to scale creative workflows.\n\n- Experience in a high-growth startup, marketplace, or e-commerce business, or experience building and scaling creator programs, is a plus.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5476b4fb2693adb78c3ff8d3f50e72f6",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Sales Development Manager",
+      "url": "https://www.workatastartup.com/jobs/132516",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## **About the Role**\n\nYou will serve as a front-line manager for a founding team of Sales Development Representatives, responsible for outbound prospecting and pipeline generation across Garage’s verticals.\n\nYou will lead and evolve the sales development motion by providing 1:1 coaching, onboarding, training, and mentorship; setting team strategy; and partnering closely with Sales, Marketing, Product, and Executive Leadership to drive pipeline and business outcomes.\n\nAs a member of the Sales Leadership team, you will play a critical role in developing SDR talent, scaling effective outbound practices, and building out Garage’s outbound go-to-market motion from 0-1.\n\n&nbsp;\n\n## **What You'll Do**\n\n- Lead, coach, and develop Garage’s SDR team through regular 1:1s, live call coaching, and role-plays, with a clear growth plan for each person.\n\n- Own the team’s meeting and pipeline goals. Track daily activity and conversion, spot problems early, and report results and forecasts to leadership.\n\n- Recruit, onboard, and ramp new SDRs on our marketplace, our customers, and the equipment they buy and sell.\n\n- Build the outbound playbook: who we target, what we say, and how we work accounts across phone, email, and other channels. Lead by example by prospecting alongside the team.\n\n- Partner with Account Executives and marketing on target accounts, fast follow-up with inbound leads, clean handoffs, and campaigns for new verticals.\n\n&nbsp;\n\n## **Who You Are**\n\n- 2+ years of experience in sales development or another quota-carrying sales role, with a track record of consistently beating outbound targets.\n\n- Experience coaching or managing SDRs, including hiring and ramping new reps, with team results to show for it.\n\n- A builder who can create process where little exists, and who is comfortable changing it as the team grows.\n\n- Data-driven, with working knowledge of a CRM, sales engagement and calling tools, and AI tools. You use the numbers to decide what to coach and what to fix.\n\n- An effective communicator who can earn trust with a fire chief, a fleet manager, or a business owner, and teach others to do the same.\n\n- Competitive, resilient, and team-first, with a high bar for talent and a bias toward action.\n\n- Bonus: experience at a high-growth startup or marketplace, or selling to local governments or heavy equipment businesses.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no\nmin_experience: 5",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "4074f05324dd8a90cd9a049d5635712b",
+      "source": "yc",
+      "company": "Garage",
+      "role": "Performance Marketer",
+      "url": "https://www.workatastartup.com/jobs/132517",
+      "jd_text": "# **About Us**\n\nOur vision is to become the marketplace for everything expensive, specialized, and difficult to move. We’re building the infrastructure that powers the procurement and disposition of assets across America’s essential industries, automating everything from discovery and payments to freight, warranty, and financing. Today, Garage operates in cities and towns across all 50 states and has surpassed $100M+ in annualized transaction volume on the platform.\n\nOur mission is to save local governments and essential services businesses time and money. We started with fire departments two years ago and have since expanded into EMS and heavy-duty, launching new verticals while growing revenue \\>10x last year.\n\nIf you move fast, hold a high bar, and want meaningful ownership in building a category-defining company, Garage is the place to do it.\n\n## About the Role\n\nWe're looking for a Performance Marketer to own paid acquisition and drive customer growth at Garage. Working closely with the Head of Marketing, you'll manage campaigns across paid social, search, and emerging channels, with a focus on scaling acquisition efficiently and expanding our reach.\n\nThis is a hands-on role for someone who combines deep performance marketing expertise with the creativity and commercial judgment to identify growth opportunities beyond paid channels.\n\n## What You'll Do\n\n- Own paid acquisition across social, search, and emerging channels, managing budgets, optimizing campaign performance, and scaling customer acquisition efficiently.\n\n- Drive experimentation across creative, landing pages, and conversion funnels, using attribution, incrementality, and performance data to guide investment decisions.\n\n- Partner with Sales, Product, and Operations to identify growth opportunities, improve conversion, and drive measurable business results.\n\n## Who You Are\n\n- 4+ years of hands-on performance marketing experience at a high-growth startup or technology company, with a proven track record of scaling paid acquisition efficiently.\n\n- Strong analytical and creative instincts, with experience in performance measurement, attribution, and high-velocity experimentation.\n\n- A versatile, hands-on marketer who thrives in a fast-paced environment and can contribute beyond paid acquisition to broader growth initiatives.\n\n## **Our Values**\n\n- **Take Big Swings.** We are here to transform an overlooked industry—not make small improvements around the edges. We set ambitious goals, take calculated risks, and push through setbacks. We never trade lasting impact for short-term comfort.\n\n- **Customers Come First.** Our customers operate in an industry burdened by slow, expensive, and outdated processes. We attack the problems that cost them the most and measure our success by the time and money we give back to them.\n\n- **Play For the Front of the Jersey.** We put the mission ahead of ourselves. We challenge each other directly, support each other relentlessly, and step up whenever the team needs us. We win together, and we have fun doing it.\n\n- **Low Ego.** Building something that matters takes relentless effort. We move fast, take ownership, and see hard problems through. When we fall short, we own it, learn quickly, and come back stronger.\n\n&nbsp;\n\n## **Why Join Garage?**\n\n- **Do work that matters.** Our platform helps people buy the assets that local communities rely on to keep their communities safe, clean, and operating every day.\n\n- **Help shape the company.** Join as one of our first 60 employees and work directly alongside the founders.\n\n- **Make an outsized impact.** You’ll join a talent-dense, high-performance team where every person moves the company forward.\n\n- **Build from a strong foundation.** We’ve raised $60M to date, including a $41M Series B, from Y Combinator, Initialized Capital, Infinity Ventures, FJ Labs, and other leading investors.\n\n&nbsp;\n\n## **What we offer**\n\n- Competitive salary and stock options\n\n- 100% medical, dental and vision insurance coverage\n\n- Unlimited PTO (in addition to company observed holidays)\n\n- Daily lunch & dinner (for employees based in NYC)\n\n- $100/month wellness stipend\n\n- 401(k) w/ employer match\n\n- Pre-tax commuter benefits\n\n- Annual team offsite\n\n- Relocation assistance\n\n&nbsp;\n\n_We realize applying for jobs can feel daunting at times. We don’t expect you to check all the qualification boxes and encourage you to apply if you have experience in some of the areas._\n\n&nbsp;\n\n**Equal Opportunity**\n\nAs an equal-opportunity employer, we are committed to building an inclusive environment where you can be you. We work hard to evaluate all employees and job applicants consistently, without regard to race, color, religion, gender, natural origin, age, disability, pregnancy, gender expression or identity, sexual orientation, or any other legally protected class.\n\n New York City fulltime yes\nlocations: New York City\nremote: no",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-23T00:14:24+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "bbfc4fd0ab8565008da1a480e477589a",
       "source": "yc",
