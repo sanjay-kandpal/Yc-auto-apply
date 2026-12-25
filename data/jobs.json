@@ -1,15 +1,338 @@
 {
-  "exported_at": "2026-12-25T15:32:58+00:00",
+  "exported_at": "2026-12-25T17:09:43+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1693,
+    "discovered": 1700,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "4b198b75164949f146121a0c7c135868",
+      "source": "wellfound",
+      "company": "Finzo AI",
+      "role": "Full Stack Developer (Frappe/ERPNext & React)",
+      "url": "https://wellfound.com/jobs/5389647-full-stack-developer-frappe-erpnext-react",
+      "jd_text": "Raipur\nlocationNames: Raipur",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:41+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "59907aaa7d89addbb76f6fb4e60d5641",
+      "source": "wellfound",
+      "company": "MD Software Solutions",
+      "role": "Software Developer, Backend / Full Stack (1-2 years of experience)",
+      "url": "https://wellfound.com/jobs/5389615-software-developer-backend-full-stack-1-2-years-of-experience",
+      "jd_text": "Navi Mumbai\nlocationNames: Navi Mumbai",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:39+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "0d23950e1126560993a253c2ef760445",
+      "source": "wellfound",
+      "company": "ShopNavi",
+      "role": "Machine Learning Engineer",
+      "url": "https://wellfound.com/jobs/5412418-machine-learning-engineer",
+      "jd_text": "Bangalore Urban\nlocationNames: Bangalore Urban\nremote: true",
+      "match_score": 1.75,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:37+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.68,
+            "overlap": 0.66,
+            "combined": 1.38
+          },
+          "backend": {
+            "cosine": 1.8,
+            "overlap": 0.75,
+            "combined": 1.48
+          },
+          "frontend": {
+            "cosine": 2.09,
+            "overlap": 0.97,
+            "combined": 1.75
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 2.09,
+        "keyword_overlap_score": 0.97,
+        "final_score": 1.75,
+        "top_keywords": [
+          {
+            "term": "bangalore",
+            "weight": 0.3242
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1621
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "511fa9e8ce3512212b28a6a499b80159",
+      "source": "wellfound",
+      "company": "Rezifi",
+      "role": "Fresher React JS Developer",
+      "url": "https://wellfound.com/jobs/5269012-fresher-react-js-developer",
+      "jd_text": "Haryana\nlocationNames: Haryana\nremote: true",
+      "match_score": 5.62,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:35+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 5.33,
+            "overlap": 0.33,
+            "combined": 3.83
+          },
+          "backend": {
+            "cosine": 4.25,
+            "overlap": 0.38,
+            "combined": 3.09
+          },
+          "frontend": {
+            "cosine": 7.82,
+            "overlap": 0.49,
+            "combined": 5.62
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 7.82,
+        "keyword_overlap_score": 0.49,
+        "final_score": 5.62,
+        "top_keywords": [
+          {
+            "term": "js",
+            "weight": 0.1689
+          },
+          {
+            "term": "react",
+            "weight": 0.1689
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5e1701e3ab537932f29b95ebae8d6874",
+      "source": "wellfound",
+      "company": "Rezifi",
+      "role": "Fresher AI Developer",
+      "url": "https://wellfound.com/jobs/5269013-fresher-ai-developer",
+      "jd_text": "Haryana\nlocationNames: Haryana\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ecd142d373c154f4be6cd8fea4fecbaa",
+      "source": "wellfound",
+      "company": "Rezifi",
+      "role": "Fresher Back End Developer",
+      "url": "https://wellfound.com/jobs/5269014-fresher-back-end-developer",
+      "jd_text": "Haryana\nlocationNames: Haryana\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:30+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "1c43bf05788f2ed6dc0d26641bf73497",
+      "source": "wellfound",
+      "company": "Cypherock Wallet",
+      "role": "Software Engineer (Functional Programming)",
+      "url": "https://wellfound.com/jobs/3484692-software-engineer-functional-programming",
+      "jd_text": "Gurgaon New Delhi Gurugram\nlocationNames: Gurgaon New Delhi Gurugram",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-25T17:09:27+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "63bf8a4979ec0ac4f6a19a7107d15f92",
       "source": "wellfound",
