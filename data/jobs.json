@@ -1,15 +1,350 @@
 {
-  "exported_at": "2026-12-26T04:44:23+00:00",
+  "exported_at": "2026-12-26T08:26:14+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1700,
+    "discovered": 1707,
     "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "26915afe40068d091357afa0ad9083d1",
+      "source": "wellfound",
+      "company": "CloudEngine Digital",
+      "role": "IDC Project Engineer/Server Breakfix Engineer",
+      "url": "https://wellfound.com/jobs/5388846-idc-project-engineer-server-breakfix-engineer",
+      "jd_text": "Subang Jaya\nlocationNames: Subang Jaya",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:26:11+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": false,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "not_remote_or_india",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "e020ec8bb5682ca01d747a2fd5b45a02",
+      "source": "wellfound",
+      "company": "IncSkill",
+      "role": "Python Backend Heavy + DevOps Engineer",
+      "url": "https://wellfound.com/jobs/5383754-python-backend-heavy-devops-engineer",
+      "jd_text": "Bengaluru Lucknow Pune\nlocationNames: Bengaluru Lucknow Pune\nremote: true",
+      "match_score": 6.76,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:26:09+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.88,
+            "overlap": 1.99,
+            "combined": 5.41
+          },
+          "backend": {
+            "cosine": 8.69,
+            "overlap": 2.26,
+            "combined": 6.76
+          },
+          "frontend": {
+            "cosine": 7.03,
+            "overlap": 2.91,
+            "combined": 5.8
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 8.69,
+        "keyword_overlap_score": 2.26,
+        "final_score": 6.76,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.3109
+          },
+          {
+            "term": "lucknow",
+            "weight": 0.3109
+          },
+          {
+            "term": "backend",
+            "weight": 0.1555
+          },
+          {
+            "term": "devops",
+            "weight": 0.1555
+          },
+          {
+            "term": "engineer",
+            "weight": 0.1555
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ec442f2f761076c9edd09db341ffc77c",
+      "source": "wellfound",
+      "company": "Creatium",
+      "role": "GenAI Engineer",
+      "url": "https://wellfound.com/jobs/5389052-genai-engineer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:26:06+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "623d33c19c2aeb52351e175db33dd6b6",
+      "source": "wellfound",
+      "company": "SKT AI LABS",
+      "role": "Software Developer",
+      "url": "https://wellfound.com/jobs/5377146-software-developer",
+      "jd_text": "Sidhi\nlocationNames: Sidhi\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:26:04+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "6f436de1fcfa08a31164ff05fa4313a2",
+      "source": "wellfound",
+      "company": "ShopNavi",
+      "role": "Node.js Developer",
+      "url": "https://wellfound.com/jobs/5431642-node-js-developer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:26:00+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c835db58d4f42db7f311d46c1bc4c817",
+      "source": "wellfound",
+      "company": "ShopNavi",
+      "role": "AI Engineer",
+      "url": "https://wellfound.com/jobs/5431644-ai-engineer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru\nremote: true",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:25:58+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "6ae8a5300204cf6b9819b1d8c920d89d",
+      "source": "wellfound",
+      "company": "ShopNavi",
+      "role": "React Developer",
+      "url": "https://wellfound.com/jobs/5431645-react-developer",
+      "jd_text": "Bengaluru\nlocationNames: Bengaluru\nremote: true",
+      "match_score": 4.89,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-26T08:25:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 4.69,
+            "overlap": 0.66,
+            "combined": 3.48
+          },
+          "backend": {
+            "cosine": 3.75,
+            "overlap": 0.75,
+            "combined": 2.85
+          },
+          "frontend": {
+            "cosine": 6.57,
+            "overlap": 0.97,
+            "combined": 4.89
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 6.57,
+        "keyword_overlap_score": 0.97,
+        "final_score": 4.89,
+        "top_keywords": [
+          {
+            "term": "bengaluru",
+            "weight": 0.4507
+          },
+          {
+            "term": "react",
+            "weight": 0.2254
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "4b198b75164949f146121a0c7c135868",
       "source": "wellfound",
