@@ -1,15 +1,91 @@
 {
-  "exported_at": "2026-12-27T16:52:21+00:00",
+  "exported_at": "2026-12-27T20:26:01+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
+    "pending_approval": 304,
     "discovered": 1714,
-    "pending_approval": 303,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "63db05f646730d95f938d9006fea9e32",
+      "source": "yc",
+      "company": "Zorba",
+      "role": "Lead Software Engineer, AI-Native Development",
+      "url": "https://www.workatastartup.com/jobs/133171",
+      "jd_text": "Full-time, remote, US Eastern Time hours.\n\n## About Zorba\n\nHey, we're Zorba, and we're building the AI-native marketplace for investment properties.\n\nWe work both sides of off-market real estate. We source deals from wholesalers and build them the operating system to run their business: list once, get matched with the right buyers, and close faster. For investors, our AI does the full job of a real estate agent: matching them to the right deals, negotiating offers, providing the capital to buy, and getting deals closed.\n\nWe're a Y Combinator-backed startup, and our marketplace engine already processes about 4,000 off-market deals a month. We're now launching inside the portals of one of the largest private lenders in the US, so every buyer sees the financing they'd get on each deal, right next to the price.\n\nWe're at an exciting stage: real dealflow, a major lending partner, and a huge market in front of us. Zorba is part of a larger family of companies backed by one of the largest private lenders in the US. You'll get the speed and ownership of a YC startup, plus the data, capital and distribution of an established company. Joining now means becoming one of the first engineers on the Zorba team and helping shape the product, culture and technical foundation of the company.\n\n## About the role\n\nWe're looking for a Lead Software Engineer, AI-Native Development, to build the foundation of our new marketplace and keep our existing product running and improving.\n\nYour first and most important project is building the custom marketplaces inside our lending partner's portals, integrated with Zorba's existing marketplace engine. You'll work closely with product, data science and sales, at Zorba and at our lending partner, to turn business needs into a product people love to use. You'll also work with our parent company's engineering teams and build within its platform and security standards.\n\n## What you'll do\n\n- Build and ship web platforms end to end using AI coding tools (Claude Code, Cursor), and build the agents that power them.\n- Build and ship the buy and sell marketplaces inside our lending partner's portals: buy box matching, deal analysis, offer flows, and the financing offer on every deal.\n- Maintain and improve our existing product and marketplace engine.\n- Own the user experience: make sure what we ship is clear, fast and easy to use for investors and wholesalers.\n- Build the agent harness behind our product: orchestrators, agent loops, tool calling and memory, with evals, guardrails and observability so agents do real work in production.\n- Turn business needs into clear specs and priorities, together with product and the engineering lead.\n- Review code, help make technical calls, and mentor the Full-Stack Engineer on the team.\n\n## About you\n\n- You love building products that do real work, not demos.\n- You care about the user's experience, not just the code.\n- You're comfortable moving fast inside a larger company: startup speed, with established platform and compliance standards.\n- You're curious, always testing new models and tools, and you know when not to use an LLM.\n- You lead by example: you ship, review code, and raise the bar for the people around you.\n\n## What we're looking for\n\n- 4+ years of software engineering, including 1+ year shipping LLM features to production.\n- Clear communication in English.\n- You've shipped products that real users use, and you have a good sense of basic UX.\n- You can turn designs (Figma or a rough sketch) into polished, responsive UI that works well on desktop and mobile.\n- Strong engineering fundamentals: you read, write and debug code yourself.\n- Full-stack web: experience with our stack, React, Node.js, AWS, MongoDB and Postgres.\n- You own what you ship in production: you can debug a failed deploy, a broken CI/CD pipeline or an AWS issue without waiting for someone else.\n- AI coding tools: you build daily with Claude Code, Cursor, Codex, Grok or similar, including running agents in the cloud, and you review their output critically.\n- Agent development: hands-on experience building AI agents, with tool use, RAG and evals.\n\n## Bonus points\n\n- Scraping and data pipelines at scale: crawlers, proxies and parsing.\n- Experience with real estate, lending, fintech or marketplace platforms.\n- Experience working with real estate data APIs.\n- Experience building MCP servers or ChatGPT/Claude apps.\n- You've been an early engineer at a fast-moving startup.\n- Voice AI in production (Twilio, Vapi, Retell, LiveKit or similar).\n\n## Why join Zorba\n\n- You'll join a Y Combinator-backed startup with real dealflow and a major lending partner.\n- Your day-to-day work will reach massive distribution from day one.\n- You'll build AI that moves real deals, with about 4,000 off-market deals a month flowing through our engine.\n- You'll have real ownership and a direct line to the engineering lead.\n- You'll ship fast and see your work in production quickly.\n- You'll help define the engineering culture, product direction and technical foundation of Zorba's product.\n- You'll get meaningful equity in a company that's already moving fast. jobs_skill 5 Amazon Web Services (AWS) 125 jobs_skill 84 MongoDB 69 jobs_skill 90 Node.js 144 jobs_skill 99 PostgreSQL 79 jobs_skill 111 React 174 fulltime none\nlocations: \nremote: only\nmin_experience: 3",
+      "match_score": 11.01,
+      "resume_variant": "fullstack",
+      "draft_answer": "I have spent my recent engineering career building and shipping end-to-end full-stack web platforms using React, Node.js, and FastAPI, alongside containerized microservices and cloud deployments on Azure and AWS. To support AI workflows like the ones powering Zorba's marketplace engine, I have hands-on experience running open-weight LLMs locally with Docker, validating tool-calling reliability against model APIs, and implementing RAG.\nGitHub: https://github.com/sanjay-kandpal",
+      "status": "pending_approval",
+      "discovered_at": "2026-12-27T20:25:54+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 9.34,
+            "overlap": 14.9,
+            "combined": 11.01
+          },
+          "backend": {
+            "cosine": 8.71,
+            "overlap": 14.66,
+            "combined": 10.5
+          },
+          "frontend": {
+            "cosine": 8.49,
+            "overlap": 16.02,
+            "combined": 10.75
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 9.34,
+        "keyword_overlap_score": 14.9,
+        "final_score": 11.01,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.1521
+          },
+          {
+            "term": "real",
+            "weight": 0.152
+          },
+          {
+            "term": "experience",
+            "weight": 0.0967
+          },
+          {
+            "term": "code",
+            "weight": 0.0829
+          },
+          {
+            "term": "production",
+            "weight": 0.0691
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": "2026-12-27T20:26:00+00:00",
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "b73ce4faed5565ffba5636640381d05a",
       "source": "wellfound",
