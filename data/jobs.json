@@ -1,15 +1,746 @@
 {
-  "exported_at": "2026-12-29T12:04:27+00:00",
+  "exported_at": "2026-12-29T19:55:59+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1717,
+    "discovered": 1731,
     "pending_approval": 306,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "9fbdef7870baf4911a72cbdb06c2c875",
+      "source": "yc",
+      "company": "Praxis Robotics",
+      "role": "Founding Member of Technical Staff, Forward Deployed Engineer",
+      "url": "https://www.workatastartup.com/jobs/128255",
+      "jd_text": "## About Praxis\n\nPraxis is building the real-world data layer for robotics and physical AI. Egocentric and manipulation data is our first product, and the network and platform behind it are built to extend to other real-world data.\n\nOur network spans 60,000+ workers across five continents and 150+ environment types, giving frontier teams access to the real-world diversity needed to build more capable robotics systems.\n\nWe recently raised an $8M seed round backed by Y Combinator, Robinhood Ventures, Relational Capital, and top angels including Mati Staniszewski, CEO of ElevenLabs. We are now entering a phase of rapid growth, scaling delivery across active contracts with leading frontier AI labs and Fortune 500 companies.\n\nWe are looking for a founding forward deployed engineer to build the field system of record and the products our partners see, use, and pay for.\n\n## The Role\n\nYou own two outcomes end to end. The first is the path from a worker picking up a recording device to a recording that is verified and attributed, with every screen our partners, annotators and customers touch. The second is what we build inside our enterprise partners' operations, where you are the single owner of what the partner sees, uses and pays for.\n\nYou work directly with the people who use what you build, often on site, decide what to build, and get it into their hands quickly. The video understanding and perception engineers supply the data behind your products. What reaches the user is yours. The field system of record comes first, and partner products follow as each partner comes on.\n\n## What You Own\n\n* Recordings that arrive verified and attributed, measured by the share of recorded hours attributed and verified within a day and the time a supervisor needs to resolve an exception.\n* Tools partners and annotators can run without us.\n* Partner products in use, each one live in a partner's operation against a measure agreed with that partner.\n\n## What You Will Do\n\n### First, the field system of record:\n\n* Own the data model that says what was recorded, by whom, where, on which device and for which program, and keep it correct when devices change hands, shifts overlap and uploads arrive late.\n* Reconcile recorded, uploaded and attributed hours, so every total drills down to recordings and one correction fixes every number downstream.\n* Build uploads for collection sites with uneven connectivity on proven transfer tools: resumable, verified, and clear about what is missing.\n* Build the tools partners and collection staff use to see activity, hours, upload status and rejections, so problems are fixed at the site instead of weeks later. They have to work on phones and poor connections.\n* Own the review and annotation application, building where it pays and buying where it does not.\n\n### Next, inside partner operations:\n\n* Turn our video and spatial data into views of what is happening in a partner's operation, with the reports and alerts they will pay for.\n* Build and deploy AI agents in partner workflows, integrate with their systems, and measure whether the work is done correctly.\n* Turn real partner workflows into well-specified tasks with automatic checks, so AI systems can be evaluated and improved on them.\n* Get cameras and data flowing at a new site with field operations, using what the partner already has where possible.\n\n## You Will Be a Good Fit If\n\n* You have shipped full-stack products across frontend and backend that real users depended on, and supported them after launch.\n* You care about correctness: permissions, history, and numbers that reconcile.\n* You have worked directly with operations teams, field staff or customers until the thing worked, ideally inside their own environment.\n* You have built with language models in a real product, and you can say how you checked the output was right.\n* You bring clarity to messy situations, turn loose requirements into concrete workflows, and ship without unnecessary process.\n\n## A Plus\n\n* AI agents deployed into another company's systems.\n* Dense data made legible: maps, timelines and dashboards a site manager reads at a glance.\n* Field operations, logistics, workforce tools or video review products.\n\n## Details\n\nLocation: San Francisco, in person, full time\n\nVisa sponsorship: Considered case by case\n\nBenefits: Health, dental, and vision insurance; unlimited PTO; meal stipends; company laptop and equipment San Francisco fulltime possible\nlocations: San Francisco\nremote: no\nmin_experience: 1",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "4e4a71795b1b73f228c1b69d58e9c732",
+      "source": "yc",
+      "company": "Praxis Robotics",
+      "role": "Founding Member of Technical Staff, Perception and Spatial AI",
+      "url": "https://www.workatastartup.com/jobs/128252",
+      "jd_text": "## About Praxis\n\nPraxis is building the real-world data layer for robotics and physical AI. Egocentric and manipulation data is our first product, and the network and platform behind it are built to extend to other real-world data.\n\nOur network spans 60,000+ workers across five continents and 150+ environment types, giving frontier teams access to the real-world diversity needed to build more capable robotics systems.\n\nWe recently raised an $8M seed round backed by Y Combinator, Robinhood Ventures, Relational Capital, and top angels including Mati Staniszewski, CEO of ElevenLabs. We are now entering a phase of rapid growth, scaling delivery across active contracts with leading frontier AI labs and Fortune 500 companies.\n\nWe are looking for a founding perception and spatial AI engineer to verify our capture devices and recover accurate camera, hand, tool, and scene geometry from real-world recordings.\n\n## The Role\n\nYou own the spatial side of everything we build: whether what we measured is true, and where things are in a real work environment. This is a hands-on role with substantial personal coding.\n\nYou start with our egocentric data, where you prove to customers that every device's calibration, timing and motion data can be trusted. Next, you put head-mounted and fixed cameras on one map of a work environment and locate people and equipment on it. Later, those mapped sites become simulated environments where robots are trained and tested before they go on site. Capture hardware is manufactured and calibrated by external partners. You own its independent verification, software integration and acceptance, not its electronics or firmware.\n\n## What You Own\n\n* Devices and data customers can trust, measured by acceptance results per device, a calibration verdict per device per day, and the evidence a customer asks for.\n* The map of each site, with every camera registered, its error stated, and people and headsets located on it.\n* Motion data with a stated error, for the programs that buy it.\n\n## What You Will Do\n\n### First, on egocentric data:\n\n* Verify factory calibration independently: intrinsics and extrinsics, lens distortion, stereo rectification and the camera-to-IMU transform, with per-device records.\n* Measure clock synchronization across cameras, IMUs and audio, including drift over a full session, rolling-shutter effects and dropped frames.\n* Run acceptance testing on device batches against written criteria, and turn failures into specific, testable requirements for the manufacturer.\n* Define the geometric and timing checks every recording must pass, and build the daily field check that tells a worker to record, repeat or wait.\n* For the programs that buy it, build hand tracking and 3D motion from egocentric recordings, and gripper trajectories from UMI (Universal Manipulation Interface) capture. Start from established models and measure against a reference.\n\n### Next, on multi-camera sites:\n\n* Recover each headset's trajectory with visual-inertial odometry or SLAM, and register head-mounted and fixed cameras into one coordinate frame for the environment.\n* Give the video understanding engineer what is needed to place every detection on the map: camera poses, ground plane and scale, with their uncertainty.\n\n### Later:\n\n* Build simulated training environments from mapped sites and recorded work, measure how our data changes a robot's task success, and support robots deployed with partners.\n\n## You Will Be a Good Fit If\n\n* You have worked hands-on with real cameras and sensors in AR/VR, self-driving, robotics, motion capture or sensor fusion, not only with published datasets.\n* You have calibrated or verified real multi-camera or camera-IMU rigs, and debugged timing problems such as clock drift, rolling shutter and dropped frames.\n* You have built or run visual-inertial odometry, SLAM or multi-camera registration on real devices, and measured its accuracy against a meaningful reference.\n* You have strong 3D geometry and coordinate-transform skills, backed by Python and practical deep learning.\n* You have trained and deployed a model that other people depended on.\n\n## A Plus\n\n* Hand tracking, pose estimation or 3D reconstruction.\n* Robots or simulators: a policy trained or evaluated, a simulated scene built from real data, or a system run on real hardware.\n* A master's degree or above in computer vision, robotics, computer science or a related field.\n\n## Details\n\nLocation: San Francisco, in person, full time\n\nVisa sponsorship: Considered case by case\n\nBenefits: Health, dental, and vision insurance; unlimited PTO; meal stipends; company laptop and equipment San Francisco fulltime possible\nlocations: San Francisco\nremote: no\nmin_experience: 3",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "ff43b8bc793ee49de636079dd23bc984",
+      "source": "yc",
+      "company": "Praxis Robotics",
+      "role": "Founding Member of Technical Staff, Video Understanding",
+      "url": "https://www.workatastartup.com/jobs/128253",
+      "jd_text": "## About Praxis\n\nPraxis is building the real-world data layer for robotics and physical AI. Egocentric and manipulation data is our first product, and the network and platform behind it are built to extend to other real-world data.\n\nOur network spans 60,000+ workers across five continents and 150+ environment types, giving frontier teams access to the real-world diversity needed to build more capable robotics systems.\n\nWe recently raised an $8M seed round backed by Y Combinator, Robinhood Ventures, Relational Capital, and top angels including Mati Staniszewski, CEO of ElevenLabs. We are now entering a phase of rapid growth, scaling delivery across active contracts with leading frontier AI labs and Fortune 500 companies.\n\nWe are looking for a founding video understanding engineer to own the path from verified recordings to customer-accepted datasets, including reliable delivery and the platform that makes both repeatable and affordable.\n\n## The Role\n\nYou own one outcome end to end: a recording that arrives verified leaves as a dataset the customer accepts. You find the tasks inside hours of first-person video, label them, check their quality, package the result in the customer's format and release it, at a cost per hour you can state. This is a hands-on role with substantial personal coding.\n\nYou start with our egocentric recordings, which is our business today. Next, the same system takes in fixed cameras in the same work environments and produces a running account of what is happening on a site. You work alongside the perception engineer, who supplies calibration and motion data you can trust, and the forward deployed engineer, who hands you recordings that are verified and attributed.\n\n## What You Own\n\n* Deliveries the customer accepts, measured by accepted hours delivered each week and the time from a verified recording to its delivery.\n* Labels that hold up, measured by precision, recall and boundary error against reference sets.\n* The processing cost of every delivered hour.\n\n## What You Will Do\n\n### First, on egocentric data:\n\n* Build the pipeline that finds task boundaries in long recordings, removes idle and unusable intervals, and labels actions, objects and environments against a versioned taxonomy. Start from established vision and vision-language models.\n* Measure it: build reference sets, report accuracy by site, task and device, and send uncertain intervals to annotators instead of guessing.\n* Run GPU batch inference end to end, using cheap signals first so expensive models run only where they are needed, with safe retries and versioned reruns.\n* Build repeatable, versioned customer datasets in each customer's documented format, from one internal episode format and a thin exporter per customer.\n* Decide what may ship. Apply each program's release rules and privacy processing, hold what fails with a stated reason, and read every delivery back as the customer would load it.\n* Make the corpus searchable by content, so a customer or teammate can find a specific task in a specific kind of environment in seconds.\n\n### Next, on multi-camera sites:\n\n* Detect, track and re-identify people and objects across fixed and head-mounted cameras, and record events on one timeline using the perception engineer's map of the site.\n* Run models close to the cameras where results are needed within seconds or minutes, with latency, accuracy and cost measured.\n\n## You Will Be a Good Fit If\n\n* You have run vision or video models over large volumes of real footage in production, and you know what it cost.\n* You have built a labeling, segmentation, retrieval or auto-labeling system and measured it against a reference instead of judging it by eye.\n* You have shipped datasets or model outputs that other people consumed, in a format they specified, and you dealt with what broke.\n* You have real depth in one part of video understanding: temporal segmentation or action recognition, tracking or re-identification, or near-live inference. One is enough, and you will pick up the others.\n* You are a strong software engineer: clear data models, versioned and rerunnable jobs, tests, and code other people can operate.\n\n## A Plus\n\n* Vision-language models, model distillation, or egocentric and robotics data.\n* Streaming or on-device inference.\n* A background in autonomy data engines and auto-labeling, video analytics and search, or AR/VR data teams.\n\n## Details\n\nLocation: San Francisco, in person, full time\n\nVisa sponsorship: Considered case by case\n\nBenefits: Health, dental, and vision insurance; unlimited PTO; meal stipends; company laptop and equipment San Francisco fulltime possible\nlocations: San Francisco\nremote: no\nmin_experience: 3",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "3a6710552a26326f27d43daa087e273b",
+      "source": "yc",
+      "company": "Praxis Robotics",
+      "role": "Founding Operations Lead",
+      "url": "https://www.workatastartup.com/jobs/128254",
+      "jd_text": "As the Founding Operations Lead, you will own the expansion and performance of Praxis's global data collection network. You will build the operating machine that launches sites, deploys hardware, ramps teams, and consistently delivers accepted data to customers.\n\nYour initial focus will span new-market launches, partner sourcing, workforce ramp, hardware logistics, and the import, export, and customs processes required to move devices across geographies, alongside production management and quality control. You will work directly with company leadership, engineering, country leaders, and operating partners to translate customer requirements into daily execution.\n\nThis is an entrepreneurial and deeply hands-on role. You will travel to sites, diagnose bottlenecks in person, fix problems yourself, and then turn what works into repeatable systems and playbooks. As Praxis grows, you will recruit and lead the team responsible for running this network across markets.\n\n## **What You Will Do**\n\n### **Launch and Scale Markets**\n\n* Launch new markets from zero: identify and secure operating partners, establish local teams, deploy hardware, and ramp production.\n* Evaluate markets and partners against capacity, reliability, speed, quality, and unit economics before committing resources.\n* Own cross-border hardware movement, including import and export documentation, customs clearance, duties, local compliance, and coordination with freight and operating partners.\n* Travel to sites to lead launches, resolve bottlenecks, and establish the operating standards required to scale.\n\n### **Own Operational Performance**\n\n* Own the core operating metrics across the network, including throughput, accepted hours, quality, hardware utilization, delivery performance, and unit economics.\n* Build clear reporting and operating cadences that surface shortfalls early, identify root causes, and drive issues through resolution.\n* Translate customer requirements and delivery targets into practical production plans for each market, partner, and site.\n\n### **Build and Lead the Network**\n\n* Recruit and manage country GMs, regional operators, local teams, and operating partners across multiple geographies.\n* Set clear expectations, incentives, and accountability while giving local leaders the context and tools required to execute.\n* Work across operations, engineering, hardware, and support to ensure sites have what they need to produce reliably.\n\n### **Create the Operating System**\n\n* Design repeatable playbooks for site launches, workforce management, hardware logistics, inventory control, quality assurance, and incident escalation.\n* Build the systems, processes, and reporting infrastructure required to manage thousands of devices and workers across time zones.\n* Partner with product engineering to turn recurring operational problems into durable software, while using off-the-shelf tools where they are sufficient.\n* Continuously improve the operating model as Praxis expands into new data types, customer programs, and geographies.\n\n## **You Will Be a Good Fit If**\n\n* You have 3-8 years of experience in a high-growth, operationally complex business, such as logistics, mobility, delivery, industrial services, marketplaces, or distributed workforce operations.\n* You have launched markets, scaled distributed operations, or managed large frontline workforces, and you understand what breaks as volume grows.\n* You have owned operational KPIs and have direct experience managing a P&amp;L, contribution margin, or unit economics.\n* You have built operations from scratch rather than only inheriting mature organizations, and can point to the systems and teams you created.\n* You move with urgency, are highly resourceful, and can create structure without introducing unnecessary process.\n* You are analytically rigorous but equally comfortable negotiating with operating partners, coaching local leaders, and solving problems on the ground.\n* You can recruit and manage strong operators across cultures, markets, and levels of experience.\n* You are comfortable operating in emerging markets, working across time zones, and traveling extensively to collection sites.\n* You are excited by robotics, physical AI, and the challenge of building the real-world operating infrastructure behind a new category of data.\n\n## **Details**\n\n**Location:** San Francisco, in person, full time\n\n**Compensation:** $125K+ base + competitive equity\n\n**Visa sponsorship:** Visa sponsorship is not available at this time\n\n**Benefits:** Health, dental, and vision insurance; unlimited PTO; meal stipends; company laptop and equipment San Francisco fulltime yes\nlocations: San Francisco\nremote: no\nmin_experience: 1",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "4707b50b79ddf6e1440101eac6df5a2a",
+      "source": "yc",
+      "company": "Asakana",
+      "role": "Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/133601",
+      "jd_text": "## About Asakana\n\nFood distributors still run their back office by hand: texts, voicemails, faxes and a lot of retyping. Asakana (YC F26) is building the AI back office for them.\n\nOur flagship product is an AI agent that takes orders, credits and returns however they arrive (email, text, WhatsApp, PDF, voicemail, a photo of a handwritten note) and enters them in the distributor's ERP. Nobody has to learn a new app.\n\n## The role\n\nYou'll be our founding engineer, building side by side with the founders. Yudai (CEO) worked at a seafood distributor and McKinsey. Ben (CTO) built web agents at Google and contributed to the first Gemini computer use model paper. You'll own whole systems, work directly with customers, and make technical decisions that every engineer after you builds on.\n\n## What you'll do\n\n- Own major parts of the product end to end, from the first customer conversation to production\n- Build the core of our AI agent: its tools, its context, and the evals that keep it reliable\n- Connect it to what distributors run on: ERPs, email, texting and phone\n- Visit customers, watch how orders really come in, and ship what they need\n- Help shape our technical direction and hire the team\n\n## Who we're looking for\n\n- You take problems from unclear to working in production\n- You've owned software people depend on, at a startup, your own company or a side project that took off\n- You're strong across the stack. We use TypeScript and Python.\n- You've built with LLMs or agents and have opinions about why they break\n- You use coding agents every day and still hold a high bar for what ships\n- You enjoy talking to customers, including ones who don't like software\n\n## Nice to have\n\n- You've been a founder or an early startup engineer\n- ERP, accounting or supply chain experience\n- Spanish, Chinese, Korean or Japanese\n\n## Why join\n\n- You'll build at the intersection of food and AI, and bring AI to an old-school industry. You'll work directly with both founders every day.\n- You'll grow fast. Asakana is a place to learn McKinsey-style problem solving and Google-caliber AI/systems building at the same time, directly from the founders.\n- Your code moves real food. Asakana is already live with customers across the US and UK and we are already working with a top-20 food distributor, so when you ship something, their teams feel it the next morning.\n- You'll have real ownership of the product, the technology and the company\n\n## The details\n\n- In person in San Francisco\n- Canadian and Mexican citizens (TN) and H-1B transfers welcome\n\n## To apply\n\nTell us in 3-5 sentences, in your own words: what's the best thing you've built, and why this role?\n\nPlease apply here, not by email. San Francisco, CA, USA jobs_skill 90 Node.js 144 jobs_skill 99 PostgreSQL 79 jobs_skill 107 Python 288 jobs_skill 111 React 174 jobs_skill 138 TypeScript 45 jobs_skill 311 Next.js 0 fulltime possible\nlocations: San Francisco, CA, USA\nremote: no\nmin_experience: 1",
+      "match_score": 9.6,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 7.38,
+            "overlap": 11.26,
+            "combined": 8.54
+          },
+          "backend": {
+            "cosine": 7.17,
+            "overlap": 11.65,
+            "combined": 8.51
+          },
+          "frontend": {
+            "cosine": 8.09,
+            "overlap": 13.11,
+            "combined": 9.6
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 8.09,
+        "keyword_overlap_score": 13.11,
+        "final_score": 9.6,
+        "top_keywords": [
+          {
+            "term": "engineer",
+            "weight": 0.096
+          },
+          {
+            "term": "food",
+            "weight": 0.096
+          },
+          {
+            "term": "directly",
+            "weight": 0.0881
+          },
+          {
+            "term": "built",
+            "weight": 0.072
+          },
+          {
+            "term": "end",
+            "weight": 0.0587
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "445d029871033d23a08b57832dad9879",
+      "source": "yc",
+      "company": "Asakana",
+      "role": "Software Engineer, AI Agents & Integrations",
+      "url": "https://www.workatastartup.com/jobs/132146",
+      "jd_text": "## About Asakana\n\nFood distributors still run their back office by hand: texts, voicemails, faxes and a lot of retyping. Asakana (YC F26) is building the AI back office for them.\n\nOur flagship product is an AI agent that takes orders, credits and returns however they arrive (email, text, WhatsApp, PDF, voicemail, a photo of a handwritten note) and enters them in the distributor's ERP. Nobody has to learn a new app.\n\n## The role\n\nYou'll be one of our first engineers, working directly with the founders. Yudai (CEO) worked at a seafood distributor and McKinsey. Ben (CTO) built web agents at Google and contributed to the first Gemini computer use model paper. You'll start with integrations and take on the agent and new products as fast as you grow.\n\n## What you'll do\n\n- Scale up our ERP and messaging channel integrations\n- Build and automate the translation layer between each customer's data and ours\n- Ship features across our TypeScript app and Python agent\n- Build the automated tests and evals that let us move fast with confidence\n\n## How we work\n\nReal customer data is messy: the same tuna under four names, in three pack sizes. You'll dig into it by hand first. To build good AI, you first have to know your data. Then you'll use the latest AI coding tools to build the systems and automations that handle it.\n\n## Who we're looking for\n\n- You're a great problem solver. This matters more to us than anything else here.\n- You've shipped something people depend on. We care about drive, speed and how fast you learn, not years of experience.\n- You're strong in TypeScript, Python or another language\n- You build with coding agents (Claude Code, Codex, Cursor) every day\n- You take ownership: you can start from a vague problem, ask good questions and speak up early\n- You write and speak English clearly\n\n## Helpful, not required\n\n- APIs, databases, or ERP and accounting software (NetSuite, QuickBooks, Zoho, Sage, SAP)\n- LLM agents and evals\n- Security\n- Startups, or the food industry\n\n## Why join\n\n- You'll build at the intersection of food and AI, and bring AI to an old-school industry. You'll work directly with both founders every day.\n- You'll grow fast. Asakana is a place to learn McKinsey-style problem solving and Google-caliber AI/systems building at the same time, directly from the founders.\n- Your code moves real food. Asakana is already live with customers across the US and UK and we are already working with a top-20 food distributor, so when you ship something, their teams feel it the next morning.\n- You'll have real ownership of the product, the technology and the company\n\n## The details\n\n- Full-time contract, remote. $3,000-5,500 USD/month, depending on experience and location.\n- About 40 hours a week, overlapping with 9am-3pm Pacific on weekdays. Some weeks are heavier around customer or new product launches.\n- Work from any country outside the United States where Claude Code and Codex are supported\n- Ongoing contract, paid monthly in USD.\n\n## To apply\n\nAnswer in 3-5 sentences, in your own words: what have you built that people depend on, and what was the hardest decision you made on it?\n\nPlease apply here, not by email. jobs_skill 90 Node.js 144 jobs_skill 99 PostgreSQL 79 jobs_skill 107 Python 288 jobs_skill 111 React 174 jobs_skill 138 TypeScript 45 jobs_skill 311 Next.js 0 contract none\nlocations: \nremote: only\nmin_experience: 1",
+      "match_score": 9.86,
+      "resume_variant": "backend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 7.88,
+            "overlap": 11.92,
+            "combined": 9.09
+          },
+          "backend": {
+            "cosine": 8.44,
+            "overlap": 13.16,
+            "combined": 9.86
+          },
+          "frontend": {
+            "cosine": 6.82,
+            "overlap": 12.62,
+            "combined": 8.56
+          }
+        },
+        "winning_variant": "backend",
+        "cosine_score": 8.44,
+        "keyword_overlap_score": 13.16,
+        "final_score": 9.86,
+        "top_keywords": [
+          {
+            "term": "ai",
+            "weight": 0.2079
+          },
+          {
+            "term": "food",
+            "weight": 0.1062
+          },
+          {
+            "term": "agents",
+            "weight": 0.104
+          },
+          {
+            "term": "agent",
+            "weight": 0.078
+          },
+          {
+            "term": "directly",
+            "weight": 0.078
+          }
+        ]
+      },
+      "resume_version_hash": "0b0de51f834d6e3eda5622609212652ec7b5000a0000f77e073d0f44f433fd47",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "18dab2b130dd5ec681b18a47e2bffb89",
+      "source": "yc",
+      "company": "Covera",
+      "role": "Forward Deployed Software Engineer",
+      "url": "https://www.workatastartup.com/jobs/133586",
+      "jd_text": "## The role\n\nYou'll sit between our product and our customers, embedded with independent agencies and brokerages in France and the US to make Covera work inside their real, messy workflows: their management system, their inbox, the insurers they quote with. You'll ship code against live use cases, often within days of a first conversation, and turn what you learn into product that works for every customer after them.\n\nThis isn't a support role, and nobody will hand you a spec. You'll regularly land in an agency setup or insurer system you've never seen and be expected to automate it within days. You'll work directly with the founders. As our customer success team grows, CSMs will own the customer relationship and onboardings, and you'll own the technical work.\n\nThe role is based in Paris. We're hiring at two levels: new grads and early-career engineers (0-2 years), and experienced engineers (2-5 years).\n\n## What you'll do\n\n- Deploy with agencies in France and the US: scope and build integrations with insurers, agency management systems and email\n- Take over when an onboarding connection fails, debug it in the customer's environment and ship the fix fast\n- Build and extend the automation layer behind intake, quoting, comparison and servicing\n- Turn one-off customer fixes into reusable product\n- Tell the founders what to build next, based on what you see in the field\n- Document new integrations and edge cases\n\n## What we're looking for\n\n- Strong backend fundamentals; new grads with solid internships are welcome\n- For the experienced level, 2-5 years of software engineering and comfort owning a feature end to end\n- You learn fast and go deep on your own\n- Comfortable talking to customers and turning fuzzy requirements into working software\n- Professional fluency in English and French: you'll run calls, onboardings and live debugging with US agencies as often as with French ones\n- A bias toward shipping: you'd rather deploy today and iterate than wait for the ideal design\n- Already authorized to work in France, whatever your nationality\n\n**Nice to have**\n\n- An engineering degree\n- Browser automation, scraping or agentic workflow experience\n- Early-stage startup experience, or real excitement about building in one\n\n## What success looks like\n\n- **First 30 days:** you've sat in on onboardings in both markets, shipped your first fixes to production and taken your first integration live with help.\n- **By day 60:** you own a set of agencies, handle new integrations on your own, and have turned at least one customer fix into reusable product.\n- **By day 90:** you handle customers end to end, across French and US accounts, without pulling in the core engineers.\n\n## Compensation by level\n\n- 0-2 years (new grads included): €55-65k base, 0.05-0.1% equity\n- 2-5 years: €65-85k base, 0.05-0.2% equity\n\n## How to apply\n\nApply with your resume and a short note about something you taught yourself from scratch and shipped quickly. Paris, Île-de-France, FR jobs_skill 107 Python 288 fulltime none\nlocations: Paris, Île-de-France, FR\nremote: no",
+      "match_score": 6.29,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.12,
+            "overlap": 9.6,
+            "combined": 5.06
+          },
+          "backend": {
+            "cosine": 2.29,
+            "overlap": 9.4,
+            "combined": 4.42
+          },
+          "frontend": {
+            "cosine": 4.41,
+            "overlap": 10.68,
+            "combined": 6.29
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 4.41,
+        "keyword_overlap_score": 10.68,
+        "final_score": 6.29,
+        "top_keywords": [
+          {
+            "term": "end",
+            "weight": 0.108
+          },
+          {
+            "term": "based",
+            "weight": 0.054
+          },
+          {
+            "term": "experience",
+            "weight": 0.0441
+          },
+          {
+            "term": "management",
+            "weight": 0.0441
+          },
+          {
+            "term": "real",
+            "weight": 0.0441
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fbc31f88b7437df8d36cd728481376ba",
+      "source": "yc",
+      "company": "Covera",
+      "role": "AI Engineer, Agents",
+      "url": "https://www.workatastartup.com/jobs/133584",
+      "jd_text": "## The role\n\nYou'll own the agents at the core of Covera: improving our assistant and building the agent harness it runs on. These agents gather quotes from insurers, extract intake documents and prepare proposals that a broker reviews and sends. What you ship this month runs inside real agencies within weeks.\n\nThis is not a research role or a prompt-tuning job. It's production engineering on agents that have to work every day, on insurer systems that change without warning. You'll work directly with Thibaut and alongside our forward deployed engineers, who bring back what breaks in the field. The role is based in Paris.\n\n## What you'll do\n\n- Build the agent harness behind our assistant: tool use, multi-step workflows, state, retries and recovery\n- Design and improve the agents that get quotes from insurers end to end: submit, retrieve and compare, reliably and at scale\n- Build intake pipelines that extract structured data from messy PDFs, emails and ACORD forms\n- Set up the evals and monitoring that tell us when an agent gets better or worse, and act on them\n- Debug agent failures in the field with our forward deployed engineers\n- Talk to customers and fold what you learn straight back into the product\n\n## What we're looking for\n\n- 2+ years building and running LLM agents in production: tool use, multi-step workflows, evals, monitoring. Years spent building agents matter more than total years of experience\n- Founders who shipped agents to real users count\n- A methodical approach to quality: you can say how often your agent succeeds, and why it fails\n- Strong software fundamentals and comfort with our stack: Claude, Python, Supabase, a Chrome extension\n- Clear, structured communication\n- Already authorized to work in France, whatever your nationality\n\n**Nice to have**\n\n- Browser automation or scraping experience\n- French, or knowledge of the insurance industry\n\n## What success looks like\n\n- **First 30 days:** you know our assistant, our current harness, the insurers we quote with and where our agents fail. You've shipped your first improvements to production and extended our evals with more real quotes.\n- **By day 60:** a stronger harness runs in production, with better retries, state and recovery. You track agent quality every week and can show what improved.\n- **By day 90:** quote success rates are up across our main insurers, connecting a new insurer takes less time, and you set the quality bar for every agent we ship.\n\n## How to apply\n\nApply with your resume and a short note about an agent you put in production: what it did, how you measured whether it worked, and the worst failure you had to fix. Paris, Île-de-France, FR jobs_skill 107 Python 288 fulltime none\nlocations: Paris, Île-de-France, FR\nremote: no\nmin_experience: 1",
+      "match_score": 7.49,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 6.73,
+            "overlap": 9.27,
+            "combined": 7.5
+          },
+          "backend": {
+            "cosine": 6.15,
+            "overlap": 9.02,
+            "combined": 7.01
+          },
+          "frontend": {
+            "cosine": 5.21,
+            "overlap": 10.68,
+            "combined": 6.85
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 6.73,
+        "keyword_overlap_score": 9.27,
+        "final_score": 7.49,
+        "top_keywords": [
+          {
+            "term": "agents",
+            "weight": 0.2748
+          },
+          {
+            "term": "agent",
+            "weight": 0.2443
+          },
+          {
+            "term": "production",
+            "weight": 0.1248
+          },
+          {
+            "term": "real",
+            "weight": 0.0749
+          },
+          {
+            "term": "end",
+            "weight": 0.0611
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "213aeed836a12ab4d4c6f1e84548ebca",
+      "source": "yc",
+      "company": "Covera",
+      "role": "Founding Business Development Representative (US)",
+      "url": "https://www.workatastartup.com/jobs/128582",
+      "jd_text": "## About Covera\n\nCovera is the AI quoting system for insurance brokers. In insurance, the first broker to send a quote usually wins the client. Today it still takes most agencies days. Covera takes a quote from intake to proposal in under 5 minutes, across 200+ carrier portals, right from the broker's inbox, and pushes everything back into their agency management system.\n\nWe started in 2026, went through Y Combinator (F26), and grew from $0 to $750K ARR in 4.5 months. We already work with 140+ brokers in the US and Europe, from independent agencies to Howden, one of the largest brokers in the world. Our founders, Tiphaine (CEO) and Thibaut (CTO), met at an insurance broker 7 years ago, then built and sold their previous company.\n\n## The role\n\n**This role is based in New York, in person.**\n\nYou'll be our first BDR in the US. Your job is to get independent P&C agency owners and principals on a demo with us, and to bring us business.\n\nThe outbound motion already works: we book demos every week through cold calls, email and LinkedIn, and agencies sign. What's missing is someone who owns it full time on US hours and turns it into a machine. This is not a seat where you wait for a list and a script. You own your pipeline, you move fast, and when something isn't working, you fix it without being asked.\n\nIt starts as a BDR role, with room to grow: once you've earned it, you'll run demos yourself. You'll work directly with our CEO and our Founding GTM, and what you hear on the phone will shape our messaging, our targeting and the product.\n\n## What you'll do\n\n- Call agency owners and principals every day, backed by email and LinkedIn sequences\n- Find new ways to source leads: lists, buying signals, referrals, associations, events. Double down on what works, kill what doesn't\n- Qualify and book demos, then make sure they show up\n- Once you've ramped, run demos yourself: discovery with agency principals and a tailored walkthrough of Covera, then hand off to the founding team to close\n- Follow up on prospects who went quiet, and on the people we meet at industry events\n- Join us at US insurance conferences and association events (some travel)\n- Live in the numbers: keep the CRM (Attio) clean, track what converts, and test new angles, scripts and segments every week\n- Feed what you hear back to the founders to sharpen our positioning and the product\n\n## Who you are\n\n- You're highly ambitious. You want to help build a multi-billion-dollar company, and you want to grow fast with it\n- A track record as an SDR or BDR: 1+ year with a meeting target, and numbers you can share\n- Native English speaker, comfortable picking up the phone with a busy agency owner\n- You call without overthinking it and stay sharp after a day of no's\n- You write short, clear messages that busy people actually answer\n- Very comfortable with AI tools: you use them every day to research, personalize and move faster\n- Organized: nothing falls through the cracks, every lead has a next step\n- A self-starter who thrives in ambiguity. You act like an owner and move with urgency\n- Competitive and coachable: you take feedback and apply it the same week\n\n**Nice to have**\n\n- Experience at a seed or Series A startup, where you helped build outbound from 0 to 1\n- Experience selling to a traditional industry, to people who don't buy tech every day\n- A competitive background (sports, chess, debate), or something you've built on your own from scratch\n- Experience selling to insurance agencies, brokers or MGAs (or having worked in one)\n\n## What success looks like\n\n- **First 30 days:** you understand how an independent agency works, what a quote looks like and who we sell to. You sit in on demos, run your own calls every day and book your first demos.\n- **By day 60:** you own a steady daily cadence and book qualified demos every week, at or above target. You start running your first demos yourself.\n- **By day 90:** you're consistently above target, you run a real share of demos yourself, and you build enough pipeline to keep your calendar and ours full. You know which segments and messages convert best.\n\n## Compensation\n\n- $60K to $70K base, $115K to $130K OTE, uncapped\n- Commission on every qualified demo held, plus a bonus on every deal that closes\n- 0.05% to 0.07% equity\n- Full-time, in person in New York. This role is not remote\n\n## How to apply\n\nApply here with your resume and a short note covering:\n\n1. Your numbers: meetings booked per month and quota attainment in your last role\n2. A time you got a hard-to-reach person on the phone, or turned a dead conversation into a meeting\n\nYou don't tick every box? Apply anyway and tell us why you'd be good at this. New York, NY, USA fulltime yes\nlocations: New York, NY, USA\nremote: no\nmin_experience: 1",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "a1c326a3d075e19454a5a4841a4b5d1e",
+      "source": "yc",
+      "company": "AiPrise",
+      "role": "Strategic Sales Development Representative - US",
+      "url": "https://www.workatastartup.com/jobs/133572",
+      "jd_text": "## **About AiPrise**\n\nAiPrise (YC S22) is a global compliance infrastructure company helping financial institutions and fintechs - including banks, cross-border payment providers, stablecoin companies, and marketplaces gain a 360° view of the businesses they onboard. Through a single integration, AiPrise provides access to 8,000+ local and international data sources and is an orchestration layer that connects to 80+ verification partners worldwide. The platform goes beyond basic registry checks with website analysis, document intelligence, UBO and parent-company insights, sanctions screening, and ongoing monitoring, helping teams make confident decisions and stay aligned with regulatory expectations across jurisdictions.\n\n## **The Role**\n\nWe're hiring a Strategic Sales Development Representative - US to be the face of AiPrise on the conference floor. You'll travel to the shows where our buyers spend their time (payments, fintech, crypto, and AML/compliance events across the US and abroad), work the booth, set meetings, and turn conversations into qualified pipeline.\n\nThis is a road-heavy role. Expect to be traveling 60-70% of the time, with heavier stretches during peak conference season. Between shows, you'll own pre-event outreach and post-event follow-up so that every event we attend produces booked meetings, not just badge scans.\n\nYou'll report directly to the Head of Sales and work closely with our AEs, SDR team, and marketing.\n\n## **Responsibilities**\n\n**Before the event**\n\n- Build target lists from attendee, exhibitor, and sponsor lists, prioritizing accounts that match our ICP.\n\n- Run pre-show outreach via email, phone, and LinkedIn to book meetings at the booth, in meeting rooms, and over coffee or dinner.\n\n- Coordinate calendars for AEs and leadership attending the show so every hour on site is used.\n\n- Partner with marketing on booth logistics, collateral, giveaways, and side events.\n\n**At the event**\n\n- Staff the booth and walk the floor. Start conversations, qualify on the spot, and book next steps.\n\n- Represent AiPrise in meetings, at happy hours, and at hosted dinners. You're often the first person a prospect meets from our team.\n\n- Communicate our KYB, KYC, and AML capabilities clearly enough to earn a follow-up with an AE.\n\n- Capture every interaction in HubSpot the same day, with notes that make the follow-up easy.\n\n**After the event**\n\n- Run fast, personalized follow-up so warm conversations turn into booked meetings within days, not weeks.\n\n- Hand off qualified opportunities to AEs with full context.\n\n- Report on each event: meetings booked, pipeline created, and whether we should go back next year.\n\n- Help shape the annual events calendar based on what's actually producing pipeline.\n\n**Between shows**\n\n- Run outbound into target accounts in fintech, payments, cross-border, marketplaces, and stablecoin companies.\n\n- Keep pipeline and activity records accurate in HubSpot.\n\n- Research emerging industries, markets, and conferences to help AiPrise identify new areas of opportunity.\n\n## **Requirements**\n\n- 2-3 years in sales development, event sales, or a client-facing role, preferably in B2B SaaS.\n\n- A track record of booking meetings with mid-market or enterprise buyers.\n\n- Comfortable walking up to strangers. You're energized by a crowded expo hall, not drained by it.\n\n- Willing and able to travel 60-70% of the time, including multi-day trips, weekends around shows, and international travel.\n\n- A valid passport, or the ability to get one before your start date.\n\n- Based in the US, near a major airport.\n\n- Strong verbal communication and presence. You can hold your own with a Head of Compliance or a payments CEO.\n\n- Organized enough to juggle multiple events, calendars, and follow-up sequences at once.\n\n- Highly coachable.\n\n- Familiarity with HubSpot, Clay, LinkedIn Sales Navigator, and Apollo.\n\n**Nice to have**\n\n- Experience working fintech, payments, crypto, or compliance trade shows.\n\n- Familiarity with KYB, KYC, or AML concepts.\n\n- Experience organizing hosted dinners or side events.\n\n United States fulltime yes\nlocations: United States\nremote: only",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "90f87ba54a0cada728b087b9c2c816e3",
+      "source": "yc",
+      "company": "AiPrise",
+      "role": "Sales Development Representative (SDR) - Singapore",
+      "url": "https://www.workatastartup.com/jobs/133571",
+      "jd_text": "### About AiPrise\n\nAiPrise is a YC-backed, Series A company building the global compliance infrastructure for financial services. We help banks, fintechs, cross-border payment providers, stablecoin and crypto companies, and marketplaces gain a 360° view of every business they onboard, anywhere in the world.\n\nThrough a single integration, we connect 800+ data sources and 80+ verification partners across 200+ countries, powering KYB, KYC, AML, sanctions screening, and ongoing monitoring for companies like Meta, Airwallex, Fireblocks, and Bridge.\n\nOur AI Agents help compliance teams do more with less, resolving more cases, catching more fraud, and scaling operations without scaling headcount.\n\nWe're ~80 people, Series A funded, and obsessed with a single problem: making compliance feel simple for the teams who live in it every day.\n\nBorders shouldn't be blockers. Compliance is hard. AiPrise shouldn't be.\n\n### About the Role\n\nWe are looking for our first Singapore-based Sales Development Representative to build outbound pipeline and generate qualified meetings in Singapore and the wider APAC region. You will work closely with our Head of Sales to reach high-potential companies in fintech, payments, and compliance-heavy sectors. This is an independent contractor role.\n\n### What You'll Do\n\n- Prospect into target accounts across financial institutions, fintechs, cross-border payment providers, marketplaces, and stablecoin companies\n\n- Build and execute personalized outreach sequences via email, phone, LinkedIn, and events\n\n- Research and qualify prospects against our ideal customer profile\n\n- Book and coordinate meetings for Account Executives, with a strong handoff\n\n- Maintain accurate records and pipeline tracking in the CRM\n\n- Work with the Head of Sales on account targeting and outbound strategy\n\n### What You'll Bring\n\n- 1 to 3 years of experience in sales development, preferably in B2B SaaS\n\n- Success booking meetings with mid-market or enterprise accounts\n\n- Strong communication and organizational skills\n\n- Based in Singapore and authorized to work there as an independent contractor\n\n- Ability to travel occasionally for team and client events\n\n- Familiarity with Clay, Apollo, and HubSpot CRM\n\n### Nice to Have\n\n- Strong familiarity with fintech, regtech, or compliance software\n\n### Contract Details\n\nThis is an independent contractor engagement. Fees will be discussed during the interview process. Contractors manage their own taxes and statutory contributions and are not eligible for employee benefits.\n\n### Equal Opportunity\n\nAiPrise is an equal opportunity employer. We make decisions based on business needs, role requirements, and individual qualifications, without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by law in the places we hire. We provide reasonable accommodations for applicants with disabilities. To request one, email [[email removed]](mailto:[email removed]).\n\n Singapore fulltime yes\nlocations: Singapore\nremote: only",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "fba7e8fa163be1fd0bd4fbe31a3403ed",
+      "source": "yc",
+      "company": "AiPrise",
+      "role": "Sales Development Representative (SDR) - US",
+      "url": "https://www.workatastartup.com/jobs/133570",
+      "jd_text": "### About AiPrise\n\nAiPrise is a YC-backed, Series A company building the global compliance infrastructure for financial services. We help banks, fintechs, cross-border payment providers, stablecoin and crypto companies, and marketplaces gain a 360° view of every business they onboard, anywhere in the world.\n\nThrough a single integration, we connect 800+ data sources and 80+ verification partners across 200+ countries, powering KYB, KYC, AML, sanctions screening, and ongoing monitoring for companies like Meta, Airwallex, Fireblocks, and Bridge.\n\nOur AI Agents help compliance teams do more with less, resolving more cases, catching more fraud, and scaling operations without scaling headcount.\n\nWe're ~80 people, Series A funded, and obsessed with a single problem: making compliance feel simple for the teams who live in it every day.\n\nBorders shouldn't be blockers. Compliance is hard. AiPrise shouldn't be.\n\n### About the Role\n\nWe are hiring a US-based Sales Development Representative to generate and qualify pipeline for our Account Executive team. You will report directly to the Head of Sales and work closely with AEs to engage financial institutions, fintechs, cross-border payment providers, marketplaces, and stablecoin companies. This is a high-impact, high-visibility role at a fast-growing YC company and a strong launchpad for a career in B2B SaaS sales.\n\n### What You'll Do\n\n- Prospect and generate new business through cold calls, email, LinkedIn, and events\n\n- Build and run personalized outreach sequences\n\n- Qualify inbound leads and route them to the right Account Executive\n\n- Research target accounts and qualify prospects against our ideal customer profile\n\n- Book discovery calls and product demos for the AE team, with a strong handoff\n\n- Keep accurate records of activity and pipeline in the CRM\n\n- Work with AEs and the Head of Sales on account targeting, messaging, and outbound strategy\n\n### What You'll Bring\n\n- 1 to 3 years of SDR, BDR, or outbound sales experience in B2B SaaS\n\n- Success booking meetings with mid-market or enterprise accounts\n\n- Strong written and verbal communication: you can write a cold email that gets a reply\n\n- Curiosity about compliance, fintech, and regulated industries\n\n- Strong organization and CRM discipline\n\n- Coachable, competitive, and motivated by targets\n\n- Based in the US, with the ability to travel occasionally for team and client events\n\n### Nice to Have\n\n- Experience selling to financial institutions, fintechs, or marketplaces\n\n- Familiarity with identity verification, fraud prevention, or compliance software\n\n- Experience with Clay, Apollo, Outreach, HubSpot, or Salesforce\n\n### Compensation & Benefits\n\n**Pay range:** $65,000 to $75,000 base salary, with on-target earnings (OTE) of $85,000 to $100,000 including commission. Final offers depend on skills, experience, and location.\n\n- Medical, dental, and vision coverage\n\n- 401(k) plan\n\n- Paid vacation, accrued each pay period and usable from day one\n\n- Paid sick leave, company holidays, and floating holidays\n\n- Paid parental leave\n\n- Annual company onsite with travel and accommodation covered\n\n### Equal Opportunity\n\nAiPrise is an equal opportunity employer. We make employment decisions based on business needs, job requirements, and individual qualifications, without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by law in the places we hire. We provide reasonable accommodations for applicants with disabilities. To request one, email [[email removed]](mailto:[email removed]).\n\n United States fulltime yes\nlocations: United States\nremote: only",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "091a9ac0874afab434a5c874a270ef4e",
+      "source": "yc",
+      "company": "AiPrise",
+      "role": "Field SDR (Events) - US",
+      "url": "https://www.workatastartup.com/jobs/133568",
+      "jd_text": "### About AiPrise\n\nAiPrise is a YC-backed, Series A company building the global compliance infrastructure for financial services. We help banks, fintechs, cross-border payment providers, stablecoin and crypto companies, and marketplaces gain a 360° view of every business they onboard, anywhere in the world.\n\nThrough a single integration, we connect 800+ data sources and 80+ verification partners across 200+ countries, powering KYB, KYC, AML, sanctions screening, and ongoing monitoring for companies like Meta, Airwallex, Fireblocks, and Bridge.\n\nOur AI Agents help compliance teams do more with less, resolving more cases, catching more fraud, and scaling operations without scaling headcount.\n\nWe're ~80 people, Series A funded, and obsessed with a single problem: making compliance feel simple for the teams who live in it every day.\n\nBorders shouldn't be blockers. Compliance is hard. AiPrise shouldn't be.\n\n### About the Role\n\nWe're hiring a Field Sales Development Representative to be the face of AiPrise on the conference floor. You'll travel to the shows where our buyers spend their time (payments, fintech, crypto, and AML/compliance events across the US and abroad), work the booth, set meetings, and turn conversations into qualified pipeline.\n\nThis is a road-heavy role. Expect to travel 60 to 70% of the time, with heavier stretches during peak conference season. Between shows, you'll own pre-event outreach and post-event follow-up so that every event produces booked meetings, not just badge scans.\n\nYou'll report directly to the Head of Sales and work closely with our AEs, SDR team, and marketing.\n\n### What You'll Do\n\n**Before the event**\n\n- Build target lists from attendee, exhibitor, and sponsor lists, prioritizing accounts that match our ideal customer profile\n\n- Run pre-show outreach via email, phone, and LinkedIn to book meetings at the booth, in meeting rooms, and over coffee or dinner\n\n- Coordinate calendars for AEs and leadership attending the show so every hour on site is used\n\n- Partner with marketing on booth logistics, collateral, giveaways, and side events\n\n**At the event**\n\n- Staff the booth and walk the floor: start conversations, qualify on the spot, and book next steps\n\n- Represent AiPrise in meetings, at happy hours, and at hosted dinners\n\n- Explain our KYB, KYC, and AML capabilities clearly enough to earn a follow-up with an AE\n\n- Capture every interaction in HubSpot the same day, with notes that make follow-up easy\n\n**After the event**\n\n- Run fast, personalized follow-up so warm conversations become booked meetings within days\n\n- Hand off qualified opportunities to AEs with full context\n\n- Report on each event: meetings booked, pipeline created, and whether to return next year\n\n- Help shape the annual events calendar based on what produces pipeline\n\n**Between shows**\n\n- Run outbound into target accounts in fintech, payments, cross-border, marketplaces, and stablecoin companies\n\n- Keep pipeline and activity records accurate in HubSpot\n\n- Research emerging industries, markets, and conferences to find new opportunities\n\n### What You'll Bring\n\n- 2 to 3 years in sales development, event sales, or a client-facing role, preferably in B2B SaaS\n\n- A track record of booking meetings with mid-market or enterprise buyers\n\n- Comfort starting conversations with strangers in a crowded expo hall\n\n- Willingness and ability to travel 60 to 70% of the time, including multi-day trips, weekends around shows, and international travel\n\n- A valid passport, or the ability to get one before your start date\n\n- Based in the US, near a major airport\n\n- Strong verbal communication and presence with senior buyers\n\n- Organization to juggle multiple events, calendars, and follow-up sequences\n\n- Highly coachable\n\n- Familiarity with HubSpot, Clay, LinkedIn Sales Navigator, and Apollo\n\n### Nice to Have\n\n- Experience working fintech, payments, crypto, or compliance trade shows\n\n- Familiarity with KYB, KYC, or AML concepts\n\n- Experience organizing hosted dinners or side events\n\n### Compensation & Benefits\n\n**Pay range:** $72,000 to $80,000 base salary, with on-target earnings (OTE) of $100,000 to $115,000 including commission. Final offers depend on skills, experience, and location.\n\n- Medical, dental, and vision coverage\n\n- 401(k) plan\n\n- Paid vacation, accrued each pay period and usable from day one\n\n- Paid sick leave, company holidays, and floating holidays\n\n- Paid parental leave\n\n- $350 one-time home office stipend\n\n- Annual company onsite with travel and accommodation covered\n\n### Equal Opportunity\n\nAiPrise is an equal opportunity employer. We make employment decisions based on business needs, job requirements, and individual qualifications, without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by law in the places we hire. We provide reasonable accommodations for applicants with disabilities. To request one, email [[email removed]](mailto:[email removed]).\n\n United States fulltime yes\nlocations: United States\nremote: only",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "8d45172f752431a727cacdf4dc069ff5",
+      "source": "yc",
+      "company": "Corgi",
+      "role": "Institutional Relationship Associate",
+      "url": "https://www.workatastartup.com/jobs/133434",
+      "jd_text": "## About Corgi Invest and the role\n\nCorgi (YC S24) is a full-stack insurance carrier for startups. Corgi Invest is its asset management arm and an SEC-registered investment adviser. We build ETFs, including thematic, leveraged, buffer and fixed-income strategies.\n\nThis is an enterprise sales role building a product from zero to one, with real room to grow into leadership. We’re hiring Institutional Relationship Associates in New York City to open new business and close it.\n\n## What you’ll do\n\n* Build your own pipeline of startups and other businesses through targeted outbound\n* Run the full sales cycle, from first conversation to close\n* Sell to CFOs, founders and finance and treasury teams\n* Navigate deals that need sign-off from several people, such as a CFO, CEO or board\n* Show companies how their idle cash can be put to work and guide them through onboarding\n* Own a personal revenue quota\n* Help shape the go-to-market approach as an early seller of a new product\n* Bring client feedback back to the product and leadership teams\n\n## What you’ll bring\n\n* Closing experience in enterprise, fintech or financial services sales\n* A record of hitting a personal quota with business you sourced\n* Experience selling to finance teams, for example in treasury, cash management, institutional brokerage, capital markets, commercial banking or fintech\n* Comfort with technical and financial products\n* Willingness to obtain the securities licenses the role calls for\n* A clean regulatory record\n* Authorization to work in the US without sponsorship\n* Ability to work in person and start soon\n\n## Nice to have\n\n* SIE, Series 7 and Series 63 or 66 (Series 65 is also useful)\n* 3 or more years selling to finance teams, or 5 or more for senior candidates\n* Relationships with startup CFOs, fractional CFOs or VC platform teams\n* Experience competing with business banking, corporate card or brokerage platforms\n* Experience as an early seller of a new product\n\n## Compensation \n\n* **Base salary:** $125,000 to $200,000, depending on experience and background\n* **On-target earnings:** $350,000 to $500,000 New York, NY, US fulltime yes\nlocations: New York, NY, US\nremote: no\nmin_experience: 1",
+      "match_score": 3.38,
+      "resume_variant": "frontend",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-29T19:55:56+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 1.89,
+            "overlap": 5.3,
+            "combined": 2.91
+          },
+          "backend": {
+            "cosine": 1.63,
+            "overlap": 5.26,
+            "combined": 2.72
+          },
+          "frontend": {
+            "cosine": 2.33,
+            "overlap": 5.83,
+            "combined": 3.38
+          }
+        },
+        "winning_variant": "frontend",
+        "cosine_score": 2.33,
+        "keyword_overlap_score": 5.83,
+        "final_score": 3.38,
+        "top_keywords": [
+          {
+            "term": "experience",
+            "weight": 0.1325
+          },
+          {
+            "term": "management",
+            "weight": 0.053
+          },
+          {
+            "term": "500",
+            "weight": 0.0265
+          },
+          {
+            "term": "associate",
+            "weight": 0.0265
+          },
+          {
+            "term": "client",
+            "weight": 0.0265
+          }
+        ]
+      },
+      "resume_version_hash": "27638897d7cfa72605efa3b49b363875dbe3abf7b11dd2830141ccc147a42188",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "e0e4548698187d9eb99df4940668f16c",
       "source": "wellfound",
