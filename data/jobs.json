@@ -1,15 +1,475 @@
 {
-  "exported_at": "2026-12-30T11:38:41+00:00",
+  "exported_at": "2026-12-30T19:07:36+00:00",
   "daily_cap": 5,
   "submitted_today": 0,
   "counts": {
-    "discovered": 1731,
+    "discovered": 1739,
     "pending_approval": 306,
     "submitted": 11,
     "failed": 9,
     "rejected": 3
   },
   "jobs": [
+    {
+      "id": "029957b73c9ccebd4cc5e12f8ab6f2a3",
+      "source": "yc",
+      "company": "Covera",
+      "role": "Founding Account Executive, Full Cycle (New York)",
+      "url": "https://www.workatastartup.com/jobs/131523",
+      "jd_text": "## About Covera\n\nCovera is the AI quoting system for insurance brokers. Insurance is a trillion-dollar industry, and the first broker to send a quote usually wins the client. Today it still takes most agencies days. Covera takes a quote from intake to proposal in under 5 minutes, across 200+ carrier portals, right from the broker's inbox, and pushes everything back into their agency management system.\n\nWe started in 2026, went through Y Combinator (F26), and grew from $0 to $750K ARR in 4.5 months. We already work with 140+ brokers in the US and Europe, from independent agencies to Howden, one of the largest brokers in the world. Our founders, Tiphaine (CEO) and Thibaut (CTO), met at an insurance broker 7 years ago, then built and sold their previous company.\n\nWe want Covera to become the platform every insurance broker runs on, in the US and in Europe. We're building a multi-billion-dollar company, and our first sales hires will be responsible for getting us there.\n\n## The role\n\n**This role is based in New York, in person.** We're relocating from San Francisco to New York in January to build our US sales team, and you'll work side by side with our CEO.\n\nYou'll be one of our first Account Executives in the US. Your job is to sign independent P&C agencies, from the first cold call to the signature.\n\nThis is a true full-cycle role. You find your own prospects, run your own demos, close your own deals, and make sure every agency you sign gets off to a good start. Until now, our CEO and our Founding GTM have done all of this themselves. The product sells and the sales cycle is short. Now we need someone to take it much further. You'll own your number, help us win the US market, and write the playbook the whole sales team will run on.\n\nYou won't be alone on pipeline. Our Founding GTM builds the lists, the signals and the campaigns, and we're hiring BDRs who will bring you demos too. But you never stop prospecting, and you never wait for a lead to land in your calendar.\n\n## What you'll do\n\n- Build your own pipeline every week through cold calls, email, LinkedIn, referrals and events\n- Run discovery with agency owners and principals: how they quote today, what it costs them, who decides\n- Give sharp, tailored demos of Covera on the prospect's real use cases\n- Own the deal to signature: free trial, pricing, objections, contract, follow-up\n- Hand over to our onboarding team cleanly, stay close during the first weeks, and turn happy clients into referrals and more seats\n- Move up from small agencies to larger ones as you ramp\n- Represent Covera at US insurance conferences and association events (some travel)\n- Keep the CRM (Attio) clean, forecast honestly, and know your conversion rates at every step\n- Bring what you hear in the field back to the founders to sharpen the pitch, the pricing and the product\n\n## Who you are\n\n- You're highly ambitious. You want to build a multi-billion-dollar company, and you want its success to rest on your shoulders\n- You have 2 to 4 years of experience in B2B sales, including at an early-stage startup (seed or Series A). You've closed deals against a quota for at least a year, and you can prove it with numbers (quota attainment, ranking on your team, records)\n- You build your own pipeline. You like picking up the phone, and you're at ease with short cycles and a lot of deals in parallel\n- You own your results. You're organized, you move fast, and you use AI tools every day to get more done\n- You're competitive and coachable. You get feedback today and apply it tomorrow\n- You're based in New York, or ready to relocate before you start\n\n**Bonus points if**\n\n- You've gone from 0 to 1 at a startup, as one of the first sales hires\n- You've sold to a traditional industry like construction, logistics or accounting, and you enjoyed winning over people who don't buy tech every day\n- You have a competitive background (sports, chess, debate), or you've built something of your own from scratch\n- You've sold to insurance agencies, brokers or MGAs, or worked in one\n\nYou don't need to come from insurance. We'll teach you.\n\n## What success looks like\n\n- **Week 1:** you know how an independent agency works, you've sat in on demos, and you're already on the phone with prospects.\n- **By day 30:** you run the full cycle on your own, from first call to signature, and you've signed your first agencies.\n- **By day 60:** you're at full target. You sign several new agencies every week, with a pipeline you built yourself.\n- **By day 90:** you're beating your target and winning bigger accounts, and the next AEs ramp up on the playbook you wrote.\n\n## Compensation\n\n- $200K to $240K full package at target (OTE), with a $100K to $120K base and the same again in commission\n- Uncapped commission, paid on the new ARR you close once the client converts to paid. Quota is around $1.2M in new ARR per year\n- 0.1% to 0.2% equity, so you share in what we build\n- Full-time, in person in New York. This role is not remote\n\nThe salary range shown on this post is the full package at target, not the base.\n\n## How to apply\n\nApply here with your resume and a short note covering:\n\n1. Your numbers: quota, attainment, average deal size, and the share of your pipeline you sourced yourself\n2. The deal you're most proud of, from the first contact to the signature\n\nYou don't tick every box? Apply anyway and tell us why you'd be good at this. New York, NY, USA fulltime yes\nlocations: New York, NY, USA\nremote: no\nmin_experience: 2",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5e3b557811c5f920e32f0f0e5b3571e9",
+      "source": "yc",
+      "company": "Covera",
+      "role": "Founding BDR / SDR (Paris)",
+      "url": "https://www.workatastartup.com/jobs/132524",
+      "jd_text": "## About Covera\n\nCovera is the AI quoting system for insurance brokers. The first broker to send a quote usually wins the client, and today it still takes most brokerages days. Covera prepares the quote right from the broker's inbox, fills in the insurers' portals they already use, and pushes everything back into their management software.\n\nWe started in 2026, went through Y Combinator (F26), and grew from $0 to $750K ARR in 4.5 months. We already work with 140+ brokers in Europe and the US, from independent brokerages to Howden, one of the largest brokers in the world. Our founders, Tiphaine (CEO) and Thibaut (CTO), built and sold their previous company together.\n\n## The role\n\n**This role is based in Paris, in person.**\n\nYou'll be our first BDR in France. Your job is to book demos with the owners and directors of French insurance brokerages (cabinets de courtage).\n\nCalls, email and LinkedIn already bring us demos every week. We need someone to own it full time and take it much further. You'll work directly with our CEO and our Founding GTM. Once you're up to speed, you'll run your own demos, with a real path to closing.\n\n## What you'll do\n\n- Call brokerage owners every day, backed by email and LinkedIn\n- Find new sources of leads: lists, signals, referrals, networks and events\n- Qualify prospects, book demos and make sure they happen\n- Follow up with prospects who went quiet and people we met at trade shows\n- Attend brokerage events in France\n- Keep the CRM clean, track your numbers and test new approaches every week\n- Share what you hear on the phone to sharpen the pitch and the product\n\n## Who you are\n\n- You're highly ambitious. You want to grow fast with Covera and lead a team one day\n- You have at least one year of experience as an SDR or BDR, with numbers to show for it\n- You like the phone, and you keep the same energy after a day of no's\n- You take ownership without waiting for a ready-made process\n- You're organized, you hate losing and you act quickly on feedback\n- You use AI every day to prepare, personalize and save time\n- You have flawless French and good English\n\n**Bonus points if**\n\n- You helped launch outbound at an early-stage startup\n- You've built something on your own (a company, an app, a community)\n- You've sold to a traditional industry or worked in insurance\n- You have a competitive background (sports, chess, debate)\n\n## Your first 90 days\n\n- **By day 30:** you know how a brokerage works, you call every day and you've booked your first demos\n- **By day 60:** you book qualified demos every week and you start running your own\n- **By day 90:** you're above target and you know which segments and messages work best\n\n## What we offer\n\n- Full-time permanent contract (CDI), in person in Paris\n- Base salary, uncapped commission and equity\n\n## How to apply\n\nApply here with your resume and a short note covering your numbers (demos booked per month, quota attainment) and the story of a tough prospect you ended up winning over.\n\nYou don't tick every box? Apply anyway and tell us why this job is for you. Paris, Île-de-France, France fulltime none\nlocations: Paris, Île-de-France, France\nremote: no\nmin_experience: 1",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "1d4d49c1e3b616fec0da2a0847d01fdc",
+      "source": "yc",
+      "company": "Covera",
+      "role": "Founding Account Executive, Full Cycle (Paris)",
+      "url": "https://www.workatastartup.com/jobs/132047",
+      "jd_text": "## About Covera\n\nCovera is the AI quoting system for insurance brokers. Insurance is a trillion-dollar industry, and the first broker to send a quote usually wins the client. Today it still takes most brokerages days. Covera prepares the quote right from the broker's inbox, fills in the insurers' portals they already use, and pushes everything back into their management software.\n\nWe started in 2026, went through Y Combinator (F26), and grew from $0 to $750K ARR in 4.5 months. We already work with 140+ brokers in Europe and the US, from independent brokerages to Howden, one of the largest brokers in the world. Our founders, Tiphaine (CEO) and Thibaut (CTO), met at an insurance broker 7 years ago, then built and sold their previous company.\n\nWe want Covera to become the platform every insurance broker runs on, in the US and in Europe. We're building a multi-billion-dollar company, and our first sales hires will be responsible for getting us there.\n\n## The role\n\n**This role is based in Paris, in person.**\n\nYou'll be our first Account Executive in France. Your job is to sign French insurance brokerages (cabinets de courtage), from the first cold call to the signature. You'll also run some demos in English.\n\nThis is a true full-cycle role. You find your own prospects, run your own demos, close your own deals, and make sure every brokerage you sign gets off to a good start. Until now, our CEO and our Founding GTM have done all of this themselves. The product sells and the sales cycle is short. Now we need someone to take it much further. You'll own your number, help us win the French market, and write the playbook the whole sales team will run on.\n\nYou won't be alone on pipeline. Our Founding GTM builds the lists, the signals and the campaigns, and we're hiring BDRs who will bring you demos too. But you never stop prospecting, and you never wait for a lead to land in your calendar.\n\n## What you'll do\n\n- Build your own pipeline every week through cold calls, email, LinkedIn, referrals and events\n- Run discovery with brokerage owners and directors: how they quote today, what it costs them, who decides\n- Give sharp, tailored demos of Covera on the prospect's real use cases, in French and in English\n- Own the deal to signature: trial, pricing, objections, contract, follow-up\n- Hand over to our onboarding team cleanly, stay close during the first weeks, and turn happy clients into referrals and more seats\n- Move up from smaller brokerages to larger ones as you ramp\n- Represent Covera at French brokerage trade shows and industry events (some travel)\n- Keep the CRM (Attio) clean, forecast honestly, and know your conversion rates at every step\n- Bring what you hear in the field back to the founders to sharpen the pitch, the pricing and the product\n\n## Who you are\n\n- You're highly ambitious. You want to build a multi-billion-dollar company, and you want its success to rest on your shoulders\n- You have 2 to 4 years of experience in B2B sales, including at an early-stage startup (seed or Series A). You've closed deals against a quota for at least a year, and you can prove it with numbers (quota attainment, ranking on your team, records)\n- You build your own pipeline. You like picking up the phone, and you're at ease with short cycles and a lot of deals in parallel\n- You own your results. You're organized, you move fast, and you use AI tools every day to get more done\n- You're competitive and coachable. You get feedback today and apply it tomorrow\n- You speak native-level French and excellent English, and you can run a full demo in both\n- You're based in Paris, or ready to relocate before you start\n\n**Bonus points if**\n\n- You've gone from 0 to 1 at a startup, as one of the first sales hires\n- You've sold to a traditional industry like construction, logistics or accounting, and you enjoyed winning over people who don't buy tech every day\n- You have a competitive background (sports, chess, debate), or you've built something of your own from scratch\n- You've sold to insurance brokers or insurers, or worked in a brokerage\n\nYou don't need to come from insurance. We'll teach you.\n\n## What success looks like\n\n- **Week 1:** you know how a brokerage works, you've sat in on demos, and you're already on the phone with prospects.\n- **By day 30:** you run the full cycle on your own, from first call to signature, and you've signed your first brokerages.\n- **By day 60:** you're at full target. You sign several new brokerages every week, with a pipeline you built yourself.\n- **By day 90:** you're beating your target and winning bigger accounts, and the next AEs ramp up on the playbook you wrote.\n\n## Compensation\n\n- €90K to €100K full package at target (OTE), with a €45K to €50K base and the same again in commission\n- Uncapped commission\n- Equity, so you share in what we build\n- Full-time permanent contract (CDI), in person in Paris. This role is not remote\n\nThe salary range shown on this post is the full package at target, not the base.\n\n## How to apply\n\nApply here with your resume and a short note in English covering:\n\n1. Your numbers: quota, attainment, average deal size, and the share of your pipeline you sourced yourself\n2. The deal you're most proud of, from the first contact to the signature\n\nYou don't tick every box? Apply anyway and tell us why you'd be good at this. Paris, Île-de-France, France fulltime none\nlocations: Paris, Île-de-France, France\nremote: no\nmin_experience: 2",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": false,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "role_mismatch",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "7b02feebe463e999a7b9e3b993fd0ade",
+      "source": "yc",
+      "company": "Corgi",
+      "role": "Head of Broker Development, Italy",
+      "url": "https://www.workatastartup.com/jobs/133961",
+      "jd_text": "- Permanent contract, full-time\n- First months between Malta, Dublin and Milan, then based in Milan, with frequent travel across Italy\n- €65,000-85,000 fixed, plus variable pay of 20-30% of the fixed salary at target\n\n## About Corgi\n\nCorgi is a full-stack, AI-native insurance carrier, built from the ground up for startups and high-growth companies. We are not a broker: we underwrite, price and issue our own policies. We started in the US, and we now also insure small and medium-sized businesses. We are backed by Y Combinator and other top investors. We have raised $378 million so far, at a $2.6 billion valuation.\n\nIn 2026 we started building our European business. In 2027 we launch in Italy, and we are hiring the first people who will make it happen.\n\n## About the role\n\nBrokers will be one of our two sales channels in Italy, next to direct sales. You will build that channel from zero and own its results: decide which brokers we work with, meet their decision-makers and lead our most important partnerships. You will also lead the Broker Relations team.\n\n## How we work\n\nWe work hard, and we work to clear targets. In a new market there is always more to do than people to do it. We look for high-agency people: former founders, or people with an entrepreneurial mindset, who take ownership, solve problems without waiting for instructions and want to be judged on results. If you prefer a 9-to-5, this is not the right job.\n\n## Team\n\nYou will work directly with Valerio Vitrone, Country Launcher Italy. Valerio spent almost nine years at Glovo: he led operations in Italy, then launched Albania and ran Montenegro and Croatia as General Manager. Before Corgi he was Country Manager Italy at Tools for Humanity.\n\n## What you will do\n\n- **Open the network:** set the plan for the channel, choose the first wave of brokers and present Corgi to their decision-makers.\n- **Bring agreements to signature:** run each partnership from the first meeting to product review, agreement, training and launch. Corgi’s management signs the agreement.\n- **Own the key relationships:** be the senior contact for our most important brokers, and set the rhythm of visits, follow-ups and training for the whole network.\n- **Work with underwriting:** bring them what brokers need. Decisions on pricing, cover and acceptance stay with them.\n- **Report the market:** write down what brokers expect on commission, wordings and quote times.\n- **Lead the team:** hire, coach and manage the Broker Relations Executives, and set their targets.\n\n## Your first year\n\n- **Day 30:** you know our products and partner material, and you have a plan for the first wave of brokers.\n- **Day 90:** 15 meetings held with broker decision-makers, and a written note on what the Italian market expects.\n- **Month 6:** at least 30 brokers met, one high-volume partnership under review, the Broker Relations team in training.\n- **Month 12:** agreements signed, a volume channel open, and the plan for year two approved.\n\n## How we measure you\n\n- Meetings held with broker decision-makers\n- Brokers signed and active\n- Premium coming through brokers\n- Quality of your follow-up and written reports\n\n## What we are looking for\n\n- 8 to 12 years in Italian commercial insurance distribution, at an insurer, MGA, wholesaler, broker or platform\n- A broker network we can verify, especially in professional liability, cyber and D&O for SMEs\n- At least one partnership taken from first meeting to launch with a wholesaler, a platform or a large broker\n- Full autonomy, native Italian and professional English\n\n**A real plus:** you have already sold a young insurer or a new MGA, and you know how delegated underwriting works.\n\n## What we offer\n\n- €65,000-85,000 fixed, plus variable pay of 20-30% of the fixed salary at target\n- Paid regulatory training and continuing education\n- Direct access to leadership, underwriting and operations MT IT fulltime none\nlocations: MT IT\nremote: no\nmin_experience: 6",
+      "match_score": 0.0,
+      "resume_variant": "",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": false,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": false
+        },
+        "filter_reason": "skip_keyword",
+        "variant_scores": {},
+        "winning_variant": "",
+        "cosine_score": 0.0,
+        "keyword_overlap_score": 0.0,
+        "final_score": 0.0,
+        "top_keywords": []
+      },
+      "resume_version_hash": null,
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "5705166b0d767694c2a1e3d2e8902a1b",
+      "source": "yc",
+      "company": "Corgi",
+      "role": "Broker Relations Executive, Italy",
+      "url": "https://www.workatastartup.com/jobs/133962",
+      "jd_text": "\\- Permanent contract, full-time, open to recent graduates\n\n\\- First months between Malta, Dublin and Milan, then based in Milan\n\n\\- €42,000-55,000 fixed, plus €15,000 variable at target, uncapped\n\n\\## About Corgi\n\nCorgi is a full-stack, AI-native insurance carrier, built from the ground up for startups and high-growth companies. We are not a broker: we underwrite, price and issue our own policies. We started in the US, and we now also insure small and medium-sized businesses. We are backed by Y Combinator and other top investors. We have raised $378 million so far, at a $2.6 billion valuation.\n\nIn 2026 we started building our European business. In 2027 we launch in Italy, and we are hiring the first people who will make it happen.\n\n\\## About the role\n\nItalian brokers get calls every week from insurers with something to sell. Your job is to become one of the few whose call they take, and then the person they call back. You report to the Head of Broker Development, who leads the channel and meets brokers in person. You work from the office, by phone and in writing: you open the doors and keep the relationship alive between visits.\n\n\\## How we work\n\nWe work hard, and we work to clear targets. In a new market there is always more to do than people to do it. We look for high-agency people: former founders, or people with an entrepreneurial mindset, who take ownership, solve problems without waiting for instructions and want to be judged on results. If you prefer a 9-to-5, this is not the right job.\n\n\\## Team\n\nYou will report to the Head of Broker Development and work closely with Valerio Vitrone, Country Launcher Italy. Valerio spent almost nine years at Glovo: he led operations in Italy, then launched Albania and ran Montenegro and Croatia as General Manager. Before Corgi he was Country Manager Italy at Tools for Humanity.\n\n\\## What you will do\n\n\\- **Open doors and get meetings:** call brokerage firms, find the right person, qualify the firm and prepare every meeting for the Head of Broker Development.\n\n\\- **Take care of partners every day:** be their first contact, handle everyday requests and pass technical questions to underwriting.\n\n\\- **Help with other partners:** up to one day a week, run call campaigns to accountants (commercialisti), incubators, trade associations and software companies.\n\n\\- **Keep the data clean and report the market:** log every call the same day, and write down objections, competitors and reasons for refusal.\n\n\\## Your first year\n\n\\- **Day 30:** you know the market, our partner material and what we can and cannot say. You make your first calls with a colleague listening in.\n\n\\- **Day 90:** you hold a steady call rhythm every week, and your first meetings are taking place.\n\n\\- **Month 6:** you run your broker file on your own and have delivered your first campaign to other partners.\n\n\\- **Month 12:** you manage your own group of partner brokers and help train new colleagues.\n\n\\## How we measure you\n\n\\- Weekly activity: calls, useful conversations, meetings booked\n\n\\- Meetings actually held, and how well they were prepared\n\n\\- Follow-up rhythm with partner brokers\n\n\\- Quality of your CRM records\n\n\\## What we are looking for\n\n\\- A first experience in phone-based sales or customer relations. Internships and first jobs count.\n\n\\- Ease on the phone, including with a receptionist who says no\n\n\\- Resilience and method: your file, your follow-ups and your notes are in order\n\n\\- Native or near-native Italian and good English\n\n**A real plus:** studies in insurance or sales, some exposure to brokers, or experience with a CRM.\n\n\\## What we offer\n\n\\- €42,000-55,000 fixed, plus €15,000 variable at target, uncapped\n\n\\- The mandatory training to distribute insurance in Italy, paid by us, plus continuing education\n\n\\- Initial training, then weekly coaching\n\n\\- A clear path: a regional field role after 18 to 24 months MT IT fulltime none\nlocations: MT IT\nremote: no",
+      "match_score": 5.02,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.34,
+            "overlap": 8.94,
+            "combined": 5.02
+          },
+          "backend": {
+            "cosine": 3.04,
+            "overlap": 8.27,
+            "combined": 4.61
+          },
+          "frontend": {
+            "cosine": 2.22,
+            "overlap": 9.22,
+            "combined": 4.32
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.34,
+        "keyword_overlap_score": 8.94,
+        "final_score": 5.02,
+        "top_keywords": [
+          {
+            "term": "broker",
+            "weight": 0.1526
+          },
+          {
+            "term": "open",
+            "weight": 0.0763
+          },
+          {
+            "term": "native",
+            "weight": 0.0624
+          },
+          {
+            "term": "based",
+            "weight": 0.0509
+          },
+          {
+            "term": "high",
+            "weight": 0.0509
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "d59b257082c5341a69665f9317f9e912",
+      "source": "yc",
+      "company": "Corgi",
+      "role": "Founding Account Lead, Italy",
+      "url": "https://www.workatastartup.com/jobs/133963",
+      "jd_text": "\\- Permanent contract, full-time\n\n\\- First months between Malta, Dublin and Milan, then based in Milan\n\n\\- €55,000-75,000 fixed, plus €25,000-35,000 variable at target and stock options\n\n\\## About Corgi\n\nCorgi is a full-stack, AI-native insurance carrier, built from the ground up for startups and high-growth companies. We are not a broker: we underwrite, price and issue our own policies. We started in the US, and we now also insure small and medium-sized businesses. We are backed by Y Combinator and other top investors. We have raised $378 million so far, at a $2.6 billion valuation.\n\nIn 2026 we started building our European business. In 2027 we launch in Italy, and we are hiring the first people who will make it happen.\n\n\\## About the role\n\nYou will lead our direct sales to Italian business owners, by phone. You build the sales engine, run it yourself in the first months, and train a first group of three Business Development Representatives (BDRs) on your playbook. Then you grow the team.\n\nIt is a player-coach role in the literal sense. You are on the phone every day, in the hardest conversations, and you test each new approach before you ask the team to use it.\n\n\\## How we work\n\nWe work hard, and we work to clear targets. In a new market there is always more to do than people to do it. We look for high-agency people: former founders, or people with an entrepreneurial mindset, who take ownership, solve problems without waiting for instructions and want to be judged on results. If you prefer a 9-to-5, this is not the right job.\n\n\\## Team\n\nYou will work directly with Valerio Vitrone, Country Launcher Italy. Valerio spent almost nine years at Glovo: he led operations in Italy, then launched Albania and ran Montenegro and Croatia as General Manager. Before Corgi he was Country Manager Italy at Tools for Humanity.\n\n\\## What you will do\n\n\\- **Build the sales engine:** write the playbook, design the call, email and LinkedIn sequences, set up the tools and build the target lists.\n\n\\- **Sell:** prospect and sell yourself, run discovery calls, handle inbound requests and take each sale to signature. Anything outside the rate grid goes to underwriting.\n\n\\- **Recruit, train and lead:** bring the three BDRs up to speed, listen to calls every day, coach on recordings and numbers, and propose the next hires.\n\n\\- **Run on numbers:** track calls, conversations, meetings, quotes and contracts, know where the funnel breaks, and tell leadership what the market says.\n\n\\## Your first year\n\n\\- **Day 30:** playbook v1 is written, the first lists are built, the tools work and the first calls are made.\n\n\\- **Day 90:** you hold a measured prospecting rhythm, the BDRs call on your script, you have shared a written note on how the market responds, and the first contracts are signed as soon as sales open in Italy.\n\n\\- **Month 6:** the three BDRs reach their activity targets on your playbook, and the next hiring plan is approved.\n\n\\- **Month 12:** the team keeps its rhythm without you on every call, cost per contract is known and falling, and you have proposed the plan for year two.\n\n\\## How we measure you\n\n\\- Contracts signed by the team, and sales cost per contract\n\n\\- Conversion at each step: call to conversation, conversation to quote, quote to contract\n\n\\- Time each BDR takes to reach the activity target\n\n\\- Share of calls that follow the rules\n\n\\## What we are looking for\n\n\\- At least 3 years selling remotely to owners of small and medium-sized businesses, with your own target\n\n\\- At least 1 year leading or coaching phone sellers, formally or not\n\n\\- At least one outbound engine built from scratch. We will ask you to walk us through it, number by number.\n\n\\- You still sell, and you enjoy it\n\n\\- Autonomy with sales tools, native Italian and professional English\n\n**A real plus:** you have sold a regulated product or a product without a known brand, or you know the Italian rules on telemarketing and insurance distribution.\n\n\\## What we offer\n\n\\- €55,000-75,000 fixed, plus €25,000-35,000 variable at target. In year one it rewards building milestones and first contracts, in year two the team’s results.\n\n\\- Stock options: you build the Italian market and own a part of it\n\n\\- The mandatory training to distribute insurance in Italy, paid by us, plus continuing education\n\n\\- Direct access to leadership, underwriting and operations IT MT fulltime none\nlocations: IT MT\nremote: no\nmin_experience: 3",
+      "match_score": 4.57,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.84,
+            "overlap": 8.61,
+            "combined": 4.57
+          },
+          "backend": {
+            "cosine": 2.24,
+            "overlap": 8.65,
+            "combined": 4.16
+          },
+          "frontend": {
+            "cosine": 2.23,
+            "overlap": 8.74,
+            "combined": 4.18
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 2.84,
+        "keyword_overlap_score": 8.61,
+        "final_score": 4.57,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.16
+          },
+          {
+            "term": "tools",
+            "weight": 0.0706
+          },
+          {
+            "term": "built",
+            "weight": 0.053
+          },
+          {
+            "term": "high",
+            "weight": 0.0432
+          },
+          {
+            "term": "manager",
+            "weight": 0.0432
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "7c124931706f766d60c9be4a9b2a3588",
+      "source": "yc",
+      "company": "Corgi",
+      "role": "Business Development Representative, Italy",
+      "url": "https://www.workatastartup.com/jobs/133964",
+      "jd_text": "\\- Permanent contract, full-time, open to recent graduates\n\n\\- First months between Malta, Dublin and Milan, then based in Milan\n\n\\- €36,000-42,000 fixed, plus €12,000-15,000 variable at target, uncapped\n\n\\## About Corgi\n\nCorgi is a full-stack, AI-native insurance carrier, built from the ground up for startups and high-growth companies. We are not a broker: we underwrite, price and issue our own policies. We started in the US, and we now also insure small and medium-sized businesses. We are backed by Y Combinator and other top investors. We have raised $378 million so far, at a $2.6 billion valuation.\n\nIn 2026 we started building our European business. In 2027 we launch in Italy, and we are hiring the first people who will make it happen.\n\n\\## About the role\n\nYou will be one of the first three people to introduce Corgi to Italian founders and business owners. Your work fits in one sentence: start conversations and turn them into contracts. You prospect, understand what the company needs, present the solution and take the sale to signature.\n\nYou will not inherit a sales floor that has run for ten years. You use a young playbook, test it on the phone every day, and what you learn changes it.\n\n\\## How we work\n\nWe work hard, and we work to clear targets. In a new market there is always more to do than people to do it. We look for high-agency people: former founders, or people with an entrepreneurial mindset, who take ownership, solve problems without waiting for instructions and want to be judged on results. If you prefer a 9-to-5, this is not the right job.\n\n\\## Team\n\nYou will report to the Founding Account Lead and work closely with Valerio Vitrone, Country Launcher Italy. Valerio spent almost nine years at Glovo: he led operations in Italy, then launched Albania and ran Montenegro and Croatia as General Manager. Before Corgi he was Country Manager Italy at Tools for Humanity.\n\n\\## What you will do\n\n\\- **Prospect:** make cold calls every day on target lists, supported by email and LinkedIn, and qualify each company fast and honestly.\n\n\\- **Sell:** run the discovery call, present the right solution, send the documents and follow the sale to signature. Anything outside the rate grid goes to underwriting.\n\n\\- **Manage your pipeline:** log every call the same day, follow up on time and review your numbers every week.\n\n\\- **Report the market:** share objections, competitors, requested covers and reasons for refusal.\n\n\\## Your first year\n\n\\- **Day 30:** you know the product, the script and the rules, and you make your first calls with a colleague listening in.\n\n\\- **Day 90:** you reach your activity target every week, and your first contracts are signed as soon as sales open in Italy.\n\n\\- **Month 6:** you meet your contract target without supervision on every call.\n\n\\- **Month 12:** you are ready for a senior sales or team lead role as the team grows.\n\n\\## How we measure you\n\n\\- Weekly activity: calls, conversations, qualified discovery meetings\n\n\\- Contracts signed, and conversion from quote to contract\n\n\\- Quality of your CRM records\n\n\\- Calls that follow the rules\n\n\\## What we are looking for\n\n\\- A first experience in remote sales or prospecting. Internships and first jobs count, and motivated graduates are welcome.\n\n\\- Ease on the phone with a business owner who did not expect your call\n\n\\- Resilience: you take a no and make the next call\n\n\\- Method in your follow-ups and priorities\n\n\\- Native or near-native Italian and good English\n\n**A real plus:** some exposure to insurance, credit or another regulated product, or experience with a CRM.\n\n\\## What we offer\n\n\\- €36,000-42,000 fixed, plus €12,000-15,000 variable at target, uncapped, based on your quotes and contracts\n\n\\- The mandatory training to distribute insurance in Italy, paid by us, plus continuing education\n\n\\- Initial training, then weekly one-to-one coaching\n\n\\- Fast progression for those who meet their targets IT MT fulltime none\nlocations: IT MT\nremote: no",
+      "match_score": 4.58,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 2.86,
+            "overlap": 8.61,
+            "combined": 4.59
+          },
+          "backend": {
+            "cosine": 2.39,
+            "overlap": 8.27,
+            "combined": 4.16
+          },
+          "frontend": {
+            "cosine": 2.05,
+            "overlap": 7.77,
+            "combined": 3.76
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 2.86,
+        "keyword_overlap_score": 8.61,
+        "final_score": 4.58,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.0884
+          },
+          {
+            "term": "native",
+            "weight": 0.0585
+          },
+          {
+            "term": "based",
+            "weight": 0.0477
+          },
+          {
+            "term": "high",
+            "weight": 0.0477
+          },
+          {
+            "term": "manager",
+            "weight": 0.0477
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
+    {
+      "id": "c408cfafbcdc022ccc6aa866ed352010",
+      "source": "yc",
+      "company": "Corgi",
+      "role": "Underwriter, Italy",
+      "url": "https://www.workatastartup.com/jobs/133965",
+      "jd_text": "\\- Permanent contract, full-time\n\n\\- First months between Malta, Dublin and Milan, then based in Milan\n\n\\- €50,000-65,000 fixed, plus variable pay of 10-15% of the fixed salary at target\n\n\\## About Corgi\n\nCorgi is a full-stack, AI-native insurance carrier, built from the ground up for startups and high-growth companies. We are not a broker: we underwrite, price and issue our own policies. We started in the US, and we now also insure small and medium-sized businesses. We are backed by Y Combinator and other top investors. We have raised $378 million so far, at a $2.6 billion valuation.\n\nIn 2026 we started building our European business. In 2027 we launch in Italy, and we are hiring the first people who will make it happen.\n\n\\## About the role\n\nYou will be Corgi’s first underwriter for Italy and our technical voice in the market. Simple risks go straight through our platform. Everything else comes to you: you analyse it, complete the file and recommend a decision, so our senior underwriters can approve it fast. You also make sure our products fit Italian businesses.\n\n\\## How we work\n\nWe work hard, and we work to clear targets. In a new market there is always more to do than people to do it. We look for high-agency people: former founders, or people with an entrepreneurial mindset, who take ownership, solve problems without waiting for instructions and want to be judged on results. If you prefer a 9-to-5, this is not the right job.\n\n\\## Team\n\nYou will work directly with Valerio Vitrone, Country Launcher Italy, and with our senior underwriters. Valerio spent almost nine years at Glovo: he led operations in Italy, then launched Albania and ran Montenegro and Croatia as General Manager. Before Corgi he was Country Manager Italy at Tools for Humanity.\n\n\\## What you will do\n\n\\- **Assess risks:** review submissions, analyse the exposure and recommend whether to accept, decline or refer, in line with our guidelines and appetite.\n\n\\- **Prepare files:** deliver complete files that a senior underwriter can approve quickly.\n\n\\- **Work on wordings:** help draft, review and refine Italian policy wordings, endorsements and coverage terms.\n\n\\- **Support brokers and sales:** help structure each deal and answer technical questions in Italian.\n\n\\- **Improve the product:** feed what you see into pricing, guidelines and new products, monitor the Italian book and flag trends early.\n\n\\## Your first year\n\n\\- **Day 30:** you know our products, guidelines and platform, and you prepare your first files with a senior underwriter.\n\n\\- **Day 90:** you handle Italian submissions on your own, with fast turnaround.\n\n\\- **Month 6:** you have shared a written review of how our products fit Italian SMEs, with proposed changes.\n\n\\- **Month 12:** brokers know us for fast and clear answers, and you have proposed the priorities for year two.\n\nThe flow of real submissions depends on the date sales open in Italy.\n\n\\## How we measure you\n\n\\- Turnaround time on submissions\n\n\\- Share of files approved without rework\n\n\\- Loss experience on the risks you prepared\n\n\\- Feedback from brokers and the sales team\n\n\\## What we are looking for\n\n\\- At least 3 years of underwriting at an insurer, an MGA or a Lloyd’s syndicate or coverholder\n\n\\- A strong technical base in risk selection, pricing and Italian policy wordings\n\n\\- Experience in more than one line, such as cyber, D&amp;O, professional or general liability\n\n\\- Good judgement when information is incomplete\n\n\\- Native Italian and professional English\n\n**A real plus:** experience with a whole portfolio, delegated authority or writing guidelines, or a qualification such as ACII.\n\n\\## What we offer\n\n\\- €50,000-65,000 fixed, plus variable pay of 10-15% of the fixed salary at target\n\n\\- Paid continuing education\n\n\\- Real ownership of a key function in a new market\n\n\\- Direct access to leadership and to our senior underwriters IT MT fulltime none\nlocations: IT MT\nremote: no\nmin_experience: 3",
+      "match_score": 5.22,
+      "resume_variant": "fullstack",
+      "draft_answer": null,
+      "status": "discovered",
+      "discovered_at": "2026-12-30T19:07:32+00:00",
+      "decided_at": null,
+      "submitted_at": null,
+      "error_message": null,
+      "sent_message": null,
+      "match_breakdown": {
+        "weights_version": "v1",
+        "hard_filters": {
+          "skip_keyword": true,
+          "remote_or_india": true,
+          "role_keyword": true,
+          "eligibility": true,
+          "passed": true
+        },
+        "filter_reason": null,
+        "variant_scores": {
+          "fullstack": {
+            "cosine": 3.34,
+            "overlap": 9.6,
+            "combined": 5.22
+          },
+          "backend": {
+            "cosine": 2.9,
+            "overlap": 9.4,
+            "combined": 4.85
+          },
+          "frontend": {
+            "cosine": 2.99,
+            "overlap": 9.22,
+            "combined": 4.86
+          }
+        },
+        "winning_variant": "fullstack",
+        "cosine_score": 3.34,
+        "keyword_overlap_score": 9.6,
+        "final_score": 5.22,
+        "top_keywords": [
+          {
+            "term": "team",
+            "weight": 0.0592
+          },
+          {
+            "term": "experience",
+            "weight": 0.0588
+          },
+          {
+            "term": "real",
+            "weight": 0.0588
+          },
+          {
+            "term": "technical",
+            "weight": 0.0588
+          },
+          {
+            "term": "50",
+            "weight": 0.0479
+          }
+        ]
+      },
+      "resume_version_hash": "78b603f9ca251aa726cfef637ce7c8e538a59d5be254b2f54389ba72c7ceb41c",
+      "drafted_at": null,
+      "confirmation_signal": null,
+      "github_run_id": null,
+      "apply_kind": null
+    },
     {
       "id": "9fbdef7870baf4911a72cbdb06c2c875",
       "source": "yc",
